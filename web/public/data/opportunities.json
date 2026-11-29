@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T23:35:26Z",
+  "generated_at": "2026-11-29T15:23:21Z",
   "stats": {
     "total": 168,
     "open": 168,
     "pending": 0,
     "closed": 0,
-    "high_fit": 4,
+    "high_fit": 5,
     "evaluated": 168
   },
   "profile": {
@@ -85,7 +85,7 @@
             "sentinel-2",
             "terramind"
           ],
-          "pushed_at": "2026-11-28T20:00:09Z"
+          "pushed_at": "2026-11-29T07:23:02Z"
         },
         {
           "name": "ESA-Scout",
@@ -94,7 +94,7 @@
           "url": "https://github.com/teo-clerk/ESA-Scout",
           "stars": 0,
           "topics": [],
-          "pushed_at": "2026-11-28T15:24:22Z"
+          "pushed_at": "2026-11-28T23:35:28Z"
         },
         {
           "name": "portfolio",
@@ -236,7 +236,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "d597bdd498343d80",
       "match_score": 85,
       "evaluation": {
@@ -303,7 +303,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "e90876efddec815c",
       "match_score": 85,
       "evaluation": {
@@ -354,11 +354,11 @@
       }
     },
     {
-      "id": "esa-jobs-intern-in-the-software-and-artificial-intelligence-team-data",
-      "title": "Intern in the Software and Artificial Intelligence Team - Data Management and AI Readiness",
+      "id": "esa-jobs-intern-in-the-climate-action-sustainability-and-science-depar",
+      "title": "Intern in the Climate Action, Sustainability and Science Department - Harmony Mission",
       "source": "esa_jobs",
       "source_label": "ESA Careers",
-      "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Software-and-Artificial-Intelligence-Team-Data-Management-and-AI-Readiness/1452994833/",
+      "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Climate-Action%2C-Sustainability-and-Science-Department-Harmony-Mission/1452877633/",
       "status": "Open",
       "kind": "Intern",
       "category": "Earth Observation & AI",
@@ -369,43 +369,42 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
-      "content_hash": "f04a67ab68045af9",
+      "last_seen": "2026-11-29T15:23:21Z",
+      "content_hash": "3a790cf1ef789d65",
       "match_score": 82,
       "evaluation": {
         "match_score": 82,
-        "justification": "Your Sentinel-1/2 fusion project (floodfusion) and satellite-tracking repo directly align with ESA Earth Observation data workflows, while your Python/ML stack and hackathon mentoring demonstrate the AI-readiness skills the role targets. At 1.5 years into your BSc you are still early-stage, yet the practical EO projects and active GitHub give you a competitive edge over typical applicants.",
+        "justification": "Your floodfusion project using Sentinel-1/2 data with cross-attention fusion directly aligns with Harmony Mission's Earth-observation and climate focus, and your AI/Data Science degree plus Python/ML stack makes you a strong technical fit for this ESA internship. You are still early in your BSc (1+ year completed) and lack formal EO mission experience, but the combination of satellite-related GitHub work and mentoring background positions you competitively for a student role.",
         "why_apply": [
-          "Direct exposure to ESA Earth Observation data pipelines and AI-readiness frameworks",
-          "Networking with the Software & AI team at ESTEC, a hub for satellite data innovation",
-          "Opportunity to convert internship output into a strong MSc or PhD application reference"
+          "Direct exposure to ESA's Harmony Earth-observation mission and climate data workflows",
+          "Opportunity to apply your Sentinel flood-mapping pipeline in an operational setting",
+          "Networking within ESA's Climate Action department and potential pathway to future contracts"
         ],
         "required_skills": [
-          "Python for satellite data processing (e.g. xarray, rasterio, or similar)",
-          "Experience with Sentinel or other EO datasets",
-          "Version control and reproducible ML pipelines",
-          "Data management and metadata standards"
+          "Python and machine-learning for Earth-observation data",
+          "Experience with Sentinel or similar satellite datasets",
+          "Data analysis and fusion techniques for climate applications"
         ],
         "gaps": [
-          "Limited formal coursework in remote-sensing physics or SAR processing",
+          "Limited formal Earth-observation mission or remote-sensing coursework",
           "No prior ESA or large-agency internship experience",
-          "Need to demonstrate cloud-scale data handling (e.g. DIAS, CreoDIAS)"
+          "Early stage in degree programme (expected graduation 2028)"
         ],
         "checklist": [
           {
-            "task": "Tailor cover letter to reference floodfusion Sentinel-1/2 gated fusion and ESA-Scout repo",
+            "task": "Tailor motivation letter to highlight floodfusion Sentinel-1/2 fusion work and its relevance to Harmony climate objectives",
             "effort": "3 hours",
-            "done_when": "Letter explicitly links your code to ESA data-management challenges"
+            "done_when": "Letter submitted with specific reference to mission goals"
           },
           {
-            "task": "Prepare 5-minute walkthrough of floodfusion architecture and results for potential interview",
-            "effort": "4 hours",
-            "done_when": "Slides or notebook ready with SAR preprocessing and fusion metrics"
+            "task": "Add ESA-Scout and hfarm-satellite-tracking repositories to application with short descriptions of their EO relevance",
+            "effort": "1 hour",
+            "done_when": "Links and summaries included in CV or cover letter"
           },
           {
-            "task": "Confirm eligibility for Dutch internship visa/work permit as non-EU student",
-            "effort": "2 hours",
-            "done_when": "University international office confirms status or ESA HR replies"
+            "task": "Confirm English B2 meets ESA internship language requirement and prepare any supporting certificate",
+            "effort": "30 minutes",
+            "done_when": "Language proof ready for upload"
           }
         ],
         "key_deadlines": [
@@ -415,8 +414,8 @@
           }
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-11-17T01:50:29Z",
-        "fingerprint": "e90f0fa25b21cd7e",
+        "evaluated_at": "2026-11-29T15:23:16Z",
+        "fingerprint": "917ef34323d4c1d5",
         "error": ""
       }
     },
@@ -436,7 +435,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "62a4e623af6e6e03",
       "match_score": 82,
       "evaluation": {
@@ -488,6 +487,73 @@
       }
     },
     {
+      "id": "esa-jobs-intern-in-the-software-and-artificial-intelligence-team-data",
+      "title": "Intern in the Software and Artificial Intelligence Team - Data Management and AI Readiness",
+      "source": "esa_jobs",
+      "source_label": "ESA Careers",
+      "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Software-and-Artificial-Intelligence-Team-Data-Management-and-AI-Readiness/1452994833/",
+      "status": "Open",
+      "kind": "Intern",
+      "category": "Earth Observation & AI",
+      "location": "Noordwijk, NL",
+      "summary": "Intern · Noordwijk, NL",
+      "activity_dates": "",
+      "activity_start": "",
+      "deadline_text": "30 November 2026 23:59 CET/CEST",
+      "deadline": "2026-11-30",
+      "first_seen": "2026-11-14T22:16:23Z",
+      "last_seen": "2026-11-29T15:23:21Z",
+      "content_hash": "f04a67ab68045af9",
+      "match_score": 82,
+      "evaluation": {
+        "match_score": 82,
+        "justification": "Your Sentinel-1/2 fusion project (floodfusion) and satellite-tracking repo directly align with ESA Earth Observation data workflows, while your Python/ML stack and hackathon mentoring demonstrate the AI-readiness skills the role targets. At 1.5 years into your BSc you are still early-stage, yet the practical EO projects and active GitHub give you a competitive edge over typical applicants.",
+        "why_apply": [
+          "Direct exposure to ESA Earth Observation data pipelines and AI-readiness frameworks",
+          "Networking with the Software & AI team at ESTEC, a hub for satellite data innovation",
+          "Opportunity to convert internship output into a strong MSc or PhD application reference"
+        ],
+        "required_skills": [
+          "Python for satellite data processing (e.g. xarray, rasterio, or similar)",
+          "Experience with Sentinel or other EO datasets",
+          "Version control and reproducible ML pipelines",
+          "Data management and metadata standards"
+        ],
+        "gaps": [
+          "Limited formal coursework in remote-sensing physics or SAR processing",
+          "No prior ESA or large-agency internship experience",
+          "Need to demonstrate cloud-scale data handling (e.g. DIAS, CreoDIAS)"
+        ],
+        "checklist": [
+          {
+            "task": "Tailor cover letter to reference floodfusion Sentinel-1/2 gated fusion and ESA-Scout repo",
+            "effort": "3 hours",
+            "done_when": "Letter explicitly links your code to ESA data-management challenges"
+          },
+          {
+            "task": "Prepare 5-minute walkthrough of floodfusion architecture and results for potential interview",
+            "effort": "4 hours",
+            "done_when": "Slides or notebook ready with SAR preprocessing and fusion metrics"
+          },
+          {
+            "task": "Confirm eligibility for Dutch internship visa/work permit as non-EU student",
+            "effort": "2 hours",
+            "done_when": "University international office confirms status or ESA HR replies"
+          }
+        ],
+        "key_deadlines": [
+          {
+            "label": "Application submission",
+            "date": "2026-11-30"
+          }
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-11-17T01:50:29Z",
+        "fingerprint": "e90f0fa25b21cd7e",
+        "error": ""
+      }
+    },
+    {
       "id": "esa-jobs-intern-in-the-future-missions-department-market-intelligence",
       "title": "Intern in the Future Missions Department - Market Intelligence and Data Infrastructure",
       "source": "esa_jobs",
@@ -503,7 +569,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "add078f8fe9f9bb4",
       "match_score": 78,
       "evaluation": {
@@ -569,7 +635,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "754411572512bddf",
       "match_score": 78,
       "evaluation": {
@@ -635,7 +701,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "e5d34cdecd235258",
       "match_score": 78,
       "evaluation": {
@@ -702,7 +768,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "a397e6b8fa1de953",
       "match_score": 78,
       "evaluation": {
@@ -768,7 +834,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "e8760a40741ee1bd",
       "match_score": 78,
       "evaluation": {
@@ -835,7 +901,7 @@
       "deadline_text": "31 May 2026",
       "deadline": "2026-05-31",
       "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "4c0acc36b76074cb",
       "match_score": 72,
       "evaluation": {
@@ -880,199 +946,6 @@
       }
     },
     {
-      "id": "esa-jobs-intern-in-the-caves-pangaea-team-machine-learning-development",
-      "title": "Intern in the CAVES & PANGAEA Team - Machine Learning Development",
-      "source": "esa_jobs",
-      "source_label": "ESA Careers",
-      "url": "https://jobs.esa.int/job/Porz-Wahn-Intern-in-the-CAVES-&-PANGAEA-Team-Machine-Learning-Development/1453000933/",
-      "status": "Open",
-      "kind": "Intern",
-      "category": "Earth Observation & AI",
-      "location": "Porz-Wahn, DE",
-      "summary": "Intern · Porz-Wahn, DE",
-      "activity_dates": "",
-      "activity_start": "",
-      "deadline_text": "30 November 2026 23:59 CET/CEST",
-      "deadline": "2026-11-30",
-      "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
-      "content_hash": "73ad50c0f122e433",
-      "match_score": 72,
-      "evaluation": {
-        "match_score": 72,
-        "justification": "Your Sentinel-1/2 flood-mapping project and active ESA-Scout repository demonstrate direct relevance to Earth-observation ML, and your Python/ML stack aligns with the internship's technical needs. However, you are still in year two of a three-year BSc and the application deadline is only two weeks away, limiting time to strengthen the application. The role would give you valuable ESA exposure but is a stretch given your current academic stage and lack of prior space-sector experience.",
-        "why_apply": [
-          "Direct exposure to ESA's CAVES & PANGAEA planetary-science activities",
-          "Opportunity to extend your Sentinel-based fusion work with real mission data",
-          "Networking with ESA Earth-observation and AI teams in Germany"
-        ],
-        "required_skills": [
-          "Python and machine-learning frameworks for Earth-observation data",
-          "Experience with Sentinel or similar satellite imagery",
-          "Ability to work in an international, multidisciplinary team"
-        ],
-        "gaps": [
-          "Only 1.5 years into BSc; most ESA interns have completed at least two years",
-          "No prior ESA or space-agency experience on CV",
-          "Relocation to Porz-Wahn with limited German language skills"
-        ],
-        "checklist": [
-          {
-            "task": "Draft a one-page motivation letter explicitly linking your floodfusion cross-attention model to CAVES/PANGAEA ML needs",
-            "effort": "4 hours",
-            "done_when": "Letter reviewed by one mentor and saved as PDF"
-          },
-          {
-            "task": "Add a concise 'ESA-relevant projects' subsection to your CV highlighting Sentinel work and the ESA-Scout repo",
-            "effort": "2 hours",
-            "done_when": "Updated CV exported and ready for upload"
-          },
-          {
-            "task": "Confirm English B2 certificate or equivalent is available for upload",
-            "effort": "1 hour",
-            "done_when": "Document located or language self-assessment noted in application"
-          }
-        ],
-        "key_deadlines": [
-          {
-            "label": "ESA application submission",
-            "date": "2026-11-30"
-          }
-        ],
-        "model": "grok-4",
-        "evaluated_at": "2026-11-17T01:51:13Z",
-        "fingerprint": "25d7d832f7c067f1",
-        "error": ""
-      }
-    },
-    {
-      "id": "esa-jobs-intern-in-the-exploration-science-office-data-infrastructure",
-      "title": "Intern in the Exploration Science Office - Data Infrastructure",
-      "source": "esa_jobs",
-      "source_label": "ESA Careers",
-      "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Exploration-Science-Office-Data-Infrastructure/1452988233/",
-      "status": "Open",
-      "kind": "Intern",
-      "category": "Space Systems",
-      "location": "Noordwijk, NL",
-      "summary": "Intern · Noordwijk, NL",
-      "activity_dates": "",
-      "activity_start": "",
-      "deadline_text": "30 November 2026 23:59 CET/CEST",
-      "deadline": "2026-11-30",
-      "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
-      "content_hash": "2c562a4bdaf1ef65",
-      "match_score": 72,
-      "evaluation": {
-        "match_score": 72,
-        "justification": "Your Sentinel-1 flood-mapping project, ESA-Scout repository, and hfarm-satellite-tracking work demonstrate direct relevance to Exploration Science data infrastructure tasks, and your Python/ML stack aligns well with the role. However, you are still in the first year of a three-year BSc and lack prior space-agency or large-scale data-infrastructure experience, making the application competitive but not yet a top-tier fit. The two-week deadline further limits preparation time.",
-        "why_apply": [
-          "Direct exposure to ESA Exploration Science data systems and infrastructure",
-          "Opportunity to extend your satellite-data fusion projects into operational ESA pipelines"
-        ],
-        "required_skills": [
-          "Python for data processing and ML pipelines",
-          "Satellite data handling (Sentinel, radar, optical)",
-          "Version control and reproducible workflows (Git)",
-          "Cloud or local data-infrastructure concepts"
-        ],
-        "gaps": [
-          "Early-stage BSc student (expected 2028 graduation)",
-          "No prior ESA or large institutional data-infrastructure experience",
-          "Limited time to prepare a tailored application before 30 Nov 2026"
-        ],
-        "checklist": [
-          {
-            "task": "Tailor motivation letter to Exploration Science Office data-infrastructure needs using your floodfusion and SciNet projects",
-            "effort": "4 hours",
-            "done_when": "Letter references specific ESA data challenges and your Sentinel-1 work"
-          },
-          {
-            "task": "Prepare concise examples of your local AI pipeline and satellite-tracking code for potential technical discussion",
-            "effort": "3 hours",
-            "done_when": "Two GitHub links and one-sentence impact statements ready"
-          }
-        ],
-        "key_deadlines": [
-          {
-            "label": "ESA internship application deadline",
-            "date": "2026-11-30"
-          }
-        ],
-        "model": "grok-4",
-        "evaluated_at": "2026-11-15T22:42:03Z",
-        "fingerprint": "f7d7d26294a15805",
-        "error": ""
-      }
-    },
-    {
-      "id": "esa-jobs-intern-in-the-climate-action-sustainability-and-science-depar",
-      "title": "Intern in the Climate Action, Sustainability and Science Department - ROSE-L Mission",
-      "source": "esa_jobs",
-      "source_label": "ESA Careers",
-      "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Climate-Action%2C-Sustainability-and-Science-Department-ROSE-L-Mission/1452877833/",
-      "status": "Open",
-      "kind": "Intern",
-      "category": "Earth Observation & AI",
-      "location": "Noordwijk, NL",
-      "summary": "Intern · Noordwijk, NL",
-      "activity_dates": "",
-      "activity_start": "",
-      "deadline_text": "30 November 2026 23:59 CET/CEST",
-      "deadline": "2026-11-30",
-      "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
-      "content_hash": "84a65433b0421f90",
-      "match_score": 72,
-      "evaluation": {
-        "match_score": 72,
-        "justification": "Your floodfusion project with Sentinel-1/2 cross-attention fusion and ESA-Scout/hfarm-satellite-tracking repos demonstrate direct, relevant experience with ESA Earth-observation data and AI pipelines that align closely with ROSE-L radar mission needs. However, you are still early in your BSc (started 2025) with limited formal EO or radar processing coursework, and the internship is in the Netherlands while you are based in Italy. The two-day application window also limits preparation time.",
-        "why_apply": [
-          "Hands-on exposure to an operational ESA radar mission and its data-processing pipelines",
-          "Networking with ESA scientists working on climate and sustainability applications",
-          "Potential to extend your flood-mapping and local-AI work into official mission contexts"
-        ],
-        "required_skills": [
-          "Python for satellite data processing (Sentinel-1/2, radar)",
-          "Machine-learning fusion or calibration techniques for Earth-observation imagery",
-          "Understanding of ESA Earth-observation missions and data policies"
-        ],
-        "gaps": [
-          "Early stage of BSc (only ~1.5 years completed) versus typical ESA intern cohorts",
-          "No explicit radar or SAR processing experience beyond your floodfusion project",
-          "Relocation to Noordwijk required; current base is Venice"
-        ],
-        "checklist": [
-          {
-            "task": "Tailor motivation letter to ROSE-L L-band radar objectives and reference your Sentinel-1 flood-mapping work",
-            "effort": "4 hours",
-            "done_when": "Letter submitted via ESA jobs portal"
-          },
-          {
-            "task": "Prepare 2-minute explanation of floodfusion architecture for potential technical interview",
-            "effort": "2 hours",
-            "done_when": "Recorded practice run completed"
-          },
-          {
-            "task": "Verify English B2 certificate or equivalent is ready for upload",
-            "effort": "30 minutes",
-            "done_when": "Document uploaded to application"
-          }
-        ],
-        "key_deadlines": [
-          {
-            "label": "ESA application submission",
-            "date": "2026-11-30"
-          }
-        ],
-        "model": "grok-4",
-        "evaluated_at": "2026-11-28T23:32:25Z",
-        "fingerprint": "4eadd3e00d9ab2e9",
-        "error": ""
-      }
-    },
-    {
       "id": "esa-jobs-intern-in-ai-enabled-scientific-knowledge-management-and-disc",
       "title": "Intern in AI-enabled Scientific Knowledge Management and Discovery",
       "source": "esa_jobs",
@@ -1088,7 +961,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "c07d4323f6eaa60b",
       "match_score": 72,
       "evaluation": {
@@ -1159,7 +1032,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "1592c69929083af3",
       "match_score": 72,
       "evaluation": {
@@ -1226,7 +1099,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "7b187e29f19bdfad",
       "match_score": 72,
       "evaluation": {
@@ -1277,6 +1150,133 @@
       }
     },
     {
+      "id": "esa-jobs-intern-in-the-caves-pangaea-team-machine-learning-development",
+      "title": "Intern in the CAVES & PANGAEA Team - Machine Learning Development",
+      "source": "esa_jobs",
+      "source_label": "ESA Careers",
+      "url": "https://jobs.esa.int/job/Porz-Wahn-Intern-in-the-CAVES-&-PANGAEA-Team-Machine-Learning-Development/1453000933/",
+      "status": "Open",
+      "kind": "Intern",
+      "category": "Earth Observation & AI",
+      "location": "Porz-Wahn, DE",
+      "summary": "Intern · Porz-Wahn, DE",
+      "activity_dates": "",
+      "activity_start": "",
+      "deadline_text": "30 November 2026 23:59 CET/CEST",
+      "deadline": "2026-11-30",
+      "first_seen": "2026-11-14T22:16:23Z",
+      "last_seen": "2026-11-29T15:23:21Z",
+      "content_hash": "73ad50c0f122e433",
+      "match_score": 72,
+      "evaluation": {
+        "match_score": 72,
+        "justification": "Your Sentinel-1/2 flood-mapping project and active ESA-Scout repository demonstrate direct relevance to Earth-observation ML, and your Python/ML stack aligns with the internship's technical needs. However, you are still in year two of a three-year BSc and the application deadline is only two weeks away, limiting time to strengthen the application. The role would give you valuable ESA exposure but is a stretch given your current academic stage and lack of prior space-sector experience.",
+        "why_apply": [
+          "Direct exposure to ESA's CAVES & PANGAEA planetary-science activities",
+          "Opportunity to extend your Sentinel-based fusion work with real mission data",
+          "Networking with ESA Earth-observation and AI teams in Germany"
+        ],
+        "required_skills": [
+          "Python and machine-learning frameworks for Earth-observation data",
+          "Experience with Sentinel or similar satellite imagery",
+          "Ability to work in an international, multidisciplinary team"
+        ],
+        "gaps": [
+          "Only 1.5 years into BSc; most ESA interns have completed at least two years",
+          "No prior ESA or space-agency experience on CV",
+          "Relocation to Porz-Wahn with limited German language skills"
+        ],
+        "checklist": [
+          {
+            "task": "Draft a one-page motivation letter explicitly linking your floodfusion cross-attention model to CAVES/PANGAEA ML needs",
+            "effort": "4 hours",
+            "done_when": "Letter reviewed by one mentor and saved as PDF"
+          },
+          {
+            "task": "Add a concise 'ESA-relevant projects' subsection to your CV highlighting Sentinel work and the ESA-Scout repo",
+            "effort": "2 hours",
+            "done_when": "Updated CV exported and ready for upload"
+          },
+          {
+            "task": "Confirm English B2 certificate or equivalent is available for upload",
+            "effort": "1 hour",
+            "done_when": "Document located or language self-assessment noted in application"
+          }
+        ],
+        "key_deadlines": [
+          {
+            "label": "ESA application submission",
+            "date": "2026-11-30"
+          }
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-11-17T01:51:13Z",
+        "fingerprint": "25d7d832f7c067f1",
+        "error": ""
+      }
+    },
+    {
+      "id": "esa-jobs-intern-in-the-exploration-science-office-data-infrastructure",
+      "title": "Intern in the Exploration Science Office - Data Infrastructure",
+      "source": "esa_jobs",
+      "source_label": "ESA Careers",
+      "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Exploration-Science-Office-Data-Infrastructure/1452988233/",
+      "status": "Open",
+      "kind": "Intern",
+      "category": "Space Systems",
+      "location": "Noordwijk, NL",
+      "summary": "Intern · Noordwijk, NL",
+      "activity_dates": "",
+      "activity_start": "",
+      "deadline_text": "30 November 2026 23:59 CET/CEST",
+      "deadline": "2026-11-30",
+      "first_seen": "2026-11-14T22:16:23Z",
+      "last_seen": "2026-11-29T15:23:21Z",
+      "content_hash": "2c562a4bdaf1ef65",
+      "match_score": 72,
+      "evaluation": {
+        "match_score": 72,
+        "justification": "Your Sentinel-1 flood-mapping project, ESA-Scout repository, and hfarm-satellite-tracking work demonstrate direct relevance to Exploration Science data infrastructure tasks, and your Python/ML stack aligns well with the role. However, you are still in the first year of a three-year BSc and lack prior space-agency or large-scale data-infrastructure experience, making the application competitive but not yet a top-tier fit. The two-week deadline further limits preparation time.",
+        "why_apply": [
+          "Direct exposure to ESA Exploration Science data systems and infrastructure",
+          "Opportunity to extend your satellite-data fusion projects into operational ESA pipelines"
+        ],
+        "required_skills": [
+          "Python for data processing and ML pipelines",
+          "Satellite data handling (Sentinel, radar, optical)",
+          "Version control and reproducible workflows (Git)",
+          "Cloud or local data-infrastructure concepts"
+        ],
+        "gaps": [
+          "Early-stage BSc student (expected 2028 graduation)",
+          "No prior ESA or large institutional data-infrastructure experience",
+          "Limited time to prepare a tailored application before 30 Nov 2026"
+        ],
+        "checklist": [
+          {
+            "task": "Tailor motivation letter to Exploration Science Office data-infrastructure needs using your floodfusion and SciNet projects",
+            "effort": "4 hours",
+            "done_when": "Letter references specific ESA data challenges and your Sentinel-1 work"
+          },
+          {
+            "task": "Prepare concise examples of your local AI pipeline and satellite-tracking code for potential technical discussion",
+            "effort": "3 hours",
+            "done_when": "Two GitHub links and one-sentence impact statements ready"
+          }
+        ],
+        "key_deadlines": [
+          {
+            "label": "ESA internship application deadline",
+            "date": "2026-11-30"
+          }
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-11-15T22:42:03Z",
+        "fingerprint": "f7d7d26294a15805",
+        "error": ""
+      }
+    },
+    {
       "id": "esa-tlp-disruptive-innovation-and-commercialisation-in-earth-observati",
       "title": "Disruptive Innovation and Commercialisation in Earth Observation",
       "source": "esa_tlp",
@@ -1292,7 +1292,7 @@
       "deadline_text": "19 April",
       "deadline": "2027-04-19",
       "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "eaab3f0b8bade2b9",
       "match_score": 72,
       "evaluation": {
@@ -1351,7 +1351,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "1bf27c94b61de0e3",
       "match_score": 68,
       "evaluation": {
@@ -1418,7 +1418,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "1eeefa990d96f9a4",
       "match_score": 68,
       "evaluation": {
@@ -1486,7 +1486,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "6e335b08589ddfec",
       "match_score": 68,
       "evaluation": {
@@ -1552,7 +1552,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "c83577eb16910c33",
       "match_score": 68,
       "evaluation": {
@@ -1613,7 +1613,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "b67e769f5ca34544",
       "match_score": 68,
       "evaluation": {
@@ -1679,7 +1679,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "301b915071744b62",
       "match_score": 68,
       "evaluation": {
@@ -1747,7 +1747,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "3f8811d0ae6ee758",
       "match_score": 68,
       "evaluation": {
@@ -1807,7 +1807,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "714f9b03b52dfcd5",
       "match_score": 68,
       "evaluation": {
@@ -1880,7 +1880,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "534b116821ea1df5",
       "match_score": 68,
       "evaluation": {
@@ -1944,7 +1944,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "55cd0d75ba58087b",
       "match_score": 68,
       "evaluation": {
@@ -2010,7 +2010,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "1818efdd54ab0754",
       "match_score": 68,
       "evaluation": {
@@ -2075,7 +2075,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "2f5aa125908f4c22",
       "match_score": 68,
       "evaluation": {
@@ -2141,7 +2141,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "cc5ad0efd3b948dc",
       "match_score": 68,
       "evaluation": {
@@ -2208,7 +2208,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "523a5a373ee1220d",
       "match_score": 67,
       "evaluation": {
@@ -2275,7 +2275,7 @@
       "deadline_text": "5 April 2026",
       "deadline": "2026-04-05",
       "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "f89c630e8fe69e1e",
       "match_score": 62,
       "evaluation": {
@@ -2335,7 +2335,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "d2f6750e406e23f2",
       "match_score": 62,
       "evaluation": {
@@ -2395,7 +2395,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "66aad9c9dd4cd10e",
       "match_score": 62,
       "evaluation": {
@@ -2468,7 +2468,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "fbaf39adb74b4327",
       "match_score": 62,
       "evaluation": {
@@ -2528,7 +2528,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "9b49daba9010b740",
       "match_score": 62,
       "evaluation": {
@@ -2595,7 +2595,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "e453686a776f76de",
       "match_score": 62,
       "evaluation": {
@@ -2663,7 +2663,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "e59a70f94e7283ad",
       "match_score": 62,
       "evaluation": {
@@ -2735,7 +2735,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "192da32888a41750",
       "match_score": 62,
       "evaluation": {
@@ -2808,7 +2808,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "35cfc2ca4db06a4e",
       "match_score": 62,
       "evaluation": {
@@ -2875,7 +2875,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "64e8cce2511f2eda",
       "match_score": 62,
       "evaluation": {
@@ -2942,7 +2942,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "0b94c48941c016f3",
       "match_score": 62,
       "evaluation": {
@@ -3008,7 +3008,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "add13a9a787422f1",
       "match_score": 62,
       "evaluation": {
@@ -3075,7 +3075,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "d66257a3e1c37a5a",
       "match_score": 62,
       "evaluation": {
@@ -3140,7 +3140,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "36064f363c714b84",
       "match_score": 62,
       "evaluation": {
@@ -3193,73 +3193,6 @@
       }
     },
     {
-      "id": "esa-jobs-intern-in-the-electrical-department-data-handling-systems-sec",
-      "title": "Intern in the Electrical Department - Data Handling Systems Section",
-      "source": "esa_jobs",
-      "source_label": "ESA Careers",
-      "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Electrical-Department-Data-Handling-Systems-Section/1452880133/",
-      "status": "Open",
-      "kind": "Intern",
-      "category": "Other",
-      "location": "Noordwijk, NL",
-      "summary": "Intern · Noordwijk, NL",
-      "activity_dates": "",
-      "activity_start": "",
-      "deadline_text": "30 November 2026 23:59 CET/CEST",
-      "deadline": "2026-11-30",
-      "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
-      "content_hash": "d399d34db16884d9",
-      "match_score": 62,
-      "evaluation": {
-        "match_score": 62,
-        "justification": "Your AI/Data Science background and satellite-related projects (Sentinel-1/2 fusion, ESA-Scout repo, hfarm-satellite-tracking) show relevant data-handling skills for the Data Handling Systems Section, but your programme is still early-stage and lacks direct electrical engineering or space hardware experience demanded by the Electrical Department role.",
-        "why_apply": [
-          "Direct exposure to ESA data-handling systems and satellite operations",
-          "Opportunity to apply Python/ML skills to real ESA missions",
-          "Networking within ESA's Electrical Department at ESTEC"
-        ],
-        "required_skills": [
-          "Data handling and onboard processing concepts",
-          "Python for satellite data analysis",
-          "Electrical/electronics fundamentals",
-          "Experience with ESA or space datasets"
-        ],
-        "gaps": [
-          "Limited formal electrical engineering coursework or projects",
-          "No demonstrated experience with space-qualified hardware or protocols",
-          "Early stage of BSc (only ~1 year completed) reduces competitiveness for ESA internships"
-        ],
-        "checklist": [
-          {
-            "task": "Tailor motivation letter to highlight floodfusion Sentinel calibration and ESA-Scout repo for data-handling relevance",
-            "effort": "4 hours",
-            "done_when": "Letter explicitly references Data Handling Systems Section tasks"
-          },
-          {
-            "task": "Add a short section on Arduino/electronics projects to CV under technical skills",
-            "effort": "2 hours",
-            "done_when": "Updated CV uploaded to ESA portal"
-          },
-          {
-            "task": "Research ESTEC Data Handling Systems Section publications and reference one in application",
-            "effort": "3 hours",
-            "done_when": "One specific publication cited in cover letter"
-          }
-        ],
-        "key_deadlines": [
-          {
-            "label": "Application deadline",
-            "date": "2026-11-30"
-          }
-        ],
-        "model": "grok-4",
-        "evaluated_at": "2026-11-28T15:23:36Z",
-        "fingerprint": "028581ed75147e3e",
-        "error": ""
-      }
-    },
-    {
       "id": "esa-jobs-intern-in-the-science-operations-department-solar-orbiter-app",
       "title": "Intern in the Science Operations Department - Solar Orbiter App Development",
       "source": "esa_jobs",
@@ -3275,7 +3208,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "df4dd02d5908cc2a",
       "match_score": 58,
       "evaluation": {
@@ -3341,7 +3274,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "9421ad9ea2608877",
       "match_score": 58,
       "evaluation": {
@@ -3406,7 +3339,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "bfb0e51b25e4441a",
       "match_score": 58,
       "evaluation": {
@@ -3474,7 +3407,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "f7d62441d4946057",
       "match_score": 58,
       "evaluation": {
@@ -3542,7 +3475,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "c54fd6a3148fbb6d",
       "match_score": 52,
       "evaluation": {
@@ -3607,7 +3540,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "7d2dea3affba33bb",
       "match_score": 52,
       "evaluation": {
@@ -3675,7 +3608,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "a8bb6617d2302641",
       "match_score": 52,
       "evaluation": {
@@ -3743,7 +3676,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "2e7989f01d03dd0f",
       "match_score": 52,
       "evaluation": {
@@ -3816,7 +3749,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "2cd7c924386b72cd",
       "match_score": 52,
       "evaluation": {
@@ -3866,72 +3799,6 @@
       }
     },
     {
-      "id": "esa-jobs-intern-in-the-communication-department-outreach-activities-fo",
-      "title": "Intern in the Communication Department - Outreach Activities for Italian Audiences",
-      "source": "esa_jobs",
-      "source_label": "ESA Careers",
-      "url": "https://jobs.esa.int/job/Frascati-Intern-in-the-Communication-Department-Outreach-Activities-for-Italian-Audiences/1452919133/",
-      "status": "Open",
-      "kind": "Intern",
-      "category": "Other",
-      "location": "Frascati, IT",
-      "summary": "Intern · Frascati, IT",
-      "activity_dates": "",
-      "activity_start": "",
-      "deadline_text": "30 November 2026 23:59 CET/CEST",
-      "deadline": "2026-11-30",
-      "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
-      "content_hash": "a2260701986f56d6",
-      "match_score": 52,
-      "evaluation": {
-        "match_score": 52,
-        "justification": "Your native Italian, mentoring experience with MIT Edgerton Center and international hackathons, plus public-speaking skills give you a credible profile for outreach to Italian audiences, but the role sits in ESA's Communication Department rather than a technical AI or data-science position. With only two weeks until the deadline and no demonstrated space-communication portfolio, this is a stretch application rather than a strong fit today.",
-        "why_apply": [
-          "Direct exposure to ESA outreach operations in Italy",
-          "Opportunity to leverage your existing Italian-language mentoring network",
-          "Potential stepping-stone toward future ESA technical or educational roles"
-        ],
-        "required_skills": [
-          "Italian-language outreach and public communication",
-          "Event coordination and educational mentoring",
-          "Ability to translate technical topics for non-specialist audiences"
-        ],
-        "gaps": [
-          "No prior experience in space-agency or science-communication campaigns",
-          "AI/Data Science studies do not match the communication-department focus",
-          "Limited time to prepare a competitive application before 30 Nov"
-        ],
-        "checklist": [
-          {
-            "task": "Draft a one-page motivation letter explicitly linking your MIT BCN Squad hackathon mentoring to ESA Italian outreach activities",
-            "effort": "3 hours",
-            "done_when": "Letter reviewed by a mentor and saved as PDF"
-          },
-          {
-            "task": "Prepare two concrete examples of how you have explained technical projects (e.g. floodfusion or plasma toroid) to non-technical Italian audiences",
-            "effort": "2 hours",
-            "done_when": "Examples written in Italian and English"
-          },
-          {
-            "task": "Research current ESA Italy outreach programmes and note three specific activities you could support",
-            "effort": "4 hours",
-            "done_when": "Bullet list added to application notes"
-          }
-        ],
-        "key_deadlines": [
-          {
-            "label": "Application deadline",
-            "date": "2026-11-30"
-          }
-        ],
-        "model": "grok-4",
-        "evaluated_at": "2026-11-14T22:15:36Z",
-        "fingerprint": "d62e5fe0ac4b1094",
-        "error": ""
-      }
-    },
-    {
       "id": "esa-jobs-intern-in-the-space-safety-programme-space-debris-office-noor",
       "title": "Intern in the Space Safety Programme - Space Debris Office",
       "source": "esa_jobs",
@@ -3947,7 +3814,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "6bbfc19401a8c636",
       "match_score": 52,
       "evaluation": {
@@ -4012,7 +3879,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "8bd62ebc26d20a36",
       "match_score": 52,
       "evaluation": {
@@ -4077,7 +3944,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "d0e0146b395ff563",
       "match_score": 52,
       "evaluation": {
@@ -4128,6 +3995,137 @@
       }
     },
     {
+      "id": "esa-jobs-intern-in-the-electrical-department-data-handling-systems-sec",
+      "title": "Intern in the Electrical Department - Data Handling Systems Section",
+      "source": "esa_jobs",
+      "source_label": "ESA Careers",
+      "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Electrical-Department-Data-Handling-Systems-Section/1452880133/",
+      "status": "Open",
+      "kind": "Intern",
+      "category": "Other",
+      "location": "Noordwijk, NL",
+      "summary": "Intern · Noordwijk, NL",
+      "activity_dates": "",
+      "activity_start": "",
+      "deadline_text": "30 November 2026 23:59 CET/CEST",
+      "deadline": "2026-11-30",
+      "first_seen": "2026-11-14T22:16:23Z",
+      "last_seen": "2026-11-29T15:23:21Z",
+      "content_hash": "d399d34db16884d9",
+      "match_score": 52,
+      "evaluation": {
+        "match_score": 52,
+        "justification": "Your AI & Data Science background and satellite-related projects (Sentinel-1 flood mapping, ESA-Scout repo, hfarm-satellite-tracking) show relevant data-handling skills, but the Electrical Department role prioritizes hardware and onboard systems engineering that your curriculum and experience only touch lightly through Arduino and DIY projects.",
+        "why_apply": [
+          "Direct exposure to ESA data-handling systems and satellite operations",
+          "Opportunity to apply Python/ML skills to real spacecraft telemetry"
+        ],
+        "required_skills": [
+          "Electrical engineering fundamentals for data-handling hardware",
+          "Onboard data processing and satellite telemetry protocols",
+          "Python or C for embedded/space systems"
+        ],
+        "gaps": [
+          "No formal electrical engineering or avionics coursework",
+          "Limited hardware/systems integration experience beyond hobby projects",
+          "Early stage of BSc (only ~1 year completed) reduces competitiveness for ESA technical internships"
+        ],
+        "checklist": [
+          {
+            "task": "Highlight Sentinel-1 fusion and ESA-Scout repositories in the motivation letter with specific technical contributions",
+            "effort": "3 hours",
+            "done_when": "Letter draft completed and reviewed"
+          },
+          {
+            "task": "Map your Arduino/3D-printing work to data-handling hardware examples in the application",
+            "effort": "2 hours",
+            "done_when": "Two concrete examples written into the form"
+          },
+          {
+            "task": "Confirm English B2 meets the minimum language requirement stated in the vacancy",
+            "effort": "15 minutes",
+            "done_when": "Requirement verified against job posting"
+          }
+        ],
+        "key_deadlines": [
+          {
+            "label": "Application submission",
+            "date": "2026-11-30"
+          }
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-11-29T15:23:21Z",
+        "fingerprint": "674647dd09b17349",
+        "error": ""
+      }
+    },
+    {
+      "id": "esa-jobs-intern-in-the-communication-department-outreach-activities-fo",
+      "title": "Intern in the Communication Department - Outreach Activities for Italian Audiences",
+      "source": "esa_jobs",
+      "source_label": "ESA Careers",
+      "url": "https://jobs.esa.int/job/Frascati-Intern-in-the-Communication-Department-Outreach-Activities-for-Italian-Audiences/1452919133/",
+      "status": "Open",
+      "kind": "Intern",
+      "category": "Other",
+      "location": "Frascati, IT",
+      "summary": "Intern · Frascati, IT",
+      "activity_dates": "",
+      "activity_start": "",
+      "deadline_text": "30 November 2026 23:59 CET/CEST",
+      "deadline": "2026-11-30",
+      "first_seen": "2026-11-14T22:16:23Z",
+      "last_seen": "2026-11-29T15:23:21Z",
+      "content_hash": "a2260701986f56d6",
+      "match_score": 52,
+      "evaluation": {
+        "match_score": 52,
+        "justification": "Your native Italian, mentoring experience with MIT Edgerton Center and international hackathons, plus public-speaking skills give you a credible profile for outreach to Italian audiences, but the role sits in ESA's Communication Department rather than a technical AI or data-science position. With only two weeks until the deadline and no demonstrated space-communication portfolio, this is a stretch application rather than a strong fit today.",
+        "why_apply": [
+          "Direct exposure to ESA outreach operations in Italy",
+          "Opportunity to leverage your existing Italian-language mentoring network",
+          "Potential stepping-stone toward future ESA technical or educational roles"
+        ],
+        "required_skills": [
+          "Italian-language outreach and public communication",
+          "Event coordination and educational mentoring",
+          "Ability to translate technical topics for non-specialist audiences"
+        ],
+        "gaps": [
+          "No prior experience in space-agency or science-communication campaigns",
+          "AI/Data Science studies do not match the communication-department focus",
+          "Limited time to prepare a competitive application before 30 Nov"
+        ],
+        "checklist": [
+          {
+            "task": "Draft a one-page motivation letter explicitly linking your MIT BCN Squad hackathon mentoring to ESA Italian outreach activities",
+            "effort": "3 hours",
+            "done_when": "Letter reviewed by a mentor and saved as PDF"
+          },
+          {
+            "task": "Prepare two concrete examples of how you have explained technical projects (e.g. floodfusion or plasma toroid) to non-technical Italian audiences",
+            "effort": "2 hours",
+            "done_when": "Examples written in Italian and English"
+          },
+          {
+            "task": "Research current ESA Italy outreach programmes and note three specific activities you could support",
+            "effort": "4 hours",
+            "done_when": "Bullet list added to application notes"
+          }
+        ],
+        "key_deadlines": [
+          {
+            "label": "Application deadline",
+            "date": "2026-11-30"
+          }
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-11-14T22:15:36Z",
+        "fingerprint": "d62e5fe0ac4b1094",
+        "error": ""
+      }
+    },
+    {
       "id": "esa-jobs-intern-in-the-ariane-6-department-ariane-mission-and-system-e",
       "title": "Intern in the Ariane 6 Department - Ariane Mission and System Engineering Division",
       "source": "esa_jobs",
@@ -4143,7 +4141,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "22b6c4ed56d9a064",
       "match_score": 48,
       "evaluation": {
@@ -4204,7 +4202,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "ecfb020b9b5c9813",
       "match_score": 48,
       "evaluation": {
@@ -4271,7 +4269,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "80fc641f70af4067",
       "match_score": 48,
       "evaluation": {
@@ -4337,7 +4335,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "d96cee51ec75754a",
       "match_score": 48,
       "evaluation": {
@@ -4403,7 +4401,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "44efc30d441dd40b",
       "match_score": 48,
       "evaluation": {
@@ -4468,7 +4466,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "539b67613860e411",
       "match_score": 48,
       "evaluation": {
@@ -4533,7 +4531,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "4bf48b9bee1554c3",
       "match_score": 48,
       "evaluation": {
@@ -4601,7 +4599,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "922f8c491f0f329b",
       "match_score": 48,
       "evaluation": {
@@ -4661,7 +4659,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "2476013a5569bbad",
       "match_score": 48,
       "evaluation": {
@@ -4721,7 +4719,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "bba1848264816037",
       "match_score": 48,
       "evaluation": {
@@ -4787,7 +4785,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "6625a14002e7423d",
       "match_score": 48,
       "evaluation": {
@@ -4847,7 +4845,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "511e36cc1c4080bd",
       "match_score": 48,
       "evaluation": {
@@ -4920,7 +4918,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "cd851e8224724ed9",
       "match_score": 47,
       "evaluation": {
@@ -4986,7 +4984,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "44d45d71f24d5421",
       "match_score": 47,
       "evaluation": {
@@ -5051,7 +5049,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "66cbd46864af6c5f",
       "match_score": 47,
       "evaluation": {
@@ -5117,7 +5115,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "34252ba8e76d4944",
       "match_score": 47,
       "evaluation": {
@@ -5190,7 +5188,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "436229e142d8d2f5",
       "match_score": 45,
       "evaluation": {
@@ -5255,7 +5253,7 @@
       "deadline_text": "5 July 2026",
       "deadline": "2026-07-05",
       "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "2e3a0efd9bd2842b",
       "match_score": 42,
       "evaluation": {
@@ -5300,79 +5298,6 @@
       }
     },
     {
-      "id": "esa-jobs-intern-in-the-systems-department-development-of-pvt-algorithm",
-      "title": "Intern in the Systems Department - Development of PVT Algorithms for Lunar Users",
-      "source": "esa_jobs",
-      "source_label": "ESA Careers",
-      "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Systems-Department-Development-of-PVT-Algorithms-for-Lunar-Users/1452888133/",
-      "status": "Open",
-      "kind": "Intern",
-      "category": "Other",
-      "location": "Noordwijk, NL",
-      "summary": "Intern · Noordwijk, NL",
-      "activity_dates": "",
-      "activity_start": "",
-      "deadline_text": "30 November 2026 23:59 CET/CEST",
-      "deadline": "2026-11-30",
-      "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
-      "content_hash": "d1e13fea417c13cb",
-      "match_score": 42,
-      "evaluation": {
-        "match_score": 42,
-        "justification": "Your AI/Data Science background and satellite-related projects (Sentinel-1 flood mapping, ESA-Scout repo, hfarm-satellite-tracking) show relevant Python/ML skills and ESA interest, but the role demands specialized PVT/navigation algorithms and orbital mechanics knowledge that your current curriculum and experience do not cover. At an early stage in your BSc (year 2 of 3) with no aerospace or signal-processing background, this is a stretch application despite the tight deadline.",
-        "why_apply": [
-          "Direct exposure to ESA Systems Department and lunar navigation R&D",
-          "Opportunity to apply Python skills to real satellite data processing",
-          "Networking with navigation experts in Noordwijk"
-        ],
-        "required_skills": [
-          "Orbital mechanics and lunar trajectory modeling",
-          "PVT/GNSS algorithm development (signal processing, filtering)",
-          "Strong mathematics (linear algebra, statistics, estimation theory)",
-          "Programming in Python or C++ for algorithm prototyping"
-        ],
-        "gaps": [
-          "No demonstrated experience in navigation algorithms or orbital dynamics",
-          "Curriculum focused on ML/data analysis rather than aerospace systems",
-          "Limited advanced math or signal-processing coursework shown",
-          "No prior space-agency or satellite-systems internship"
-        ],
-        "checklist": [
-          {
-            "task": "Read the full job description and note required PVT techniques",
-            "effort": "1 hour",
-            "done_when": "You have listed 3-5 specific technical requirements from the posting"
-          },
-          {
-            "task": "Study one recent paper on lunar GNSS/PVT and summarize key algorithms",
-            "effort": "4 hours",
-            "done_when": "One-page summary saved with references to estimation or filtering methods"
-          },
-          {
-            "task": "Update ESA-Scout or floodfusion repo with a short lunar-navigation relevance note",
-            "effort": "2 hours",
-            "done_when": "README updated and pushed with clear link to PVT topic"
-          },
-          {
-            "task": "Prepare 1-page motivation letter highlighting Sentinel and ESA-Scout work",
-            "effort": "3 hours",
-            "done_when": "Letter drafted and reviewed for technical alignment"
-          }
-        ],
-        "key_deadlines": [
-          {
-            "label": "Application submission",
-            "date": "2026-11-30"
-          }
-        ],
-        "model": "grok-4",
-        "evaluated_at": "2026-11-24T03:57:37Z",
-        "fingerprint": "16d9ad18405ab652",
-        "error": ""
-      }
-    },
-    {
       "id": "esa-jobs-intern-in-the-mechanical-department-robotics-section-noordwij",
       "title": "Intern in the Mechanical Department - Robotics Section",
       "source": "esa_jobs",
@@ -5388,7 +5313,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "3194f0cfdc8183b0",
       "match_score": 42,
       "evaluation": {
@@ -5448,7 +5373,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "80c1f342d38ac207",
       "match_score": 42,
       "evaluation": {
@@ -5508,7 +5433,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "723b77c49a1e5bff",
       "match_score": 42,
       "evaluation": {
@@ -5573,7 +5498,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "67b2b0a5f0feec59",
       "match_score": 42,
       "evaluation": {
@@ -5639,7 +5564,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "c7b77742afa043b2",
       "match_score": 42,
       "evaluation": {
@@ -5704,7 +5629,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "7fdc64f3dd9ee683",
       "match_score": 42,
       "evaluation": {
@@ -5770,7 +5695,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "884b62d1de0e70df",
       "match_score": 42,
       "evaluation": {
@@ -5835,7 +5760,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "72194d6402673ea0",
       "match_score": 42,
       "evaluation": {
@@ -5894,7 +5819,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "5dcf6b3518decb08",
       "match_score": 42,
       "evaluation": {
@@ -5959,7 +5884,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "13299fcc6e2418bb",
       "match_score": 42,
       "evaluation": {
@@ -6032,7 +5957,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "cfa308d78b6fbbb2",
       "match_score": 42,
       "evaluation": {
@@ -6100,7 +6025,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "31f3e3b22c8c50a4",
       "match_score": 42,
       "evaluation": {
@@ -6150,6 +6075,79 @@
       }
     },
     {
+      "id": "esa-jobs-intern-in-the-systems-department-development-of-pvt-algorithm",
+      "title": "Intern in the Systems Department - Development of PVT Algorithms for Lunar Users",
+      "source": "esa_jobs",
+      "source_label": "ESA Careers",
+      "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Systems-Department-Development-of-PVT-Algorithms-for-Lunar-Users/1452888133/",
+      "status": "Open",
+      "kind": "Intern",
+      "category": "Other",
+      "location": "Noordwijk, NL",
+      "summary": "Intern · Noordwijk, NL",
+      "activity_dates": "",
+      "activity_start": "",
+      "deadline_text": "30 November 2026 23:59 CET/CEST",
+      "deadline": "2026-11-30",
+      "first_seen": "2026-11-14T22:16:23Z",
+      "last_seen": "2026-11-29T15:23:21Z",
+      "content_hash": "d1e13fea417c13cb",
+      "match_score": 42,
+      "evaluation": {
+        "match_score": 42,
+        "justification": "Your AI/Data Science background and satellite-related projects (Sentinel-1 flood mapping, ESA-Scout repo, hfarm-satellite-tracking) show relevant Python/ML skills and ESA interest, but the role demands specialized PVT/navigation algorithms and orbital mechanics knowledge that your current curriculum and experience do not cover. At an early stage in your BSc (year 2 of 3) with no aerospace or signal-processing background, this is a stretch application despite the tight deadline.",
+        "why_apply": [
+          "Direct exposure to ESA Systems Department and lunar navigation R&D",
+          "Opportunity to apply Python skills to real satellite data processing",
+          "Networking with navigation experts in Noordwijk"
+        ],
+        "required_skills": [
+          "Orbital mechanics and lunar trajectory modeling",
+          "PVT/GNSS algorithm development (signal processing, filtering)",
+          "Strong mathematics (linear algebra, statistics, estimation theory)",
+          "Programming in Python or C++ for algorithm prototyping"
+        ],
+        "gaps": [
+          "No demonstrated experience in navigation algorithms or orbital dynamics",
+          "Curriculum focused on ML/data analysis rather than aerospace systems",
+          "Limited advanced math or signal-processing coursework shown",
+          "No prior space-agency or satellite-systems internship"
+        ],
+        "checklist": [
+          {
+            "task": "Read the full job description and note required PVT techniques",
+            "effort": "1 hour",
+            "done_when": "You have listed 3-5 specific technical requirements from the posting"
+          },
+          {
+            "task": "Study one recent paper on lunar GNSS/PVT and summarize key algorithms",
+            "effort": "4 hours",
+            "done_when": "One-page summary saved with references to estimation or filtering methods"
+          },
+          {
+            "task": "Update ESA-Scout or floodfusion repo with a short lunar-navigation relevance note",
+            "effort": "2 hours",
+            "done_when": "README updated and pushed with clear link to PVT topic"
+          },
+          {
+            "task": "Prepare 1-page motivation letter highlighting Sentinel and ESA-Scout work",
+            "effort": "3 hours",
+            "done_when": "Letter drafted and reviewed for technical alignment"
+          }
+        ],
+        "key_deadlines": [
+          {
+            "label": "Application submission",
+            "date": "2026-11-30"
+          }
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-11-24T03:57:37Z",
+        "fingerprint": "16d9ad18405ab652",
+        "error": ""
+      }
+    },
+    {
       "id": "esa-tlp-14th-european-space-power-conference-espc-2026",
       "title": "14th European Space Power Conference (ESPC 2026)",
       "source": "esa_tlp",
@@ -6165,7 +6163,7 @@
       "deadline_text": "31 May 2026",
       "deadline": "2026-05-31",
       "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "512ec4649ad785f2",
       "match_score": 38,
       "evaluation": {
@@ -6230,7 +6228,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "5bf91526ef1e581a",
       "match_score": 38,
       "evaluation": {
@@ -6290,7 +6288,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "44310addaf4575d8",
       "match_score": 38,
       "evaluation": {
@@ -6358,7 +6356,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "9ab54a47b28847fd",
       "match_score": 38,
       "evaluation": {
@@ -6424,7 +6422,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "cb831f4d53e90165",
       "match_score": 38,
       "evaluation": {
@@ -6492,7 +6490,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "b6d38bae77a9beb8",
       "match_score": 38,
       "evaluation": {
@@ -6557,7 +6555,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "dd1b3b6cb0884ca1",
       "match_score": 38,
       "evaluation": {
@@ -6622,7 +6620,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "609a56e868957588",
       "match_score": 38,
       "evaluation": {
@@ -6689,7 +6687,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "183c533ea976a1bd",
       "match_score": 38,
       "evaluation": {
@@ -6754,7 +6752,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "52846bd67a90be3d",
       "match_score": 38,
       "evaluation": {
@@ -6814,7 +6812,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "0ea3936b2bb649ec",
       "match_score": 38,
       "evaluation": {
@@ -6879,7 +6877,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "98e09b36648248b5",
       "match_score": 38,
       "evaluation": {
@@ -6944,7 +6942,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "4f46de28fde63ee8",
       "match_score": 35,
       "evaluation": {
@@ -7009,7 +7007,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "08e207b3f5dee2e2",
       "match_score": 35,
       "evaluation": {
@@ -7069,7 +7067,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "b30eccdc75506184",
       "match_score": 35,
       "evaluation": {
@@ -7129,7 +7127,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "f729fb8c3621608e",
       "match_score": 32,
       "evaluation": {
@@ -7190,7 +7188,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "c4aa924be6cd6937",
       "match_score": 32,
       "evaluation": {
@@ -7255,7 +7253,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "13602df95d72ea73",
       "match_score": 32,
       "evaluation": {
@@ -7320,7 +7318,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "2c1c78325d30bd8a",
       "match_score": 32,
       "evaluation": {
@@ -7386,7 +7384,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "51797b5e3138e279",
       "match_score": 32,
       "evaluation": {
@@ -7446,7 +7444,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "e8819d2a1a271ff4",
       "match_score": 32,
       "evaluation": {
@@ -7511,7 +7509,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "702bd2f77d7da071",
       "match_score": 32,
       "evaluation": {
@@ -7571,7 +7569,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "6967a97ddc3b1449",
       "match_score": 32,
       "evaluation": {
@@ -7636,7 +7634,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "466590677a320233",
       "match_score": 32,
       "evaluation": {
@@ -7696,7 +7694,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "2a0c8e018f8265fa",
       "match_score": 32,
       "evaluation": {
@@ -7761,7 +7759,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "794d242c2566f686",
       "match_score": 32,
       "evaluation": {
@@ -7826,7 +7824,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "75d4895a9da1710c",
       "match_score": 32,
       "evaluation": {
@@ -7891,7 +7889,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "9b38bb50a1301810",
       "match_score": 32,
       "evaluation": {
@@ -7951,7 +7949,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "b7f0222599cfa9f2",
       "match_score": 32,
       "evaluation": {
@@ -8017,7 +8015,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "35f3e00926f601ee",
       "match_score": 32,
       "evaluation": {
@@ -8077,7 +8075,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "72377337e84db548",
       "match_score": 32,
       "evaluation": {
@@ -8142,7 +8140,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "3189c249983dd98c",
       "match_score": 32,
       "evaluation": {
@@ -8202,7 +8200,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "892c343170e4b0d7",
       "match_score": 32,
       "evaluation": {
@@ -8267,7 +8265,7 @@
       "deadline_text": "6 April 2026",
       "deadline": "2026-04-06",
       "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "0afa5793793d319f",
       "match_score": 28,
       "evaluation": {
@@ -8327,7 +8325,7 @@
       "deadline_text": "15 April 2026",
       "deadline": "2026-04-15",
       "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "5ffe78318b7213c9",
       "match_score": 28,
       "evaluation": {
@@ -8387,7 +8385,7 @@
       "deadline_text": "18 May 2026",
       "deadline": "2026-05-18",
       "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "acf44677c437a67b",
       "match_score": 28,
       "evaluation": {
@@ -8432,73 +8430,6 @@
       }
     },
     {
-      "id": "esa-jobs-intern-in-the-infrastructure-department-propulsion-tests-and",
-      "title": "Intern in the Infrastructure Department - Propulsion Tests and Services",
-      "source": "esa_jobs",
-      "source_label": "ESA Careers",
-      "url": "https://jobs.esa.int/job/Paris-Intern-in-the-Infrastructure-Department-Propulsion-Tests-and-Services/1452790433/",
-      "status": "Open",
-      "kind": "Intern",
-      "category": "Space Systems",
-      "location": "Paris, FR",
-      "summary": "Intern · Paris, FR",
-      "activity_dates": "",
-      "activity_start": "",
-      "deadline_text": "30 November 2026 23:59 CET/CEST",
-      "deadline": "2026-11-30",
-      "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
-      "content_hash": "f234b90ed5cc8b8b",
-      "match_score": 28,
-      "evaluation": {
-        "match_score": 28,
-        "justification": "Your AI/Data Science background and ESA-related projects (Sentinel-1 fusion, satellite tracking, ESA-Scout repo) show interest and Python skills that could support data aspects of testing, but the role demands propulsion engineering and test operations experience you lack. At the start of a three-year BSc with no aerospace or mechanical engineering coursework, you are not competitive for this specific internship today.",
-        "why_apply": [
-          "Direct exposure to ESA propulsion infrastructure and test facilities in Paris",
-          "Opportunity to apply satellite-data and Python skills to real test telemetry"
-        ],
-        "required_skills": [
-          "Propulsion systems knowledge and test procedures",
-          "Mechanical or aerospace engineering fundamentals",
-          "Data analysis for test instrumentation",
-          "Safety and quality protocols for high-pressure systems"
-        ],
-        "gaps": [
-          "No coursework or projects in propulsion, thermodynamics or rocket engines",
-          "Current BSc is AI/Data Science, not aerospace/mechanical engineering",
-          "Only first-year student status with limited technical depth",
-          "No demonstrated experience in hardware test environments"
-        ],
-        "checklist": [
-          {
-            "task": "Read the full job description and note every propulsion or test-specific requirement",
-            "effort": "1 hour",
-            "done_when": "List of 5-7 explicit technical requirements extracted"
-          },
-          {
-            "task": "Map your floodfusion and hfarm-satellite-tracking code to possible test-data use cases and prepare 3 concrete examples",
-            "effort": "4 hours",
-            "done_when": "One-page note ready for cover letter"
-          },
-          {
-            "task": "Contact the internship supervisor via ESA careers portal with a targeted question on data-analysis needs",
-            "effort": "30 minutes",
-            "done_when": "Email sent and logged"
-          }
-        ],
-        "key_deadlines": [
-          {
-            "label": "Application deadline",
-            "date": "2026-11-30"
-          }
-        ],
-        "model": "grok-4",
-        "evaluated_at": "2026-11-14T22:15:12Z",
-        "fingerprint": "86e85e02842a27ee",
-        "error": ""
-      }
-    },
-    {
       "id": "esa-jobs-intern-in-the-quality-department-human-spaceflight-safety-noo",
       "title": "Intern in the Quality Department - Human Spaceflight Safety",
       "source": "esa_jobs",
@@ -8514,7 +8445,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "0f9e1c5992465c51",
       "match_score": 28,
       "evaluation": {
@@ -8579,7 +8510,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "8da62259b15cf45c",
       "match_score": 28,
       "evaluation": {
@@ -8639,7 +8570,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "496f78cc862359a5",
       "match_score": 28,
       "evaluation": {
@@ -8699,7 +8630,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "2e16ccb2374337e5",
       "match_score": 28,
       "evaluation": {
@@ -8764,7 +8695,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "f11ac15be3baf70c",
       "match_score": 28,
       "evaluation": {
@@ -8824,7 +8755,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "c9919c5ee785d865",
       "match_score": 28,
       "evaluation": {
@@ -8884,7 +8815,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "df0f10d3d7f49e34",
       "match_score": 28,
       "evaluation": {
@@ -8949,7 +8880,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "ae7518f71be4f39d",
       "match_score": 28,
       "evaluation": {
@@ -9014,7 +8945,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "c40b6c2141f93f4c",
       "match_score": 28,
       "evaluation": {
@@ -9079,7 +9010,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "b5dca63b0a4c44c0",
       "match_score": 28,
       "evaluation": {
@@ -9139,7 +9070,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "f2eb39fcb6d2cd09",
       "match_score": 28,
       "evaluation": {
@@ -9199,7 +9130,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "b9c31bc931868f5c",
       "match_score": 28,
       "evaluation": {
@@ -9254,7 +9185,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "1bf2a9d09ec26b0a",
       "match_score": 28,
       "evaluation": {
@@ -9314,7 +9245,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "c8c79bcad0fa98f1",
       "match_score": 28,
       "evaluation": {
@@ -9379,7 +9310,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "1b18726ad310ce24",
       "match_score": 28,
       "evaluation": {
@@ -9439,7 +9370,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "fcbbe956a1114971",
       "match_score": 28,
       "evaluation": {
@@ -9499,7 +9430,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "88ba1d15edbe33a0",
       "match_score": 28,
       "evaluation": {
@@ -9559,7 +9490,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "8667bd05a5986024",
       "match_score": 28,
       "evaluation": {
@@ -9604,6 +9535,73 @@
       }
     },
     {
+      "id": "esa-jobs-intern-in-the-infrastructure-department-propulsion-tests-and",
+      "title": "Intern in the Infrastructure Department - Propulsion Tests and Services",
+      "source": "esa_jobs",
+      "source_label": "ESA Careers",
+      "url": "https://jobs.esa.int/job/Paris-Intern-in-the-Infrastructure-Department-Propulsion-Tests-and-Services/1452790433/",
+      "status": "Open",
+      "kind": "Intern",
+      "category": "Space Systems",
+      "location": "Paris, FR",
+      "summary": "Intern · Paris, FR",
+      "activity_dates": "",
+      "activity_start": "",
+      "deadline_text": "30 November 2026 23:59 CET/CEST",
+      "deadline": "2026-11-30",
+      "first_seen": "2026-11-14T22:16:23Z",
+      "last_seen": "2026-11-29T15:23:21Z",
+      "content_hash": "f234b90ed5cc8b8b",
+      "match_score": 28,
+      "evaluation": {
+        "match_score": 28,
+        "justification": "Your AI/Data Science background and ESA-related projects (Sentinel-1 fusion, satellite tracking, ESA-Scout repo) show interest and Python skills that could support data aspects of testing, but the role demands propulsion engineering and test operations experience you lack. At the start of a three-year BSc with no aerospace or mechanical engineering coursework, you are not competitive for this specific internship today.",
+        "why_apply": [
+          "Direct exposure to ESA propulsion infrastructure and test facilities in Paris",
+          "Opportunity to apply satellite-data and Python skills to real test telemetry"
+        ],
+        "required_skills": [
+          "Propulsion systems knowledge and test procedures",
+          "Mechanical or aerospace engineering fundamentals",
+          "Data analysis for test instrumentation",
+          "Safety and quality protocols for high-pressure systems"
+        ],
+        "gaps": [
+          "No coursework or projects in propulsion, thermodynamics or rocket engines",
+          "Current BSc is AI/Data Science, not aerospace/mechanical engineering",
+          "Only first-year student status with limited technical depth",
+          "No demonstrated experience in hardware test environments"
+        ],
+        "checklist": [
+          {
+            "task": "Read the full job description and note every propulsion or test-specific requirement",
+            "effort": "1 hour",
+            "done_when": "List of 5-7 explicit technical requirements extracted"
+          },
+          {
+            "task": "Map your floodfusion and hfarm-satellite-tracking code to possible test-data use cases and prepare 3 concrete examples",
+            "effort": "4 hours",
+            "done_when": "One-page note ready for cover letter"
+          },
+          {
+            "task": "Contact the internship supervisor via ESA careers portal with a targeted question on data-analysis needs",
+            "effort": "30 minutes",
+            "done_when": "Email sent and logged"
+          }
+        ],
+        "key_deadlines": [
+          {
+            "label": "Application deadline",
+            "date": "2026-11-30"
+          }
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-11-14T22:15:12Z",
+        "fingerprint": "86e85e02842a27ee",
+        "error": ""
+      }
+    },
+    {
       "id": "esa-jobs-intern-in-the-eu-relations-office-in-brussels-bruxelles-be",
       "title": "Intern in the EU Relations Office in Brussels",
       "source": "esa_jobs",
@@ -9619,7 +9617,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "b0886ccaa8959872",
       "match_score": 25,
       "evaluation": {
@@ -9679,7 +9677,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "d9464939851f4811",
       "match_score": 25,
       "evaluation": {
@@ -9744,7 +9742,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "90d9b5bb0930c816",
       "match_score": 25,
       "evaluation": {
@@ -9809,7 +9807,7 @@
       "deadline_text": "15 May 2026",
       "deadline": "2026-05-15",
       "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "449645db0dd84c80",
       "match_score": 22,
       "evaluation": {
@@ -9869,7 +9867,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "348fb9fb72e052da",
       "match_score": 22,
       "evaluation": {
@@ -9929,7 +9927,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "393e2345833a70cb",
       "match_score": 22,
       "evaluation": {
@@ -9994,7 +9992,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "1b026db493f67402",
       "match_score": 22,
       "evaluation": {
@@ -10054,7 +10052,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "4b16a292428f3683",
       "match_score": 22,
       "evaluation": {
@@ -10119,7 +10117,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "40aad1ed83ced79e",
       "match_score": 22,
       "evaluation": {
@@ -10179,7 +10177,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "4c60445067f584ae",
       "match_score": 22,
       "evaluation": {
@@ -10239,7 +10237,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "f8b5c7dcbcc4662c",
       "match_score": 22,
       "evaluation": {
@@ -10299,7 +10297,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "f85e7c2b29cfee8f",
       "match_score": 22,
       "evaluation": {
@@ -10359,7 +10357,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "75a3234dde7773aa",
       "match_score": 22,
       "evaluation": {
@@ -10419,7 +10417,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "641efc4d97b5f040",
       "match_score": 22,
       "evaluation": {
@@ -10484,7 +10482,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "b9499cca82b8c6b9",
       "match_score": 22,
       "evaluation": {
@@ -10549,7 +10547,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "449627db03c99076",
       "match_score": 22,
       "evaluation": {
@@ -10609,7 +10607,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "32d0c27d07a40493",
       "match_score": 22,
       "evaluation": {
@@ -10669,7 +10667,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "7729b3c3ff6cf1c8",
       "match_score": 22,
       "evaluation": {
@@ -10734,7 +10732,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "65d52697eeead876",
       "match_score": 22,
       "evaluation": {
@@ -10794,7 +10792,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "b30255e09e8f5f9c",
       "match_score": 22,
       "evaluation": {
@@ -10859,7 +10857,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "7a700c90061cd129",
       "match_score": 15,
       "evaluation": {
@@ -10918,7 +10916,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "cd54171db056f342",
       "match_score": 15,
       "evaluation": {
@@ -10985,7 +10983,7 @@
       "deadline_text": "30 November 2026 23:59 CET/CEST",
       "deadline": "2026-11-30",
       "first_seen": "2026-11-14T22:16:23Z",
-      "last_seen": "2026-11-28T23:35:26Z",
+      "last_seen": "2026-11-29T15:23:21Z",
       "content_hash": "57fb1963cc284430",
       "match_score": 12,
       "evaluation": {
@@ -11038,7 +11036,7 @@
       "previous_status": "",
       "match_score": 85,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Earth-Observation-Projects-Department-CHIME-Enhanced-Spatial-Detection-Capabilities/1452878733/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11048,17 +11046,17 @@
       "previous_status": "",
       "match_score": 85,
       "url": "https://jobs.esa.int/job/Frascati-Intern-in-the-Copernicus-Space-Office/1452875833/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
-      "opportunity_id": "esa-jobs-intern-in-the-software-and-artificial-intelligence-team-data",
-      "title": "Intern in the Software and Artificial Intelligence Team - Data Management and AI Readiness",
+      "opportunity_id": "esa-jobs-intern-in-the-climate-action-sustainability-and-science-depar",
+      "title": "Intern in the Climate Action, Sustainability and Science Department - Harmony Mission",
       "status": "Open",
       "previous_status": "",
       "match_score": 82,
-      "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Software-and-Artificial-Intelligence-Team-Data-Management-and-AI-Readiness/1452994833/",
-      "detail": "Deadline in 2 day(s)"
+      "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Climate-Action%2C-Sustainability-and-Science-Department-Harmony-Mission/1452877633/",
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11068,7 +11066,17 @@
       "previous_status": "",
       "match_score": 82,
       "url": "https://jobs.esa.int/job/Villanueva-de-la-Ca%C3%B1ada-Intern-in-the-Science-Engagement-and-Oversight-Office-CESAR-Telescope-Operations-and-Education/1452873733/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
+    },
+    {
+      "kind": "deadline_soon",
+      "opportunity_id": "esa-jobs-intern-in-the-software-and-artificial-intelligence-team-data",
+      "title": "Intern in the Software and Artificial Intelligence Team - Data Management and AI Readiness",
+      "status": "Open",
+      "previous_status": "",
+      "match_score": 82,
+      "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Software-and-Artificial-Intelligence-Team-Data-Management-and-AI-Readiness/1452994833/",
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11078,7 +11086,7 @@
       "previous_status": "",
       "match_score": 78,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Future-Missions-Department-Market-Intelligence-and-Data-Infrastructure/1452921033/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11088,7 +11096,7 @@
       "previous_status": "",
       "match_score": 78,
       "url": "https://jobs.esa.int/job/Darmstadt-Intern-in-the-Mission-Operations-Department-Python-Tools-for-Earth-Explorer-Flight-Operations/1452799933/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11098,7 +11106,7 @@
       "previous_status": "",
       "match_score": 78,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Technology-Department-Accelerate-and-Innovation-Technology-Team/1452882033/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11108,7 +11116,7 @@
       "previous_status": "",
       "match_score": 78,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Digital%2C-Data-and-Information-Technology-Department-Data-and-Apps-Factory/1452793833/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11118,37 +11126,7 @@
       "previous_status": "",
       "match_score": 78,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Future-Missions-and-Architecture-Department-EO-Constellation-Analysis-Tool/1452876233/",
-      "detail": "Deadline in 2 day(s)"
-    },
-    {
-      "kind": "deadline_soon",
-      "opportunity_id": "esa-jobs-intern-in-the-caves-pangaea-team-machine-learning-development",
-      "title": "Intern in the CAVES & PANGAEA Team - Machine Learning Development",
-      "status": "Open",
-      "previous_status": "",
-      "match_score": 72,
-      "url": "https://jobs.esa.int/job/Porz-Wahn-Intern-in-the-CAVES-&-PANGAEA-Team-Machine-Learning-Development/1453000933/",
-      "detail": "Deadline in 2 day(s)"
-    },
-    {
-      "kind": "deadline_soon",
-      "opportunity_id": "esa-jobs-intern-in-the-exploration-science-office-data-infrastructure",
-      "title": "Intern in the Exploration Science Office - Data Infrastructure",
-      "status": "Open",
-      "previous_status": "",
-      "match_score": 72,
-      "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Exploration-Science-Office-Data-Infrastructure/1452988233/",
-      "detail": "Deadline in 2 day(s)"
-    },
-    {
-      "kind": "deadline_soon",
-      "opportunity_id": "esa-jobs-intern-in-the-climate-action-sustainability-and-science-depar",
-      "title": "Intern in the Climate Action, Sustainability and Science Department - ROSE-L Mission",
-      "status": "Open",
-      "previous_status": "",
-      "match_score": 72,
-      "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Climate-Action%2C-Sustainability-and-Science-Department-ROSE-L-Mission/1452877833/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11158,7 +11136,7 @@
       "previous_status": "",
       "match_score": 72,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-AI-enabled-Scientific-Knowledge-Management-and-Discovery/1452989133/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11168,7 +11146,7 @@
       "previous_status": "",
       "match_score": 72,
       "url": "https://jobs.esa.int/job/Redu-Intern-in-the-Mission-Operations-Department-Automated-Tools-for-ESEC-SmallSat-Operations/1452800833/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11178,7 +11156,27 @@
       "previous_status": "",
       "match_score": 72,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-ESA-Education-Office-Inspiration-and-Education-Outreach/1452811333/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
+    },
+    {
+      "kind": "deadline_soon",
+      "opportunity_id": "esa-jobs-intern-in-the-caves-pangaea-team-machine-learning-development",
+      "title": "Intern in the CAVES & PANGAEA Team - Machine Learning Development",
+      "status": "Open",
+      "previous_status": "",
+      "match_score": 72,
+      "url": "https://jobs.esa.int/job/Porz-Wahn-Intern-in-the-CAVES-&-PANGAEA-Team-Machine-Learning-Development/1453000933/",
+      "detail": "Deadline in 1 day(s)"
+    },
+    {
+      "kind": "deadline_soon",
+      "opportunity_id": "esa-jobs-intern-in-the-exploration-science-office-data-infrastructure",
+      "title": "Intern in the Exploration Science Office - Data Infrastructure",
+      "status": "Open",
+      "previous_status": "",
+      "match_score": 72,
+      "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Exploration-Science-Office-Data-Infrastructure/1452988233/",
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11188,7 +11186,7 @@
       "previous_status": "",
       "match_score": 68,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Earth-Observation-Projects-Department-Event-Aware-On-Board-Processing-for-CHIME/1452878233/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11198,7 +11196,7 @@
       "previous_status": "",
       "match_score": 68,
       "url": "https://jobs.esa.int/job/Darmstadt-Intern-in-the-Ground-Systems-Engineering-&-Innovation-Department-Visualisation-and-Communication/1452808133/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11208,7 +11206,7 @@
       "previous_status": "",
       "match_score": 68,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Earth-Observation-Projects-Department-CO2M-mission/1452878833/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11218,7 +11216,7 @@
       "previous_status": "",
       "match_score": 68,
       "url": "https://jobs.esa.int/job/Harwell-Intern-in-Space-Applications-for-the-Mobility-Sector/1452920233/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11228,7 +11226,7 @@
       "previous_status": "",
       "match_score": 68,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Future-Missions-and-Architecture-Department-Knowledge-Centric-Mission-Engineering/1452876333/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11238,7 +11236,7 @@
       "previous_status": "",
       "match_score": 68,
       "url": "https://jobs.esa.int/job/Darmstadt-Intern-in-the-Mission-Operations-Department-Infrastructure-Analytics-and-Anomaly-Detection/1452801333/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11248,7 +11246,7 @@
       "previous_status": "",
       "match_score": 68,
       "url": "https://jobs.esa.int/job/Villanueva-de-la-Ca%C3%B1ada-Intern-in-the-Science-Operations-Department-Discovering-Astronomical-Anomalies-with-AnomalyMatch/1452874433/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11258,7 +11256,7 @@
       "previous_status": "",
       "match_score": 68,
       "url": "https://jobs.esa.int/job/Darmstadt-Intern-in-the-Mission-Operations-Department-Web-Based-Operations-Tools/1452807333/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11268,7 +11266,7 @@
       "previous_status": "",
       "match_score": 68,
       "url": "https://jobs.esa.int/job/Harwell-Intern-in-the-Vulcan-Team/1452998633/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11278,7 +11276,7 @@
       "previous_status": "",
       "match_score": 68,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Systems-Department-AI-and-Data-Science-Section/1452886633/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11288,7 +11286,7 @@
       "previous_status": "",
       "match_score": 68,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Technology-Department-Advanced-Concepts-Team/1452881833/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11298,7 +11296,7 @@
       "previous_status": "",
       "match_score": 68,
       "url": "https://jobs.esa.int/job/Porz-Wahn-Intern-in-Exploration-Science-Strategy/1452986933/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11308,7 +11306,7 @@
       "previous_status": "",
       "match_score": 68,
       "url": "https://jobs.esa.int/job/Frascati-Intern-in-the-Mission-Management-and-Ground-Segment-Department-Common-Services-Section/1452876433/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11318,7 +11316,7 @@
       "previous_status": "",
       "match_score": 67,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Space-Safety-Programme-Mission-Implementation-Division-%28Clear-Space-1%29/1452795033/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11328,7 +11326,7 @@
       "previous_status": "",
       "match_score": 62,
       "url": "https://jobs.esa.int/job/Harwell-Intern-in-the-Spaceship-ECSAT-team/1452998933/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11338,7 +11336,7 @@
       "previous_status": "",
       "match_score": 62,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-RNC-Projects-Department-Genesis-Project-Team/1452922833/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11348,7 +11346,7 @@
       "previous_status": "",
       "match_score": 62,
       "url": "https://jobs.esa.int/job/Darmstadt-Intern-in-the-Mission-Operations-Department-ExoMars-Time-Correlation-Evolution-Data-Analysis/1452806733/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11358,7 +11356,7 @@
       "previous_status": "",
       "match_score": 62,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Galileo-and-EGNOS-Programme-Department-Digital-Transformation/1452922133/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11368,7 +11366,7 @@
       "previous_status": "",
       "match_score": 62,
       "url": "https://jobs.esa.int/job/Porz-Wahn-Intern-in-the-Robotics-and-IoT-Lab/1452995833/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11378,7 +11376,7 @@
       "previous_status": "",
       "match_score": 62,
       "url": "https://jobs.esa.int/job/Frascati-Intern-in-the-Communication-Department-Brand-Engagement-Office/1452918833/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11388,7 +11386,7 @@
       "previous_status": "",
       "match_score": 62,
       "url": "https://jobs.esa.int/job/Porz-Wahn-Intern-in-the-CAVES-&-PANGAEA-Team-Development-of-the-PANGAEA-Analytical-Toolset/1453000733/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11398,7 +11396,7 @@
       "previous_status": "",
       "match_score": 62,
       "url": "https://jobs.esa.int/job/Porz-Wahn-Intern-in-the-Spaceship-EAC-Team/1452993533/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11408,7 +11406,7 @@
       "previous_status": "",
       "match_score": 62,
       "url": "https://jobs.esa.int/job/Redu-Intern-in-the-ESA-Education-Office-STEM-Education%2C-Didactics-and-E-Learning-for-Teachers/1452794633/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11418,7 +11416,7 @@
       "previous_status": "",
       "match_score": 62,
       "url": "https://jobs.esa.int/job/Villanueva-de-la-Ca%C3%B1ada-Intern-in-the-Science-Operations-Department-Mission-Management-and-Science-Operations-Division/1452875533/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11428,7 +11426,7 @@
       "previous_status": "",
       "match_score": 62,
       "url": "https://jobs.esa.int/job/Frascati-Intern-in-the-Space-Safety-Programme-Planetary-Defence-Office-Bringing-Lost-Asteroids-Back/1452797533/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11438,7 +11436,7 @@
       "previous_status": "",
       "match_score": 62,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Galileo-and-EGNOS-Programme-Department-Artificial-Intelligence/1452922033/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11448,17 +11446,7 @@
       "previous_status": "",
       "match_score": 62,
       "url": "https://jobs.esa.int/job/Darmstadt-Intern-in-the-Mission-Operations-Department-Astrophysics-Missions-Division-Spacecraft-Operations/1452799333/",
-      "detail": "Deadline in 2 day(s)"
-    },
-    {
-      "kind": "deadline_soon",
-      "opportunity_id": "esa-jobs-intern-in-the-electrical-department-data-handling-systems-sec",
-      "title": "Intern in the Electrical Department - Data Handling Systems Section",
-      "status": "Open",
-      "previous_status": "",
-      "match_score": 62,
-      "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Electrical-Department-Data-Handling-Systems-Section/1452880133/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11468,7 +11456,7 @@
       "previous_status": "",
       "match_score": 58,
       "url": "https://jobs.esa.int/job/Villanueva-de-la-Ca%C3%B1ada-Intern-in-the-Science-Operations-Department-Solar-Orbiter-App-Development/1452874833/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11478,7 +11466,7 @@
       "previous_status": "",
       "match_score": 58,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Exploration-Science-Office-Assessment-of-Societal-Benefits-of-Exploration-Science/1452988833/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11488,7 +11476,7 @@
       "previous_status": "",
       "match_score": 58,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Quality-Department-Software-Product-Assurance-Section/1452883233/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11498,7 +11486,7 @@
       "previous_status": "",
       "match_score": 58,
       "url": "https://jobs.esa.int/job/Darmstadt-Intern-in-the-Mission-Operations-Department-Space-Weather-&-OPS-SAT-Lab-Mission-Operations/1452799733/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11508,7 +11496,7 @@
       "previous_status": "",
       "match_score": 52,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-ExPeRT-Mars-Exploration-Studies-Team/1452997633/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11518,7 +11506,7 @@
       "previous_status": "",
       "match_score": 52,
       "url": "https://jobs.esa.int/job/Villanueva-de-la-Ca%C3%B1ada-Intern-in-the-Science-Operations-Department-AI-Automation-of-Product-Assurance-&-Quality-Engineering/1452874133/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11528,7 +11516,7 @@
       "previous_status": "",
       "match_score": 52,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Systems-Department-Space-Systems-Section/1452887733/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11538,7 +11526,7 @@
       "previous_status": "",
       "match_score": 52,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Galileo-and-Egnos-Programme-Department-AI-for-Galileo-System-Engineering-and-MBSE/1452922733/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11548,17 +11536,7 @@
       "previous_status": "",
       "match_score": 52,
       "url": "https://jobs.esa.int/job/Villanueva-de-la-Ca%C3%B1ada-Intern-in-the-Science-Engagement-and-Oversight-Office-Innovative-BepiColombo-Science-Communication/1452871933/",
-      "detail": "Deadline in 2 day(s)"
-    },
-    {
-      "kind": "deadline_soon",
-      "opportunity_id": "esa-jobs-intern-in-the-communication-department-outreach-activities-fo",
-      "title": "Intern in the Communication Department - Outreach Activities for Italian Audiences",
-      "status": "Open",
-      "previous_status": "",
-      "match_score": 52,
-      "url": "https://jobs.esa.int/job/Frascati-Intern-in-the-Communication-Department-Outreach-Activities-for-Italian-Audiences/1452919133/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11568,7 +11546,7 @@
       "previous_status": "",
       "match_score": 52,
       "url": "https://jobs.esa.int/job/Darmstadt-Intern-in-the-Space-Safety-Programme-Space-Debris-Office/1452797833/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11578,7 +11556,7 @@
       "previous_status": "",
       "match_score": 52,
       "url": "https://jobs.esa.int/job/Harwell-Intern-in-the-Commercial-Partnerships-Department-AI-and-Robotics-Space-for-5G6G/1452920133/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11588,7 +11566,27 @@
       "previous_status": "",
       "match_score": 52,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Science-Engagement-and-Oversight-Office-A-Logarithmic-Map-of-the-Gaia-DR4-Universe/1452872333/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
+    },
+    {
+      "kind": "deadline_soon",
+      "opportunity_id": "esa-jobs-intern-in-the-electrical-department-data-handling-systems-sec",
+      "title": "Intern in the Electrical Department - Data Handling Systems Section",
+      "status": "Open",
+      "previous_status": "",
+      "match_score": 52,
+      "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Electrical-Department-Data-Handling-Systems-Section/1452880133/",
+      "detail": "Deadline in 1 day(s)"
+    },
+    {
+      "kind": "deadline_soon",
+      "opportunity_id": "esa-jobs-intern-in-the-communication-department-outreach-activities-fo",
+      "title": "Intern in the Communication Department - Outreach Activities for Italian Audiences",
+      "status": "Open",
+      "previous_status": "",
+      "match_score": 52,
+      "url": "https://jobs.esa.int/job/Frascati-Intern-in-the-Communication-Department-Outreach-Activities-for-Italian-Audiences/1452919133/",
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11598,7 +11596,7 @@
       "previous_status": "",
       "match_score": 48,
       "url": "https://jobs.esa.int/job/Paris-Intern-in-the-Ariane-6-Department-Ariane-Mission-and-System-Engineering-Division/1452792833/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11608,7 +11606,7 @@
       "previous_status": "",
       "match_score": 48,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Systems-Department-End-to-End-Systems-Communications-Section/1452888433/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11618,7 +11616,7 @@
       "previous_status": "",
       "match_score": 48,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Commercialisation-Acceleration-Dept_-Entrepreneurship-&-Business-Incubation-Office/1452919733/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11628,7 +11626,7 @@
       "previous_status": "",
       "match_score": 48,
       "url": "https://jobs.esa.int/job/Darmstadt-Intern-in-the-Operations-Strategy-and-Coordination-Office-Innovation-and-Knowledge-Management/1452810933/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11638,7 +11636,7 @@
       "previous_status": "",
       "match_score": 48,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Lunar-Science-Office-Landing-Site-Assessment-for-Future-Robotic-Exploration-Missions/1452992733/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11648,7 +11646,7 @@
       "previous_status": "",
       "match_score": 48,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Exploration-Strategy-Office-Strategic-Communication-Support/1452998233/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11658,7 +11656,7 @@
       "previous_status": "",
       "match_score": 48,
       "url": "https://jobs.esa.int/job/Darmstadt-Intern-in-the-Space-Safety-Programme-Space-Weather-Office/1452797933/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11668,7 +11666,7 @@
       "previous_status": "",
       "match_score": 48,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Space-Safety-Programme-Clean-Space-Office/1452796833/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11678,7 +11676,7 @@
       "previous_status": "",
       "match_score": 48,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Secure-Connectivity-Department-Payload-Section/1452921733/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11688,7 +11686,7 @@
       "previous_status": "",
       "match_score": 48,
       "url": "https://jobs.esa.int/job/Darmstadt-Intern-in-the-Mission-Operations-Department-JUICE-Flight-Control-Team/1452802433/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11698,7 +11696,7 @@
       "previous_status": "",
       "match_score": 48,
       "url": "https://jobs.esa.int/job/Paris-Intern-in-the-Space-Safety-Programme-Coordination-Office/1452799133/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11708,7 +11706,7 @@
       "previous_status": "",
       "match_score": 48,
       "url": "https://jobs.esa.int/job/Darmstadt-Intern-in-the-Mission-Operations-Department-Deep-Space-and-External-Services-Section/1452801633/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11718,7 +11716,7 @@
       "previous_status": "",
       "match_score": 47,
       "url": "https://jobs.esa.int/job/Toulouse-Intern-in-the-Galileo-and-EGNOS-Programme-Department-System-Engineering-Section/1452922933/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11728,7 +11726,7 @@
       "previous_status": "",
       "match_score": 47,
       "url": "https://jobs.esa.int/job/Darmstadt-Intern-in-the-Mission-Operations-Department-Solar-Orbiter-Mission-Planning-System-Automation/1452802833/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11738,7 +11736,7 @@
       "previous_status": "",
       "match_score": 47,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Future-Missions-Department-NoovaMoon-Project/1452922433/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11748,7 +11746,7 @@
       "previous_status": "",
       "match_score": 47,
       "url": "https://jobs.esa.int/job/Darmstadt-Intern-in-the-Communication-Department-Digital-Content-and-Outreach-for-International-Audiences/1452918633/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11758,17 +11756,7 @@
       "previous_status": "",
       "match_score": 45,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Utilisation-and-Enabled-Science-Team-ACES-Data-Analysis-Support/1452989633/",
-      "detail": "Deadline in 2 day(s)"
-    },
-    {
-      "kind": "deadline_soon",
-      "opportunity_id": "esa-jobs-intern-in-the-systems-department-development-of-pvt-algorithm",
-      "title": "Intern in the Systems Department - Development of PVT Algorithms for Lunar Users",
-      "status": "Open",
-      "previous_status": "",
-      "match_score": 42,
-      "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Systems-Department-Development-of-PVT-Algorithms-for-Lunar-Users/1452888133/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11778,7 +11766,7 @@
       "previous_status": "",
       "match_score": 42,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Mechanical-Department-Robotics-Section/1452884433/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11788,7 +11776,7 @@
       "previous_status": "",
       "match_score": 42,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Future-Missions-and-Architecture-Department-System-Architect-Office/1452875933/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11798,7 +11786,7 @@
       "previous_status": "",
       "match_score": 42,
       "url": "https://jobs.esa.int/job/Darmstadt-Intern-in-the-Mission-Operations-Department-ESTRACK-Stations-and-Infrastructure-Section/1452802133/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11808,7 +11796,7 @@
       "previous_status": "",
       "match_score": 42,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Galileo-and-EGNOS-Programme-Department-Resilient-Navigation-Systems/1452921233/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11818,7 +11806,7 @@
       "previous_status": "",
       "match_score": 42,
       "url": "https://jobs.esa.int/job/Frascati-Intern-in-the-Vega-E-Programme-Division/1452793133/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11828,7 +11816,7 @@
       "previous_status": "",
       "match_score": 42,
       "url": "https://jobs.esa.int/job/Frascati-Intern-in-the-Communication-Department-Audio-Visual-Archiving/1452919333/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11838,7 +11826,7 @@
       "previous_status": "",
       "match_score": 42,
       "url": "https://jobs.esa.int/job/Porz-Wahn-Intern-in-the-LUNA-Analog-Facility-Team/1452999533/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11848,7 +11836,7 @@
       "previous_status": "",
       "match_score": 42,
       "url": "https://jobs.esa.int/job/Darmstadt-Intern-in-the-Flight-Dynamics-Division-Science-Mission-Support-Section/1452809733/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11858,7 +11846,7 @@
       "previous_status": "",
       "match_score": 42,
       "url": "https://jobs.esa.int/job/Porz-Wahn-Intern-in-the-Space-Training-Team-Video-and-Multimedia-Production/1452999833/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11868,7 +11856,7 @@
       "previous_status": "",
       "match_score": 42,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Galileo-and-EGNOS-Programme-Department-Hybrid-and-Resilient-PNT-Systems-Evolution/1452921133/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11878,7 +11866,7 @@
       "previous_status": "",
       "match_score": 42,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Systems-Department-Concurrent-Engineering-and-Future-Missions-Section/1452886733/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11888,7 +11876,17 @@
       "previous_status": "",
       "match_score": 42,
       "url": "https://jobs.esa.int/job/Paris-Intern-in-the-External-Relations-Department/1452875233/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
+    },
+    {
+      "kind": "deadline_soon",
+      "opportunity_id": "esa-jobs-intern-in-the-systems-department-development-of-pvt-algorithm",
+      "title": "Intern in the Systems Department - Development of PVT Algorithms for Lunar Users",
+      "status": "Open",
+      "previous_status": "",
+      "match_score": 42,
+      "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Systems-Department-Development-of-PVT-Algorithms-for-Lunar-Users/1452888133/",
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11898,7 +11896,7 @@
       "previous_status": "",
       "match_score": 38,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Mechanical-Department-Mechanisms-Section/1452886133/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11908,7 +11906,7 @@
       "previous_status": "",
       "match_score": 38,
       "url": "https://jobs.esa.int/job/Darmstadt-Intern-in-the-Ground-Systems-Eng_-&-Innovation-Dep_-Global-Interplanetary-Trajectory-Optimisation/1452808533/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11918,7 +11916,7 @@
       "previous_status": "",
       "match_score": 38,
       "url": "https://jobs.esa.int/job/Paris-Intern-in-the-Commercialisation-Department-Ventures-and-Finance-Office/1452920533/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11928,7 +11926,7 @@
       "previous_status": "",
       "match_score": 38,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Projects-Department-EnVision-ProjectVenus-Atmospheric-Variability-and-Gravity-Waves/1452872833/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11938,7 +11936,7 @@
       "previous_status": "",
       "match_score": 38,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Human-Exploration-Science-Office-Human-Research-Project-Management/1452990933/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11948,7 +11946,7 @@
       "previous_status": "",
       "match_score": 38,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-RNC-Projects-Department-LEO-PNT-Payload%2C-Signal-and-Frequencies-Team/1452922533/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11958,7 +11956,7 @@
       "previous_status": "",
       "match_score": 38,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Future-Missions-and-Architecture-Department-Microwave-Instruments-Section/1452877933/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11968,7 +11966,7 @@
       "previous_status": "",
       "match_score": 38,
       "url": "https://jobs.esa.int/job/Porz-Wahn-Intern-in-the-XR-Lab/1452996933/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11978,7 +11976,7 @@
       "previous_status": "",
       "match_score": 38,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Systems-Department-Navigation-Systems-Implementation-and-Validation-Section/1452888033/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11988,7 +11986,7 @@
       "previous_status": "",
       "match_score": 38,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Commercialisation-Department-Innovation-Services-Section/1452919833/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -11998,7 +11996,7 @@
       "previous_status": "",
       "match_score": 38,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-Visual-Communication%2C-Presentation-Design-and-Event-Coordination/1452882333/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12008,7 +12006,7 @@
       "previous_status": "",
       "match_score": 35,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Electrical-Department-AOCS-and-Pointing-Architecture-Section/1452879733/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12018,7 +12016,7 @@
       "previous_status": "",
       "match_score": 35,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Electrical-Department-Flight-Software-Section/1452880433/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12028,7 +12026,7 @@
       "previous_status": "",
       "match_score": 35,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Projects-Department-EnVision-Project-Thermo-Elastic-Modelling/1452872933/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12038,7 +12036,7 @@
       "previous_status": "",
       "match_score": 32,
       "url": "https://jobs.esa.int/job/Darmstadt-Intern-in-the-Space-Safety-Programme-Frequency-Management-Office/1452798333/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12048,7 +12046,7 @@
       "previous_status": "",
       "match_score": 32,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Industrial-Policy-and-Auditing-Department-SME-Section/1452888233/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12058,7 +12056,7 @@
       "previous_status": "",
       "match_score": 32,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Systems-Department-Zero-Debris-Approach-and-End-of-Life-Management/1452886933/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12068,7 +12066,7 @@
       "previous_status": "",
       "match_score": 32,
       "url": "https://jobs.esa.int/job/Paris-Intern-in-the-P120P160C-Team-Rocket-Propulsion-Indicators-and-Applications-of-Energetic-Materials/1452792733/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12078,7 +12076,7 @@
       "previous_status": "",
       "match_score": 32,
       "url": "https://jobs.esa.int/job/Paris-Intern-in-the-Future-Space-Transportation-Preparation-Department-Project-Support/1452790333/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12088,7 +12086,7 @@
       "previous_status": "",
       "match_score": 32,
       "url": "https://jobs.esa.int/job/Darmstadt-Intern-in-the-Mission-Operations-Department-XMM-Newton-and-INTEGRAL-Mission-Operations/1452799233/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12098,7 +12096,7 @@
       "previous_status": "",
       "match_score": 32,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Quality-Department-Space-Debris-Mitigation/1452882833/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12108,7 +12106,7 @@
       "previous_status": "",
       "match_score": 32,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Electrical-Department-Space-Environments-and-Effects-Section/1452881433/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12118,7 +12116,7 @@
       "previous_status": "",
       "match_score": 32,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Electrical-Department-Power-Systems-Architecture-Section/1452881333/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12128,7 +12126,7 @@
       "previous_status": "",
       "match_score": 32,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Quality-Department-Resilience%2C-Navigation-&-Communication-Product-Assurance-Section/1452883633/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12138,7 +12136,7 @@
       "previous_status": "",
       "match_score": 32,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Mechanical-Department-Life-Support-and-Physical-Sciences-Instrumentation-Section/1452884333/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12148,7 +12146,7 @@
       "previous_status": "",
       "match_score": 32,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Utilisation-&-Enabled-Science-Team-Modelling-Subsurface-CO%E2%82%82-&-Methane-Hydrates-on-Mars/1452990433/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12158,7 +12156,7 @@
       "previous_status": "",
       "match_score": 32,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Electrical-Department-GNC-Systems-Architecture-Section/1452880033/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12168,7 +12166,7 @@
       "previous_status": "",
       "match_score": 32,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Systems-Department-Navigation-Systems-Definition-Section/1452887133/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12178,7 +12176,7 @@
       "previous_status": "",
       "match_score": 32,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Future-Missions-Department-Astrophysics-Section-of-the-Prodex-Office/1452872533/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12188,7 +12186,7 @@
       "previous_status": "",
       "match_score": 32,
       "url": "https://jobs.esa.int/job/Villanueva-de-la-Ca%C3%B1ada-Intern-in-the-Science-Engagement-and-Oversight-Office-Evolution-of-Borealis-Planitia%2C-Mercury/1452873333/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12198,7 +12196,7 @@
       "previous_status": "",
       "match_score": 32,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Mechanical-Department-Opto-Electronics-Section/1452884233/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12208,17 +12206,7 @@
       "previous_status": "",
       "match_score": 32,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Systems-Department-Cost-Engineering-Section/1452887533/",
-      "detail": "Deadline in 2 day(s)"
-    },
-    {
-      "kind": "deadline_soon",
-      "opportunity_id": "esa-jobs-intern-in-the-infrastructure-department-propulsion-tests-and",
-      "title": "Intern in the Infrastructure Department - Propulsion Tests and Services",
-      "status": "Open",
-      "previous_status": "",
-      "match_score": 28,
-      "url": "https://jobs.esa.int/job/Paris-Intern-in-the-Infrastructure-Department-Propulsion-Tests-and-Services/1452790433/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12228,7 +12216,7 @@
       "previous_status": "",
       "match_score": 28,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Quality-Department-Human-Spaceflight-Safety/1452882733/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12238,7 +12226,7 @@
       "previous_status": "",
       "match_score": 28,
       "url": "https://jobs.esa.int/job/Paris-Intern-in-the-Strategy-Department-Strategy%2C-Sustainability%2C-and-Strategic-Foresight-Tracks/1452873833/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12248,7 +12236,7 @@
       "previous_status": "",
       "match_score": 28,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Mechanical-Department-Thermal-Control-Section/1452884733/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12258,7 +12246,7 @@
       "previous_status": "",
       "match_score": 28,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Mechanical-Department-Structures-Section/1452886433/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12268,7 +12256,7 @@
       "previous_status": "",
       "match_score": 28,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Mechanical-Department-Aerothermodynamics-and-Flight-Vehicles-Section/1452883733/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12278,7 +12266,7 @@
       "previous_status": "",
       "match_score": 28,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Systems-Department-Strategic-Materials-and-Chemicals-Regulatory-Risk-Analysis/1452887033/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12288,7 +12276,7 @@
       "previous_status": "",
       "match_score": 28,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Systems-Department-FDIR-System-Engineering/1452887833/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12298,7 +12286,7 @@
       "previous_status": "",
       "match_score": 28,
       "url": "https://jobs.esa.int/job/Paris-Intern-in-the-Director-General&apos;s-Cabinet/1452916833/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12308,7 +12296,7 @@
       "previous_status": "",
       "match_score": 28,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Mechanical-Department-Materials%2C-Environments-and-Contamination-Control-Section/1452885833/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12318,7 +12306,7 @@
       "previous_status": "",
       "match_score": 28,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Science-Contracts-Service/1452885533/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12328,7 +12316,7 @@
       "previous_status": "",
       "match_score": 28,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Technology-and-Commercialisation-Contracts-Division/1453009033/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12338,7 +12326,7 @@
       "previous_status": "",
       "match_score": 28,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Electrical-Department-Microelectronics-Section/1452880333/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12348,7 +12336,7 @@
       "previous_status": "",
       "match_score": 28,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Electrical-Department-Wave-Interaction-and-Propagation-Section/1452881033/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12358,7 +12346,7 @@
       "previous_status": "",
       "match_score": 28,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Electrical-Department-Equipment-and-Technology-Section/1452880833/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12368,7 +12356,7 @@
       "previous_status": "",
       "match_score": 28,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Communication-Department-Internal-Communication-Products-and-Channels-Office/1452918033/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12378,7 +12366,7 @@
       "previous_status": "",
       "match_score": 28,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Mechanical-Department-Optics-Section/1452884533/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12388,7 +12376,7 @@
       "previous_status": "",
       "match_score": 28,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Space-Resilience-Office-Space-Security-and-Geopolitical-Analysis/1452920833/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12398,7 +12386,17 @@
       "previous_status": "",
       "match_score": 28,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Engineering-Services-Section-Metrology-Laboratory/1452881633/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
+    },
+    {
+      "kind": "deadline_soon",
+      "opportunity_id": "esa-jobs-intern-in-the-infrastructure-department-propulsion-tests-and",
+      "title": "Intern in the Infrastructure Department - Propulsion Tests and Services",
+      "status": "Open",
+      "previous_status": "",
+      "match_score": 28,
+      "url": "https://jobs.esa.int/job/Paris-Intern-in-the-Infrastructure-Department-Propulsion-Tests-and-Services/1452790433/",
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12408,7 +12406,7 @@
       "previous_status": "",
       "match_score": 25,
       "url": "https://jobs.esa.int/job/Bruxelles-Intern-in-the-EU-Relations-Office-in-Brussels/1452866033/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12418,7 +12416,7 @@
       "previous_status": "",
       "match_score": 25,
       "url": "https://jobs.esa.int/job/Paris-Intern-in-the-Director-General&apos;s-Cabinet-Senior-Security-Coordinator&apos;s-Office/1452917433/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12428,7 +12426,7 @@
       "previous_status": "",
       "match_score": 25,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Audit-and-Evaluation-Department-Evaluation-Office/1452918233/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12438,7 +12436,7 @@
       "previous_status": "",
       "match_score": 22,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Legal-Services-Department-New-Initiatives-and-Commercialisation-Division/1452865033/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12448,7 +12446,7 @@
       "previous_status": "",
       "match_score": 22,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-ESA-Security-Office-Cyber-Internal-Audit-Section/1452793533/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12458,7 +12456,7 @@
       "previous_status": "",
       "match_score": 22,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Contracts-Department-Earth-Observation-Contracts-Service/1452884633/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12468,7 +12466,7 @@
       "previous_status": "",
       "match_score": 22,
       "url": "https://jobs.esa.int/job/Paris-Intern-in-the-Director-General&apos;s-Cabinet-Protocol-Office/1452917933/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12478,7 +12476,7 @@
       "previous_status": "",
       "match_score": 22,
       "url": "https://jobs.esa.int/job/Villigen-Intern-in-the-Intellectual-Assets-Strategic-Management-Office/1452920333/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12488,7 +12486,7 @@
       "previous_status": "",
       "match_score": 22,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Industrial-Policy-and-Auditing-Department-BUC-and-PMSO-Office-Corporate-Directorates/1452887633/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12498,7 +12496,7 @@
       "previous_status": "",
       "match_score": 22,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Industrial-Audit-Services-Office-Audit-Baseline-Services-Unit/1452887933/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12508,7 +12506,7 @@
       "previous_status": "",
       "match_score": 22,
       "url": "https://jobs.esa.int/job/Porz-Wahn-Intern-in-the-Human-Exploration-Science-Office-Blood-Flow-Restriction-Training/1452991033/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12518,7 +12516,7 @@
       "previous_status": "",
       "match_score": 22,
       "url": "https://jobs.esa.int/job/Frascati-Intern-in-the-Contracts-Department/1452986633/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12528,7 +12526,7 @@
       "previous_status": "",
       "match_score": 22,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Electrical-Department-Energy-Storage-Section/1452881133/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12538,7 +12536,7 @@
       "previous_status": "",
       "match_score": 22,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Mechanical-Department-Materials%2C-Manufacturing-and-Assembly-Section/1452886333/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12548,7 +12546,7 @@
       "previous_status": "",
       "match_score": 22,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Quality-Department-RAMS-Section/1452883033/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12558,7 +12556,7 @@
       "previous_status": "",
       "match_score": 22,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Electrical-Department-Antenna-and-Sub-millimetre-Waves-Section/1452880733/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12568,7 +12566,7 @@
       "previous_status": "",
       "match_score": 22,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Mechanical-Department-Propulsion-Engineering-Section/1452883933/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12578,7 +12576,7 @@
       "previous_status": "",
       "match_score": 22,
       "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Mechanical-Department-Thermal-Analysis-and-Verification-Section/1452885233/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12588,7 +12586,7 @@
       "previous_status": "",
       "match_score": 22,
       "url": "https://jobs.esa.int/job/Porz-Wahn-Intern-in-the-Human-Exploration-Science-Office-In-flight-Venous-Thrombosis-Countermeasures/1452991933/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12598,7 +12596,7 @@
       "previous_status": "",
       "match_score": 15,
       "url": "https://jobs.esa.int/job/Paris-Intern-in-the-Legal-Services-Department-Institutional-Law-Division/1452870133/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12608,7 +12606,7 @@
       "previous_status": "",
       "match_score": 15,
       "url": "https://jobs.esa.int/job/Paris-Intern-in-the-Director-General&apos;s-Cabinet-Translation-and-Terminology/1452917633/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     },
     {
       "kind": "deadline_soon",
@@ -12618,11 +12616,10 @@
       "previous_status": "",
       "match_score": 12,
       "url": "https://jobs.esa.int/job/Porz-Wahn-Intern-in-Real-Estate-and-Facilities-Management/1452794133/",
-      "detail": "Deadline in 2 day(s)"
+      "detail": "Deadline in 1 day(s)"
     }
   ],
   "errors": [
-    "esa_academy: no table rows found — markup may have changed",
-    "evaluation budget reached: 1 opportunities left unscored"
+    "esa_academy: no table rows found — markup may have changed"
   ]
 }
