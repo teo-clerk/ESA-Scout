@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_analyzed": "2026-12-07T16:50:25Z",
+  "last_analyzed": "2026-12-14T22:14:53Z",
   "countries": [
     "Spain",
     "Italy"
@@ -20,12 +20,12 @@
   "evaluated": true,
   "strong_fit_threshold": 70,
   "stats": {
-    "scanned": 701,
-    "matched": 348,
-    "evaluated": 147,
-    "strong_fit": 99,
-    "spain": 109,
-    "italy": 239
+    "scanned": 704,
+    "matched": 351,
+    "evaluated": 158,
+    "strong_fit": 109,
+    "spain": 110,
+    "italy": 241
   },
   "companies": [
     {
@@ -167,48 +167,6 @@
       }
     },
     {
-      "id": "exponet-ai-140579",
-      "entity_id": "140579",
-      "name": "ExpoNet AI",
-      "country": "Italy",
-      "country_code": "IT",
-      "city": "Padova",
-      "website": "",
-      "description": "ExpoNet AI is an Italian small and medium-sized enterprise specialising in AI-powered networking and routing software for satellite and hybrid communication systems. The company develops predictive, autonomous, and resource-efficient SATCOM solutions for constellation operators, space missions, and secure communication infrastructures.",
-      "entity_type": "Company",
-      "entity_size": "TBD",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/140579",
-      "domains": [
-        "Artificial Intelligence",
-        "Software"
-      ],
-      "matched_keywords": [
-        "artificial intelligence",
-        "software"
-      ],
-      "content_hash": "7e4018c6278a1d31",
-      "fit_score": 88,
-      "evaluation": {
-        "fit_score": 88,
-        "rationale": "ExpoNet AI's work on predictive AI for satellite networking directly matches your Python/ML skills and the ESA-Scout project on your GitHub, while their small size in Padova makes a speculative summer placement realistic. The overlap is stronger than most SMEs because your space-oriented side projects and AI pipeline experience map cleanly onto their SATCOM autonomy tools.",
-        "suggested_role": "AI for SATCOM routing intern",
-        "focus_areas": [
-          "Predictive networking models",
-          "Satellite data pipelines",
-          "Autonomous resource allocation"
-        ],
-        "outreach_tips": [
-          "Open by noting how your ESA-Scout repository could extend their constellation-operator solutions",
-          "Mention the Synapse multi-modal pipeline as transferable to processing hybrid SATCOM telemetry",
-          "State your summer 2027 availability and willingness to work from their Padova office"
-        ],
-        "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:54Z",
-        "fingerprint": "e3f0eba820230f80",
-        "error": ""
-      }
-    },
-    {
       "id": "geospatialx-141567",
       "entity_id": "141567",
       "name": "GeospatialX",
@@ -343,6 +301,48 @@
         "model": "grok-4",
         "evaluated_at": "2026-11-23T15:49:32Z",
         "fingerprint": "314c75c8b86c5f54",
+        "error": ""
+      }
+    },
+    {
+      "id": "moai-analytics-140718",
+      "entity_id": "140718",
+      "name": "MOAI Analytics",
+      "country": "Spain",
+      "country_code": "ES",
+      "city": "Barcelona",
+      "website": "",
+      "description": "MOAI Analytics is an SME specialised in EO-based analytics, climate-risk intelligence and applied AI for regulated markets. The company has experience in integrating satellite data into operational decision-support tools and in translating research outputs into deployable services.",
+      "entity_type": "Company",
+      "entity_size": "TBD",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/140718",
+      "domains": [
+        "Artificial Intelligence",
+        "Satellite Data"
+      ],
+      "matched_keywords": [
+        "artificial intelligence",
+        "satellite data"
+      ],
+      "content_hash": "4f7c605d87fe6f2e",
+      "fit_score": 88,
+      "evaluation": {
+        "fit_score": 88,
+        "rationale": "Your Sentinel-1 flood-mapping project and ESA-Scout repository demonstrate direct experience with the exact satellite-data and AI techniques MOAI Analytics applies to climate-risk tools, so a cold email to this Barcelona SME is worth the effort. Their small-team focus on turning EO research into deployable services leaves plausible room for a summer student who can already handle gated fusion pipelines and local model deployment.",
+        "suggested_role": "EO data pipeline and climate-risk AI intern",
+        "focus_areas": [
+          "Sentinel-1/2 fusion for flood and climate analytics",
+          "Local AI pipelines for operational decision-support tools",
+          "Applied EO integration for regulated markets"
+        ],
+        "outreach_tips": [
+          "Open by referencing your floodfusion gated cross-attention work on Sentinel-1 and optional Sentinel-2",
+          "Note your existing ESA-Scout repository and Barcelona connection from CIC Escola Batxillerats",
+          "Propose a concrete mini-project adapting your SciNet-style local models to their climate-risk decision-support workflow"
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-14T22:14:53Z",
+        "fingerprint": "685b81bae8b1da12",
         "error": ""
       }
     },
@@ -1166,7 +1166,7 @@
       "website": "https://graniot.com",
       "description": "Graniot Satellite Technologies S.L. is a geospatial analytics company based in Granada (Spain), founded in 2022. The company transforms satellite imagery into actionable insights through a cloud-based SaaS platform and REST API. Graniot specializes in three technical verticals: - Agriculture & Vegetation Monitoring – parcel mapping, crop and tree analytics, biomass and vegetation indices, and high-resolution monitoring to support agronomists and producers in optimizing field operations. - Deforestation Compliance & Supply Chain Verification – automated detection of deforestation and protected-area overlap for compliance with regulations such as the EU Deforestation Regulation (EUDR). Graniot integrates directly into existing traceability platforms, acting as a technical partner without requiring clients to build their own geospatial team. - Infrastructure and Territory Monitoring – remote supervision of works and land-use changes using high-resolution and very high-resolution satellite imagery, enabling visibility, progress analytics, and detection of materials or objects on the ground. Graniot’s value proposition focuses on delivering ready-to-use analytics, automated reporting, and seamless integration via API. The company has an international application scope and works with organizations in agriculture, agri-tech, sustainability, and infrastructure management.",
       "entity_type": "Company",
-      "entity_size": "TBD",
+      "entity_size": "Micro",
       "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/135125",
       "domains": [
         "Earth Observation",
@@ -1266,21 +1266,21 @@
       "fit_score": 85,
       "evaluation": {
         "fit_score": 85,
-        "rationale": "Your AI/ML pipeline work and ESA-Scout repository map directly onto Intella's satellite health diagnostics and anomaly-detection tools, making a cold approach worthwhile for a small Italian space-software SME. The Milano location and Italian-speaking student profile further improve the odds that a targeted 2027 summer proposal will be read.",
-        "suggested_role": "AI software intern for satellite telemetry analysis",
+        "rationale": "Intella's focus on AI-driven satellite health diagnostics and anomaly detection aligns closely with your Sentinel-1/2 fusion project and ESA-Scout repository, making a cold approach worthwhile for a small AI-software team. Your Python ML pipeline experience and Italian location in Venice further strengthen the fit for a speculative summer role.",
+        "suggested_role": "AI satellite diagnostics intern",
         "focus_areas": [
-          "Anomaly detection models",
+          "Satellite anomaly detection",
           "Python ML pipelines",
-          "Satellite data interfaces"
+          "Space data analysis"
         ],
         "outreach_tips": [
-          "Cite the ESA-Scout repo and how it relates to their health-diagnostics software",
-          "Reference the specific Intella mission statement on transforming satellite complexity into strategic assets",
-          "Propose a concrete summer 2027 project applying Whisper-style transcription or OpenCV techniques to telemetry logs"
+          "Mention your floodfusion Sentinel-1/2 gated cross-attention work in the first paragraph",
+          "Reference Intella's satellite health diagnostics tools from their homepage",
+          "Note your Venice base and willingness to collaborate on Milano-based projects"
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:48Z",
-        "fingerprint": "c28c16462b2ee4b8",
+        "evaluated_at": "2026-12-14T22:14:32Z",
+        "fingerprint": "4225914f528d5c08",
         "error": ""
       }
     },
@@ -1457,6 +1457,48 @@
         "model": "grok-4",
         "evaluated_at": "2026-12-07T16:50:12Z",
         "fingerprint": "d4a690cc8550767a",
+        "error": ""
+      }
+    },
+    {
+      "id": "lobelia-earth-s-l-84767",
+      "entity_id": "84767",
+      "name": "Lobelia Earth, S.L.",
+      "country": "Spain",
+      "country_code": "ES",
+      "city": "Barcelona",
+      "website": "https://www.lobelia.earth/",
+      "description": "Satellite data and computational intelligence to address climate challenges. We use Earth Observation data and climate projections for the assessment of vulnerabilities, risks and opportunities associated to climate scenarios for each particular case and region of interest. We work on monitoring, forecasting and planning, often from open and free data acquired by European satellites under the Copernicus programme.",
+      "entity_type": "Company",
+      "entity_size": "TBD",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/84767",
+      "domains": [
+        "Earth Observation",
+        "Satellite Data"
+      ],
+      "matched_keywords": [
+        "earth observation",
+        "satellite data"
+      ],
+      "content_hash": "148a02fda090f89d",
+      "fit_score": 85,
+      "evaluation": {
+        "fit_score": 85,
+        "rationale": "Your Sentinel-1/2 flood-mapping project and ESA-Scout repository align directly with Lobelia’s Copernicus-based climate-risk work, and a Barcelona-based SME of this size can realistically host a motivated second-year student for a short project. The match is not perfect because the company description emphasises end-user climate services rather than core model development.",
+        "suggested_role": "EO data pipeline intern",
+        "focus_areas": [
+          "Sentinel-1/2 processing",
+          "climate-risk ML models",
+          "open Copernicus data pipelines"
+        ],
+        "outreach_tips": [
+          "Reference your gated cross-attention fusion work on Sentinel-1 flood maps and ask whether they need similar calibration for one of their current regional assessments",
+          "Mention that you are based in the Barcelona area during summer and available for on-site work at their offices",
+          "Propose a concrete mini-project: extending your floodfusion pipeline to one of the climate-vulnerability indicators they publish"
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-14T22:14:27Z",
+        "fingerprint": "789eb5718b50b25c",
         "error": ""
       }
     },
@@ -1681,44 +1723,44 @@
       }
     },
     {
-      "id": "nuavis-technology-139910",
-      "entity_id": "139910",
-      "name": "NUAVIS Technology",
+      "id": "neural-terrena-s-l-141820",
+      "entity_id": "141820",
+      "name": "Neural Terrena, S.L.",
       "country": "Spain",
       "country_code": "ES",
-      "city": "San Sebastián",
-      "website": "",
-      "description": "NUAVIS is a technological company with a multidisciplinary team coming from worldwide recognized applied research entities. The team has more than 15 years of experience developing computer vision and machine learning solutions. The team has lead the design, development and deployment of several projects providing high added-value solutions to industrial environments with strong technical requirements. NUAVIS bets on the potential of emerging computer vision and machine learning for industrial and professional environments. Therefore, NUAVIS provides advanced visualization products that improve the productivity and efficiency of industrial processes. The commitment and quality of NUAVIS technical team guaranties that each deployment of a NUAVIS solution fulfills the highest expectations.",
+      "city": "León",
+      "website": "https://neuralterrena.com",
+      "description": "Neural Terrena is a Spanish technology company developing geospatial intelligence solutions that integrate Earth Observation, terrain analysis and environmental data to support situational awareness and decision-making. Its focus is on transforming EO-derived information into actionable insights for security, critical infrastructure and resilience applications.",
       "entity_type": "Company",
       "entity_size": "TBD",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/139910",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/141820",
       "domains": [
-        "Machine Learning",
-        "Computer Vision"
+        "Earth Observation",
+        "GIS"
       ],
       "matched_keywords": [
-        "machine learning",
-        "computer vision"
+        "earth observation",
+        "gis"
       ],
-      "content_hash": "8fca6ce8ca549dd1",
+      "content_hash": "f82cbf8b8d5b43d0",
       "fit_score": 85,
       "evaluation": {
         "fit_score": 85,
-        "rationale": "NUAVIS's 15+ years developing computer vision and machine learning solutions for demanding industrial environments overlaps directly with your OpenCV, Python ML pipelines, and Synapse project experience, and their research-derived team size makes a speculative student placement plausible. The Spain location and your native Spanish further improve response odds for a 2027 summer role.",
-        "suggested_role": "Computer Vision ML intern developing industrial inspection pipelines",
+        "rationale": "Your Sentinel-1/2 flood-mapping project with gated cross-attention and active ESA-Scout repo align directly with Neural Terrena’s EO-to-actionable-insight pipeline for resilience and infrastructure. As a small Spanish SME the company is likely to have capacity for a motivated student who can already handle satellite data and local ML models.",
+        "suggested_role": "EO data pipeline intern",
         "focus_areas": [
-          "Computer Vision with OpenCV",
-          "Machine Learning deployment in industry",
-          "Python AI data pipelines"
+          "Sentinel SAR/optical fusion",
+          "Geospatial ML for terrain analysis",
+          "Actionable insight generation"
         ],
         "outreach_tips": [
-          "Cite their leadership in deploying CV/ML projects for high-requirement industrial settings",
-          "Offer to extend your Synapse multi-modal pipeline work to their visualization products",
-          "Mention your Barcelona roots and availability for on-site work in San Sebastián"
+          "Reference the floodfusion cross-attention work and ask if they need help ingesting additional Sentinel scenes for their security or resilience products",
+          "Mention you are based in Spain and available on-site in León for summer 2027",
+          "Note their focus on critical-infrastructure applications and propose extending their terrain-analysis stack with your local-model pipeline experience"
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:24Z",
-        "fingerprint": "0857e7d526049c31",
+        "evaluated_at": "2026-12-14T22:14:35Z",
+        "fingerprint": "00d5cc14b19445d6",
         "error": ""
       }
     },
@@ -1746,21 +1788,21 @@
       "fit_score": 85,
       "evaluation": {
         "fit_score": 85,
-        "rationale": "Your OpenCV, Python ML pipeline work and ESA-Scout repository map directly onto Olorin’s real-time computer-vision systems for space-qualified welding inspection, and a compact Torino SME is realistically open to a summer student who can contribute immediately. The Italian location and aerospace focus further strengthen the case for a cold approach.",
-        "suggested_role": "Computer Vision quality-control intern",
+        "rationale": "Olorin’s real-time computer-vision pipelines for space-grade welding map directly onto your OpenCV, Python ML and Sentinel-fusion experience, and a micro-team in Torino is realistically open to a motivated local student who already works with ESA data. The space-industry certification angle also aligns with your ESA-Scout and satellite-tracking repositories, giving a credible hook for a cold email.",
+        "suggested_role": "Computer Vision & real-time inference intern",
         "focus_areas": [
-          "Computer Vision with OpenCV",
-          "Real-time AI pipelines",
-          "Aerospace process monitoring"
+          "Computer Vision for manufacturing",
+          "Edge AI deployment",
+          "ESA-compliant process monitoring"
         ],
         "outreach_tips": [
-          "Mention your ESA-Scout repo and how it could extend their welding-monitoring algorithms",
-          "Propose testing OpenCV-based defect detection on sample weld imagery they already capture",
-          "Note your Venice base and willingness to relocate to Torino for the summer"
+          "Reference their proprietary welding-monitoring hardware and note how your gated cross-attention fusion work on Sentinel-1/2 could extend to multi-modal process data",
+          "Mention you are based at H-Farm near Venice and available for on-site work in Torino during summer 2027",
+          "Point to the ESA-Scout repository and ask whether they need help ingesting or visualising the quality-control logs they already generate for aerospace customers"
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:39Z",
-        "fingerprint": "9a1a7ac5dfc70954",
+        "evaluated_at": "2026-12-14T22:14:17Z",
+        "fingerprint": "d6e57b0e9e3e62f9",
         "error": ""
       }
     },
@@ -1809,6 +1851,48 @@
         "model": "grok-4",
         "evaluated_at": "2026-11-23T15:49:47Z",
         "fingerprint": "63dc561c490e0fd1",
+        "error": ""
+      }
+    },
+    {
+      "id": "progressive-systems-srl-52010",
+      "entity_id": "52010",
+      "name": "PROGRESSIVE SYSTEMS SRL",
+      "country": "Italy",
+      "country_code": "IT",
+      "city": "Roma",
+      "website": "http://www.progressivesystems.it",
+      "description": "Service Firm - IT services - Outsourcing - Big Data Analytics - EO Data exploitation and Research support - Development and Validation support - Environmental monitoring services - Training - Infrastructure Design and Management - Cloud Computing, virtualisation, hosting - Business Process Re-engineering - Management Consulting",
+      "entity_type": "Company",
+      "entity_size": "TBD",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/52010",
+      "domains": [
+        "Earth Observation",
+        "Data Processing"
+      ],
+      "matched_keywords": [
+        "earth observation",
+        "data processing"
+      ],
+      "content_hash": "83808900febf7acc",
+      "fit_score": 85,
+      "evaluation": {
+        "fit_score": 85,
+        "rationale": "Your floodfusion Sentinel-1/2 fusion project and ESA-Scout repository map directly onto their EO Data exploitation and Big Data Analytics offerings, while your Python/ML pipeline experience fits their environmental monitoring and data-processing services. As an Italian ESA-registered SME they are a realistic target for a speculative approach even without posted internships.",
+        "suggested_role": "EO data pipeline intern",
+        "focus_areas": [
+          "Sentinel data fusion",
+          "Big Data Analytics for EO",
+          "Environmental monitoring"
+        ],
+        "outreach_tips": [
+          "Open by referencing your floodfusion calibration of Sentinel-1 flood maps against their EO exploitation work",
+          "Mention interest in their Development and Validation support activities",
+          "Note your local Python AI pipelines as relevant to their Cloud Computing and infrastructure services"
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-14T22:14:45Z",
+        "fingerprint": "5c714ab8734213be",
         "error": ""
       }
     },
@@ -1897,6 +1981,48 @@
         "model": "grok-4",
         "evaluated_at": "2026-12-07T16:48:31Z",
         "fingerprint": "bef5fb5534ad4e3c",
+        "error": ""
+      }
+    },
+    {
+      "id": "saturnalia-srl-137672",
+      "entity_id": "137672",
+      "name": "Saturnalia Srl",
+      "country": "Italy",
+      "country_code": "IT",
+      "city": "Pavia",
+      "website": "",
+      "description": "Saturnalia is an innovative SaaS platform that leverages daily satellite data and AI to empower stakeholders in agriculture, forestry, and land management. Accessible via multiple platforms (e.g. mobile devices), Saturnalia helps identifying anomalies, optimize resources like water and fertilizers, and streamline processes such as insurance claim assessments—all without the need for ground sensors. The service enhances efficiency, sustainability, and resilience across diverse landscapes globally.",
+      "entity_type": "Company",
+      "entity_size": "TBD",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/137672",
+      "domains": [
+        "Artificial Intelligence",
+        "Satellite Data"
+      ],
+      "matched_keywords": [
+        "artificial intelligence",
+        "satellite data"
+      ],
+      "content_hash": "3ee1a2ab3c3b7984",
+      "fit_score": 85,
+      "evaluation": {
+        "fit_score": 85,
+        "rationale": "Saturnalia's core work on daily satellite imagery and AI for anomaly detection in agriculture and forestry aligns closely with your Sentinel-1/2 fusion projects and flood-mapping pipelines, making a cold approach worthwhile for a small Italian SME. Their Pavia location and ESA supplier status further increase the chance that a motivated second-year student could secure a hands-on summer role.",
+        "suggested_role": "Satellite data & AI pipeline intern",
+        "focus_areas": [
+          "Sentinel data fusion",
+          "Anomaly detection models",
+          "Agricultural EO applications"
+        ],
+        "outreach_tips": [
+          "Reference your gated cross-attention fusion work on Sentinel-1/2 flood maps and note how it could extend to their daily anomaly detection service",
+          "Mention your hfarm-satellite-tracking repository and interest in scaling similar tools for their mobile SaaS platform",
+          "Highlight your Italian location at H-Farm Venice and availability for Summer 2027 to support on-site or hybrid collaboration"
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-14T22:14:30Z",
+        "fingerprint": "9ffa595abe1d367c",
         "error": ""
       }
     },
@@ -2077,6 +2203,48 @@
       }
     },
     {
+      "id": "truco-y-trufa-sl-142606",
+      "entity_id": "142606",
+      "name": "TRUCO Y TRUFA SL",
+      "country": "Spain",
+      "country_code": "ES",
+      "city": "MADRID",
+      "website": "https://www.trucoytrufa.es",
+      "description": "Truco y Trufa SL (T&T) is a Spanish SME based in Madrid. Its technology unit, t&tech, applies statistical modelling and machine learning to problems where labelled data is scarce, signals are weak, and decisions must be made under real constraints. Current work spans unsupervised anomaly detection in time-series telemetry, including a detector for spacecraft housekeeping data validated against real in-orbit events; synthetic population modelling built on national statistical microdata for simulating behaviour at population scale; geospatial and remote-sensing analysis; and automated intelligence systems that extract structure from heterogeneous public sources. A recurring focus is making these methods deployable: deterministic, reproducible, auditable, and small enough to run within tight memory and compute budgets rather than only in a research notebook.",
+      "entity_type": "Company",
+      "entity_size": "Small",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/142606",
+      "domains": [
+        "Machine Learning",
+        "GIS"
+      ],
+      "matched_keywords": [
+        "machine learning",
+        "gis"
+      ],
+      "content_hash": "a80c02cb887b1255",
+      "fit_score": 85,
+      "evaluation": {
+        "fit_score": 85,
+        "rationale": "Your Sentinel-1/2 flood-mapping project and ESA-Scout repo align directly with their geospatial/remote-sensing work and spacecraft-telemetry anomaly detection, while the small Madrid team’s focus on deployable ML under tight constraints matches your Python and local-pipeline experience. A cold approach is therefore worth the effort because the technical overlap is concrete and a summer student could plausibly contribute to an ongoing t&tech prototype.",
+        "suggested_role": "ML for geospatial and space-telemetry intern",
+        "focus_areas": [
+          "unsupervised anomaly detection on time-series telemetry",
+          "remote-sensing and GIS analysis",
+          "synthetic population modelling"
+        ],
+        "outreach_tips": [
+          "Reference their validated spacecraft-housekeeping detector and ask whether you could extend the gated cross-attention fusion approach from your floodfusion repo to their telemetry pipeline",
+          "Mention that you are a Spanish native currently studying in Italy and would be available in Madrid for summer 2027",
+          "Propose testing their methods on the open Sentinel datasets you already process in hfarm-satellite-tracking"
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-14T22:13:44Z",
+        "fingerprint": "4330ba70f40e83d4",
+        "error": ""
+      }
+    },
+    {
       "id": "vexiza-138244",
       "entity_id": "138244",
       "name": "Vexiza",
@@ -2123,44 +2291,44 @@
       }
     },
     {
-      "id": "aalyria-technologies-italia-s-r-l-140777",
-      "entity_id": "140777",
-      "name": "Aalyria Technologies Italia S.R.L.",
+      "id": "acheron-dynamics-140934",
+      "entity_id": "140934",
+      "name": "Acheron Dynamics",
       "country": "Italy",
       "country_code": "IT",
-      "city": "MILANO",
-      "website": "",
-      "description": "Aalyria Italia designs and develops advanced software technologies and platforms for the management, orchestration, automation, and control of aerospace, satellite, and terrestrial mobile communication networks (4G/5G/6G), as well as defence-related networked systems. Our solutions are based on cloud-native architectures and Software-Defined Networking (SDN) and Open RAN (O-RAN) paradigms, and incorporate advanced algorithms and artificial intelligence (AI) techniques. Aalyria Italia has specific expertise in the development of highly secure, mission-critical systems, including deployments in governmental and sovereign operational environments.",
+      "city": "Sommariva Perno",
+      "website": "https://qlabs.it/",
+      "description": "Acheron Dynamics (operating as QLabs) is a deep-tech startup in the pre-incorporation phase, dedicated to building the 'digital immune system' for the New Space economy. We specialize in SENTINEL-AIT, an AI-driven framework for predictive anomaly detection and cybersecurity in satellite constellations. By leveraging advanced machine learning and the KLJN physics-based protocol, we transform reactive satellite monitoring into a proactive, autonomous diagnostic platform to ensure mission continuity and asset protection.",
       "entity_type": "Company",
-      "entity_size": "Micro",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/140777",
+      "entity_size": "TBD",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/140934",
       "domains": [
         "Artificial Intelligence",
-        "Software"
+        "Machine Learning"
       ],
       "matched_keywords": [
         "artificial intelligence",
-        "software"
+        "machine learning"
       ],
-      "content_hash": "e0b91b17f2772192",
+      "content_hash": "216da8bceecda69c",
       "fit_score": 82,
       "evaluation": {
         "fit_score": 82,
-        "rationale": "Your Python-based AI pipelines, machine learning coursework, and ESA-Scout repository map directly onto Aalyria's development of AI-driven orchestration for satellite and 5G/6G networks, and a micro Italian team is small enough that a targeted speculative approach could succeed. The defence-grade security focus adds a plausible project angle without stretching your current profile too far.",
-        "suggested_role": "AI algorithms intern for satellite network orchestration",
+        "rationale": "Your Sentinel-1/2 fusion project and ESA-Scout repo map directly onto their SENTINEL-AIT anomaly-detection framework, and a pre-incorporation Italian deep-tech team is small enough that a motivated student with proven satellite ML work could be useful. The main risk is their early stage, which may limit formal internship infrastructure but increases the chance they welcome targeted help.",
+        "suggested_role": "AI pipeline intern for satellite anomaly detection",
         "focus_areas": [
-          "Machine Learning for network automation",
-          "Cloud-native SDN/O-RAN platforms",
-          "Secure aerospace communications software"
+          "Machine Learning for predictive anomaly detection",
+          "Sentinel data processing",
+          "Physics-informed cybersecurity protocols"
         ],
         "outreach_tips": [
-          "Mention your ESA-Scout GitHub repo in the first paragraph",
-          "Propose applying your Synapse multi-modal pipeline experience to telemetry or orchestration data",
-          "Note proximity from Venice to Milano and willingness to work on-site in summer 2027"
+          "Reference the exact KLJN protocol they mention and note how your gated cross-attention fusion in floodfusion could extend it",
+          "Propose building a small proof-of-concept on one of their public Sentinel use-cases using your local Whisper/OCR pipeline experience",
+          "Mention you are already maintaining an ESA-Scout repository and are based in Italy for the summer"
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:38Z",
-        "fingerprint": "a9fff8cbf8e6988c",
+        "evaluated_at": "2026-12-14T22:14:20Z",
+        "fingerprint": "2875ea117eaa104c",
         "error": ""
       }
     },
@@ -2205,6 +2373,90 @@
         "model": "grok-4",
         "evaluated_at": "2026-11-23T15:50:55Z",
         "fingerprint": "58ab4b21b713a8a0",
+        "error": ""
+      }
+    },
+    {
+      "id": "agrodevices-1985-sl-142254",
+      "entity_id": "142254",
+      "name": "AGRODEVICES 1985 SL",
+      "country": "Spain",
+      "country_code": "ES",
+      "city": "Peñafiel",
+      "website": "https://www.agrodevices.es",
+      "description": "Agrodevices develops technology to shift irrigation from intuition-based to data-based decision-making. We have built a proprietary, vertically integrated platform combining our own soil-moisture FDR sensors, irrigation automation, IoT communications (proprietary LoRa mesh network) and cloud analytics software, helping farmers and agricultural companies reduce water and energy consumption without compromising yield. Our proprietary technology is already deployed and generating revenue across several countries. We are now developing the integration of Copernicus satellite Earth observation data (Sentinel-1/2) with our in-situ sensor network to detect water losses and optimise water-use efficiency in irrigation systems at scale.",
+      "entity_type": "Company",
+      "entity_size": "Micro",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/142254",
+      "domains": [
+        "Earth Observation",
+        "Software"
+      ],
+      "matched_keywords": [
+        "earth observation",
+        "software"
+      ],
+      "content_hash": "143d61cb71e7e0a9",
+      "fit_score": 82,
+      "evaluation": {
+        "fit_score": 82,
+        "rationale": "Your Sentinel-1/2 fusion work in floodfusion and satellite-tracking projects maps directly onto their new Copernicus integration for irrigation water-loss detection, and a micro-team in Peñafiel is small enough that a targeted summer student could contribute meaningfully to the EO pipeline. The hardware and Python/ML skills you list also align with their sensor-to-cloud stack, making a cold approach worthwhile despite the lack of advertised openings.",
+        "suggested_role": "EO data integration intern",
+        "focus_areas": [
+          "Sentinel-1/2 processing for soil-moisture mapping",
+          "Cross-attention fusion of satellite and in-situ FDR sensor data",
+          "Python pipeline development for irrigation analytics"
+        ],
+        "outreach_tips": [
+          "Reference their ongoing Sentinel-1/2 integration plans and propose extending your floodfusion gated cross-attention approach to their LoRa mesh network",
+          "Mention your hfarm-satellite-tracking repository as an example of operational Sentinel handling you could adapt to their Peñafiel deployments",
+          "Note that you are available for a 2027 summer placement and can work on-site in Spain to support field validation of the combined sensor-satellite system"
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-14T22:14:04Z",
+        "fingerprint": "1c00a6cdcdf1aa4b",
+        "error": ""
+      }
+    },
+    {
+      "id": "aitek-spa-52972",
+      "entity_id": "52972",
+      "name": "AITEK SPA",
+      "country": "Italy",
+      "country_code": "IT",
+      "city": "GENOVA",
+      "website": "http://www.aitek.it",
+      "description": "Aitek is all about innovative technological solutions.We design and develop intelligent systems for transportation, mobility, and logistics, video surveillance for security, smart applications for digitalizing cities, and digital platforms serving businesses and people. Artificial intelligence, machine learning, data engineering, cloud computing: Aitek leverages cutting-edge technologies to develop reliable, integrable, and customizable solutions that grow alongside our clients. Founded in 1986, Aitek operates in both national and international markets, thanks to continuous collaboration with leading companies and ongoing investments in innovation and research.",
+      "entity_type": "Company",
+      "entity_size": "TBD",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/52972",
+      "domains": [
+        "Artificial Intelligence",
+        "Machine Learning"
+      ],
+      "matched_keywords": [
+        "artificial intelligence",
+        "machine learning"
+      ],
+      "content_hash": "fc489e27c702f82a",
+      "fit_score": 82,
+      "evaluation": {
+        "fit_score": 82,
+        "rationale": "Aitek’s core work on AI/ML systems for transportation, mobility and video surveillance aligns closely with your Python, OpenCV, data-engineering and mobility-focused experience, and your Italian base plus ESA-related projects give you a credible entry point. As an established SME with a long ESA-supplier history, they are large enough to absorb a summer student yet small enough that a targeted cold approach can reach a technical lead.",
+        "suggested_role": "AI & data-engineering intern on mobility or surveillance pipelines",
+        "focus_areas": [
+          "Machine Learning",
+          "Data Engineering",
+          "Computer Vision"
+        ],
+        "outreach_tips": [
+          "Reference your floodfusion Sentinel-1/2 fusion work and ESA-Scout repo when you mention their intelligent-transportation projects",
+          "Note that you are based in Venice and available for hybrid or Genova-site work in summer 2027",
+          "Highlight your Audi We Generation role on mobility and sustainability to connect with their logistics and smart-city solutions"
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-14T22:14:07Z",
+        "fingerprint": "30ba7c9487e04941",
         "error": ""
       }
     },
@@ -2333,6 +2585,132 @@
         "model": "grok-4",
         "evaluated_at": "2026-11-30T16:48:21Z",
         "fingerprint": "176b23feda30a747",
+        "error": ""
+      }
+    },
+    {
+      "id": "exponet-ai-140579",
+      "entity_id": "140579",
+      "name": "ExpoNet AI",
+      "country": "Italy",
+      "country_code": "IT",
+      "city": "Padova",
+      "website": "",
+      "description": "ExpoNet AI is an Italian small and medium-sized enterprise specialising in AI-powered networking and routing software for satellite and hybrid communication systems. The company develops predictive, autonomous, and resource-efficient SATCOM solutions for constellation operators, space missions, and secure communication infrastructures.",
+      "entity_type": "Company",
+      "entity_size": "TBD",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/140579",
+      "domains": [
+        "Artificial Intelligence",
+        "Software"
+      ],
+      "matched_keywords": [
+        "artificial intelligence",
+        "software"
+      ],
+      "content_hash": "7e4018c6278a1d31",
+      "fit_score": 82,
+      "evaluation": {
+        "fit_score": 82,
+        "rationale": "Your Sentinel-1/2 fusion work in floodfusion and ESA-Scout repository map directly onto ExpoNet AI's predictive SATCOM routing software, while your Python ML pipeline experience fits their autonomous networking focus. Being a small Padova SME without posted internships, a targeted cold email stands a realistic chance of securing a summer role.",
+        "suggested_role": "SATCOM ML pipeline intern",
+        "focus_areas": [
+          "Machine learning for satellite networking",
+          "Predictive routing models",
+          "Resource-efficient constellation operations"
+        ],
+        "outreach_tips": [
+          "Reference your floodfusion gated cross-attention work on Sentinel data in the first paragraph",
+          "Note your Venice location and willingness to commute to Padova for on-site testing of hybrid comms prototypes",
+          "Mention the ESA-Scout repository and ask about their current constellation-operator projects"
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-14T22:14:44Z",
+        "fingerprint": "7cb72ae5ae4aa3db",
+        "error": ""
+      }
+    },
+    {
+      "id": "geonumerics-s-l-59006",
+      "entity_id": "59006",
+      "name": "GEONUMERICS S.L.",
+      "country": "Spain",
+      "country_code": "ES",
+      "city": "Castelldefels",
+      "website": "http://www.geonumerics.com",
+      "description": "GeoNumerics (Castelldefels, Spain, since 2002) is a small team with a long experience dedicated to geomatics. Its mission is to develop state-of-the-art geomatic technology. GN provides consultancy services, markets software components and conducts research-and-development (R&D) projects. GN is an intensive R&D company. GN focuses on the needs and technology of high precision navigation and kinematic surveying; sensor orientation and calibration, trajectory determination and their integration. Its knowledge base includes: years of experience in SW development for geomatic applications; fundamental geomatics technology; numerical algorithm design; network modelling and adjustment; precise geodetic positioning with GNSS and INS/GNSS for airborne photogrammetry and remote sensing applications; and single- and multi-sensor navigation/orientation/calibration: frame/line cameras and airborne/mobile LiDAR.",
+      "entity_type": "Company",
+      "entity_size": "TBD",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/59006",
+      "domains": [
+        "Remote Sensing",
+        "Software"
+      ],
+      "matched_keywords": [
+        "remote sensing",
+        "software"
+      ],
+      "content_hash": "75a5be4086eb6fd8",
+      "fit_score": 82,
+      "evaluation": {
+        "fit_score": 82,
+        "rationale": "Your Sentinel-1/2 flood-mapping project with gated cross-attention fusion and the ESA-Scout repository map directly onto GeoNumerics’ core work in multi-sensor orientation, calibration and remote-sensing trajectory determination. As a small, R&D-intensive team they are realistic targets for a speculative summer placement if you frame yourself as someone who can prototype Python-based fusion or calibration pipelines.",
+        "suggested_role": "remote-sensing data-fusion intern",
+        "focus_areas": [
+          "Sentinel SAR/optical fusion",
+          "sensor orientation & calibration algorithms",
+          "GNSS/INS trajectory processing"
+        ],
+        "outreach_tips": [
+          "Reference their airborne photogrammetry and LiDAR integration projects in the first paragraph",
+          "Mention your floodfusion repository and how its cross-attention module could extend their kinematic surveying software",
+          "Propose a 10-week project that ports one of their existing calibration routines to a modern Python/ML stack"
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-14T22:13:34Z",
+        "fingerprint": "f529761ad0dee7be",
+        "error": ""
+      }
+    },
+    {
+      "id": "geophysical-applications-processing-59906",
+      "entity_id": "59906",
+      "name": "GEOPHYSICAL APPLICATIONS PROCESSING",
+      "country": "Italy",
+      "country_code": "IT",
+      "city": "BARI",
+      "website": "http://www.gapsrl.eu",
+      "description": "Geophysical Applications Processing s.r.l. is a spin-off company of Politecnico di Bari, established on February 2006, whose mission is to develop products, processes and services with technological and scientific value in the fields of satellite remote sensing, stereo vision and biomedical research, and related software/hardware technologies",
+      "entity_type": "Company",
+      "entity_size": "TBD",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/59906",
+      "domains": [
+        "Remote Sensing",
+        "Software"
+      ],
+      "matched_keywords": [
+        "remote sensing",
+        "software"
+      ],
+      "content_hash": "3f83d3a8d1183109",
+      "fit_score": 82,
+      "evaluation": {
+        "fit_score": 82,
+        "rationale": "Your Sentinel-1/2 flood-mapping project and hfarm-satellite-tracking repo align directly with GAP's core satellite remote sensing and software activities, and a Politecnico di Bari spin-off of modest size is likely to have capacity for a motivated student who can contribute immediately. The biomedical and stereo-vision strands are less relevant, so the fit is strong but not total.",
+        "suggested_role": "EO data processing & ML pipeline intern",
+        "focus_areas": [
+          "satellite remote sensing",
+          "Python/ML for geospatial data",
+          "Sentinel data fusion"
+        ],
+        "outreach_tips": [
+          "Reference the floodfusion gated cross-attention work on Sentinel-1/2 and ask if they need similar calibration pipelines for their current remote-sensing contracts",
+          "Mention your proximity to Bari and willingness to work on-site during summer 2027",
+          "Note their Politecnico di Bari origin and ask whether any ongoing projects could benefit from an additional Python/OpenCV developer"
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-14T22:14:40Z",
+        "fingerprint": "c959f9111dd31312",
         "error": ""
       }
     },
@@ -2473,48 +2851,6 @@
       }
     },
     {
-      "id": "lobelia-earth-s-l-84767",
-      "entity_id": "84767",
-      "name": "Lobelia Earth, S.L.",
-      "country": "Spain",
-      "country_code": "ES",
-      "city": "Barcelona",
-      "website": "https://www.lobelia.earth/",
-      "description": "Satellite data and computational intelligence to address climate challenges. We use Earth Observation data and climate projections for the assessment of vulnerabilities, risks and opportunities associated to climate scenarios for each particular case and region of interest. We work on monitoring, forecasting and planning, often from open and free data acquired by European satellites under the Copernicus programme.",
-      "entity_type": "Company",
-      "entity_size": "TBD",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/84767",
-      "domains": [
-        "Earth Observation",
-        "Satellite Data"
-      ],
-      "matched_keywords": [
-        "earth observation",
-        "satellite data"
-      ],
-      "content_hash": "148a02fda090f89d",
-      "fit_score": 82,
-      "evaluation": {
-        "fit_score": 82,
-        "rationale": "Your AI/ML pipeline experience and ESA-Scout repository map directly onto Lobelia's Copernicus-based climate risk and forecasting work, and a Barcelona SME of this type is likely to have capacity for a targeted summer student. The match is slightly tempered by the company's narrow climate-adaptation focus rather than broader space hardware or operations.",
-        "suggested_role": "EO data pipeline intern",
-        "focus_areas": [
-          "Copernicus satellite data processing",
-          "Machine learning for climate projections",
-          "Vulnerability assessment models"
-        ],
-        "outreach_tips": [
-          "Propose extending your Synapse pipeline to structure Copernicus imagery and climate variables",
-          "Reference their published work on regional climate scenario assessment for a specific Spanish case study",
-          "Note your Barcelona education and willingness to work on-site during summer 2027"
-        ],
-        "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:44Z",
-        "fingerprint": "93dd4d6c23940a18",
-        "error": ""
-      }
-    },
-    {
       "id": "lucian-s-r-l-141385",
       "entity_id": "141385",
       "name": "Lucian S.r.l.",
@@ -2599,6 +2935,48 @@
       }
     },
     {
+      "id": "oxford-sustainable-development-enterprise-geie-66489",
+      "entity_id": "66489",
+      "name": "oxford sustainable development enterprise GEIE",
+      "country": "Italy",
+      "country_code": "IT",
+      "city": "Samo",
+      "website": "",
+      "description": "Oxford Sustainable Development Enterprise (GEIE) is an interest economic group with HQ in Italy and branch in United Kingdom.The GEIE specialisation is -IT Technology in Bigdata analytics ,machine learning,data satellite analytics -Earth Observation analysis -Economics/Environment/Climatology strategies -Innovative smart strategy specialisation -ERDF/ESF Funds project development",
+      "entity_type": "Research organization",
+      "entity_size": "Micro",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/66489",
+      "domains": [
+        "Earth Observation",
+        "Machine Learning"
+      ],
+      "matched_keywords": [
+        "earth observation",
+        "machine learning"
+      ],
+      "content_hash": "4f78c09c96b6783d",
+      "fit_score": 82,
+      "evaluation": {
+        "fit_score": 82,
+        "rationale": "Your Sentinel-1/2 flood-mapping work and ESA-Scout repository map directly onto their satellite analytics and Earth Observation specialisation, and a micro Italian research group focused on climatology strategies is small enough to consider an unsolicited student. The Samo location is also reachable from your Venice base, increasing the chance the email receives attention.",
+        "suggested_role": "EO data analytics intern",
+        "focus_areas": [
+          "Earth Observation",
+          "Machine Learning",
+          "Big data analytics"
+        ],
+        "outreach_tips": [
+          "Mention your floodfusion Sentinel calibration pipeline in the first paragraph as directly relevant to their data satellite analytics",
+          "Reference their ERDF/ESF Funds project development when proposing work on environmental ML models",
+          "Note the UK branch in the subject line given your University of Chichester degree"
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-14T22:14:37Z",
+        "fingerprint": "26598c4a708d7fcf",
+        "error": ""
+      }
+    },
+    {
       "id": "phoenix-srl-143747",
       "entity_id": "143747",
       "name": "Phoenix Srl",
@@ -2639,48 +3017,6 @@
         "model": "grok-4",
         "evaluated_at": "2026-11-30T16:47:59Z",
         "fingerprint": "cc6944e4f3597030",
-        "error": ""
-      }
-    },
-    {
-      "id": "saturnalia-srl-137672",
-      "entity_id": "137672",
-      "name": "Saturnalia Srl",
-      "country": "Italy",
-      "country_code": "IT",
-      "city": "Pavia",
-      "website": "",
-      "description": "Saturnalia is an innovative SaaS platform that leverages daily satellite data and AI to empower stakeholders in agriculture, forestry, and land management. Accessible via multiple platforms (e.g. mobile devices), Saturnalia helps identifying anomalies, optimize resources like water and fertilizers, and streamline processes such as insurance claim assessments—all without the need for ground sensors. The service enhances efficiency, sustainability, and resilience across diverse landscapes globally.",
-      "entity_type": "Company",
-      "entity_size": "TBD",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/137672",
-      "domains": [
-        "Artificial Intelligence",
-        "Satellite Data"
-      ],
-      "matched_keywords": [
-        "artificial intelligence",
-        "satellite data"
-      ],
-      "content_hash": "3ee1a2ab3c3b7984",
-      "fit_score": 82,
-      "evaluation": {
-        "fit_score": 82,
-        "rationale": "Saturnalia's core work applying AI to daily satellite imagery for agriculture and land management aligns closely with your Python-based ML projects and ESA-Scout repository, making a cold approach worthwhile for a small Italian SME. Your data-analysis and pipeline-building experience positions you as a plausible contributor even without advertised openings.",
-        "suggested_role": "Satellite data AI pipeline intern",
-        "focus_areas": [
-          "Machine learning on satellite imagery",
-          "Anomaly detection for agriculture",
-          "Python data pipelines"
-        ],
-        "outreach_tips": [
-          "Reference their mobile-accessible SaaS platform that removes the need for ground sensors",
-          "Mention your Synapse multi-modal pipeline as an example of structuring satellite-derived insights",
-          "Note that you are based in Venice and available for hybrid work from Pavia"
-        ],
-        "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:43Z",
-        "fingerprint": "5c6f6377eb270757",
         "error": ""
       }
     },
@@ -3029,6 +3365,48 @@
       }
     },
     {
+      "id": "aalyria-technologies-italia-s-r-l-140777",
+      "entity_id": "140777",
+      "name": "Aalyria Technologies Italia S.R.L.",
+      "country": "Italy",
+      "country_code": "IT",
+      "city": "MILANO",
+      "website": "",
+      "description": "Aalyria Italia designs and develops advanced software technologies and platforms for the management, orchestration, automation, and control of aerospace, satellite, and terrestrial mobile communication networks (4G/5G/6G), as well as defence-related networked systems. Our solutions are based on cloud-native architectures and Software-Defined Networking (SDN) and Open RAN (O-RAN) paradigms, and incorporate advanced algorithms and artificial intelligence (AI) techniques. Aalyria Italia has specific expertise in the development of highly secure, mission-critical systems, including deployments in governmental and sovereign operational environments.",
+      "entity_type": "Company",
+      "entity_size": "Micro",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/140777",
+      "domains": [
+        "Artificial Intelligence",
+        "Software"
+      ],
+      "matched_keywords": [
+        "artificial intelligence",
+        "software"
+      ],
+      "content_hash": "e0b91b17f2772192",
+      "fit_score": 78,
+      "evaluation": {
+        "fit_score": 78,
+        "rationale": "Your satellite-data projects (Sentinel-1/2 fusion, hfarm-satellite-tracking, ESA-Scout) and Python/ML stack align directly with Aalyria’s AI-driven orchestration of satellite and 5G/6G networks, and the micro-company’s Milan location matches your Italian base. A small team may still accept a motivated student who can demonstrate immediate value on SDN or O-RAN algorithm work.",
+        "suggested_role": "AI pipeline intern for satellite-network orchestration",
+        "focus_areas": [
+          "AI/ML for network management",
+          "Satellite communications software",
+          "Python cloud-native development"
+        ],
+        "outreach_tips": [
+          "Reference their O-RAN and SDN platforms in the subject line",
+          "Mention your gated cross-attention Sentinel fusion code as an example of handling real satellite data streams",
+          "Propose a short demo adapting your local Whisper/OCR pipeline to process telemetry logs"
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-14T22:14:10Z",
+        "fingerprint": "63ad36adb7debb54",
+        "error": ""
+      }
+    },
+    {
       "id": "agroaerosapce-s-l-134306",
       "entity_id": "134306",
       "name": "Agroaerosapce S.L.",
@@ -3067,48 +3445,6 @@
         "model": "grok-4",
         "evaluated_at": "2026-12-07T16:49:02Z",
         "fingerprint": "1c61cccb2108c452",
-        "error": ""
-      }
-    },
-    {
-      "id": "aitek-spa-52972",
-      "entity_id": "52972",
-      "name": "AITEK SPA",
-      "country": "Italy",
-      "country_code": "IT",
-      "city": "GENOVA",
-      "website": "http://www.aitek.it",
-      "description": "Aitek is all about innovative technological solutions.We design and develop intelligent systems for transportation, mobility, and logistics, video surveillance for security, smart applications for digitalizing cities, and digital platforms serving businesses and people. Artificial intelligence, machine learning, data engineering, cloud computing: Aitek leverages cutting-edge technologies to develop reliable, integrable, and customizable solutions that grow alongside our clients. Founded in 1986, Aitek operates in both national and international markets, thanks to continuous collaboration with leading companies and ongoing investments in innovation and research.",
-      "entity_type": "Company",
-      "entity_size": "TBD",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/52972",
-      "domains": [
-        "Artificial Intelligence",
-        "Machine Learning"
-      ],
-      "matched_keywords": [
-        "artificial intelligence",
-        "machine learning"
-      ],
-      "content_hash": "fc489e27c702f82a",
-      "fit_score": 78,
-      "evaluation": {
-        "fit_score": 78,
-        "rationale": "Aitek's focus on AI/ML for transportation, mobility, and video surveillance aligns closely with your Python-based ML projects and interest in mobility via the Audi program, while your Italian location and data-engineering skills make a cold approach feasible for a mid-sized established firm. The company description is concrete enough to suggest they could accommodate a motivated student on an applied project even without advertised internships.",
-        "suggested_role": "AI pipeline intern for mobility or surveillance applications",
-        "focus_areas": [
-          "Machine Learning",
-          "Data Engineering",
-          "Computer Vision"
-        ],
-        "outreach_tips": [
-          "Reference their intelligent systems for transportation and logistics in the subject line",
-          "Mention your Synapse multi-modal pipeline and how it could extend to their video-surveillance or mobility platforms",
-          "Note your presence in Venice and willingness to work from Genova or hybrid during summer 2027"
-        ],
-        "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:32Z",
-        "fingerprint": "3c7b198db3afcee3",
         "error": ""
       }
     },
@@ -3157,6 +3493,48 @@
         "model": "grok-4",
         "evaluated_at": "2026-11-23T15:49:40Z",
         "fingerprint": "039e42084f3667ec",
+        "error": ""
+      }
+    },
+    {
+      "id": "amyra-s-r-l-142087",
+      "entity_id": "142087",
+      "name": "AMYRA s.r.l.",
+      "country": "Italy",
+      "country_code": "IT",
+      "city": "Milano",
+      "website": "https://www.amyra.tech",
+      "description": "AMYRA develops, designs, and commercialises innovative products and services with high technological value in the field of complex systems. Our work sits at the intersection of materials science, AI-driven data analytics, and advanced manufacturing — with a particular focus on mobility, energy, aerospace and defence, and circular economy transitions.",
+      "entity_type": "Company",
+      "entity_size": "TBD",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/142087",
+      "domains": [
+        "Artificial Intelligence",
+        "Data Processing"
+      ],
+      "matched_keywords": [
+        "artificial intelligence",
+        "data processing"
+      ],
+      "content_hash": "9ae55ad54317413a",
+      "fit_score": 78,
+      "evaluation": {
+        "fit_score": 78,
+        "rationale": "AMYRA's explicit focus on AI-driven data analytics for aerospace and defence creates a direct match with your Sentinel-1/2 fusion work and ESA-Scout repositories, while the company's small size and complex-systems remit make a speculative summer placement plausible. The connection is slightly diluted by their heavier materials-science and manufacturing emphasis, which lies outside your demonstrated skills.",
+        "suggested_role": "AI data analytics intern supporting aerospace/defence projects",
+        "focus_areas": [
+          "AI-driven data analytics",
+          "Aerospace applications",
+          "Complex systems modelling"
+        ],
+        "outreach_tips": [
+          "Reference the aerospace and defence line in their published description and link it to your floodfusion Sentinel calibration project",
+          "Mention your hfarm-satellite-tracking and ESA-Scout repositories as evidence of prior space-sector tooling experience",
+          "Propose contributing to their mobility or energy transition analytics given the Italian location and your Milan proximity"
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-14T22:14:36Z",
+        "fingerprint": "550d2f2a7e3d1dbd",
         "error": ""
       }
     },
@@ -3507,6 +3885,48 @@
       }
     },
     {
+      "id": "gmspazio-srl-64124",
+      "entity_id": "64124",
+      "name": "GMSPAZIO SRL",
+      "country": "Italy",
+      "country_code": "IT",
+      "city": "ROMA",
+      "website": "http://www.gmspazio.com",
+      "description": "GMSPAZIO started in 2005 to answer the strong demand, coming from the ICT and Aerospace Markets, for solutions dedicated to 4Ds synthetic scenarios management. GMSPAZIO is the distributor for AGI, Analytical Graphics Inc., STK products suite. STK is the leader of 4Ds synthetic scenarios, with more than 40.000 installations worldwide for the major players in the Aerospace, Defence and Intelligence markets. GMSPAZIO is also the distributor of Orbit Logic Inc, software manufacturer of Mission Planning Tools, REMCOM Inc, software producer of E.M. simulation tools, and of ImageSat International NV, owner of EROS A and EROS B1 remote sensing satellites",
+      "entity_type": "Company",
+      "entity_size": "TBD",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/64124",
+      "domains": [
+        "Remote Sensing",
+        "Software"
+      ],
+      "matched_keywords": [
+        "remote sensing",
+        "software"
+      ],
+      "content_hash": "717539b7462bb31e",
+      "fit_score": 78,
+      "evaluation": {
+        "fit_score": 78,
+        "rationale": "Your Sentinel-1/2 flood-mapping project and satellite-tracking repositories align directly with GMSPAZIO’s remote-sensing and 4D scenario work, and your Python/ML stack could support data pipelines or STK extensions. As a small Italian distributor of specialised aerospace tools, they are reachable for a speculative placement even without advertised internships.",
+        "suggested_role": "Remote-sensing data-fusion intern",
+        "focus_areas": [
+          "Sentinel SAR/optical fusion",
+          "STK scenario scripting",
+          "Mission-planning tool customisation"
+        ],
+        "outreach_tips": [
+          "Reference your gated cross-attention fusion code on Sentinel-1/2 and ask whether they need Python helpers for EROS imagery calibration",
+          "Mention you are based in Venice and available summer 2027 to support their Rome-based STK or Orbit Logic customers",
+          "Note your MIT mentoring experience when proposing to document or demo new 4D scenario workflows for their defence clients"
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-14T22:14:11Z",
+        "fingerprint": "bfecbfc8dd76f220",
+        "error": ""
+      }
+    },
+    {
       "id": "hi-iberia-ingenieria-y-proyectos-sl-66248",
       "entity_id": "66248",
       "name": "HI IBERIA INGENIERIA Y PROYECTOS SL",
@@ -3637,6 +4057,48 @@
       }
     },
     {
+      "id": "live-now-technology-slu-138472",
+      "entity_id": "138472",
+      "name": "Live Now Technology SLU",
+      "country": "Spain",
+      "country_code": "ES",
+      "city": "Las Palmas de Gran Canaria",
+      "website": "https://livenowtech.com/",
+      "description": "At Live Now Technology, we deliver high-performance data processing, system engineering, and software solutions designed for mission-critical environments. With deep expertise in the European space industry and high-integrity systems, we help businesses achieve scalability, reliability, and digital transformation success. As a SME we are agile to provide answer to ITTs and projects while we keep very competitive pricing.",
+      "entity_type": "Company",
+      "entity_size": "TBD",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/138472",
+      "domains": [
+        "Data Processing",
+        "Software"
+      ],
+      "matched_keywords": [
+        "data processing",
+        "software"
+      ],
+      "content_hash": "ff8095595344eb76",
+      "fit_score": 78,
+      "evaluation": {
+        "fit_score": 78,
+        "rationale": "Your Sentinel-1/2 fusion work and ESA-Scout repository align directly with their stated European space-industry data-processing focus, and as a small agile SME they are more likely to consider an unsolicited summer student than a larger prime. The company description remains high-level, however, so the precise technical overlap cannot be verified beyond the space and high-integrity systems keywords.",
+        "suggested_role": "EO data pipeline intern",
+        "focus_areas": [
+          "Sentinel data fusion",
+          "Python ML pipelines",
+          "High-integrity software"
+        ],
+        "outreach_tips": [
+          "Open by referencing your floodfusion gated cross-attention work on Sentinel-1/2 and ask if they have similar calibration tasks this summer",
+          "Note that you are based in Spain and available for on-site work in Las Palmas during July-August 2027",
+          "Attach the GitHub link to your ESA-Scout repository in the first paragraph"
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-14T22:14:27Z",
+        "fingerprint": "0eff58bbcf21dc4e",
+        "error": ""
+      }
+    },
+    {
       "id": "m3s-italia-141728",
       "entity_id": "141728",
       "name": "M3S Italia",
@@ -3748,105 +4210,21 @@
       "fit_score": 78,
       "evaluation": {
         "fit_score": 78,
-        "rationale": "Modelway's core work on AI on the edge, data-driven modelling and advanced control for aerospace matches your Python/ML projects and ESA-Scout repo closely, and their 15-person technical team makes a summer placement realistic. The connection is slightly diluted by their broader multi-sector focus rather than pure space systems.",
-        "suggested_role": "AI on the edge intern for aerospace optimisation",
+        "rationale": "Modelway's focus on AI on the edge, data-driven control, and aerospace applications aligns closely with your Sentinel-1 flood-mapping work and ESA-Scout repository, while their 15-person technical team makes a speculative summer placement realistic. The connection is slightly diluted by their heavier emphasis on automotive and industrial control rather than pure Earth-observation pipelines.",
+        "suggested_role": "Edge AI & data-fusion intern",
         "focus_areas": [
-          "AI on the edge",
-          "Data-driven control",
-          "Aerospace applications"
+          "Machine Learning on edge devices",
+          "Sensor-data fusion for aerospace",
+          "Model-based control systems"
         ],
         "outreach_tips": [
-          "Reference your Synapse pipeline and ESA-Scout repo when discussing their edge-AI solutions for complex systems",
-          "Note their PoliTO founding team and your interest in applying model-based techniques to aerospace",
-          "Mention your Turin-Venice travel flexibility given their location and aerospace sector work"
+          "Reference your floodfusion gated cross-attention work with Sentinel-1/2 and note its relevance to their aerospace optimisation projects",
+          "Mention your current location in Venice and willingness to relocate to Turin for the summer",
+          "Highlight the PoliTO founding connection and ask if any current projects involve satellite or navigation data streams"
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:27Z",
-        "fingerprint": "43cf34a8ddfe6f8d",
-        "error": ""
-      }
-    },
-    {
-      "id": "neural-terrena-s-l-141820",
-      "entity_id": "141820",
-      "name": "Neural Terrena, S.L.",
-      "country": "Spain",
-      "country_code": "ES",
-      "city": "León",
-      "website": "https://neuralterrena.com",
-      "description": "Neural Terrena is a Spanish technology company developing geospatial intelligence solutions that integrate Earth Observation, terrain analysis and environmental data to support situational awareness and decision-making. Its focus is on transforming EO-derived information into actionable insights for security, critical infrastructure and resilience applications.",
-      "entity_type": "Company",
-      "entity_size": "TBD",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/141820",
-      "domains": [
-        "Earth Observation",
-        "GIS"
-      ],
-      "matched_keywords": [
-        "earth observation",
-        "gis"
-      ],
-      "content_hash": "f82cbf8b8d5b43d0",
-      "fit_score": 78,
-      "evaluation": {
-        "fit_score": 78,
-        "rationale": "Neural Terrena's EO-to-insight pipeline work for security and infrastructure aligns directly with your Python ML experience and projects such as Synapse and ESA-Scout, making a cold approach worthwhile despite the lack of advertised roles. Their small Spanish SME profile suggests plausible capacity for a summer student who can contribute immediately to geospatial data tasks.",
-        "suggested_role": "EO data pipeline intern",
-        "focus_areas": [
-          "Machine Learning for Earth Observation",
-          "Python geospatial pipelines",
-          "GIS data analysis"
-        ],
-        "outreach_tips": [
-          "Reference their situational-awareness applications for critical infrastructure when describing your Synapse pipeline",
-          "Note your Barcelona roots and willingness to relocate to León for the summer",
-          "Mention the ESA-Scout repository as direct evidence of interest in ESA-registered EO work"
-        ],
-        "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:49Z",
-        "fingerprint": "7f41042bdb0bde85",
-        "error": ""
-      }
-    },
-    {
-      "id": "projectworklab-sl-138739",
-      "entity_id": "138739",
-      "name": "ProjectWorkLab SL",
-      "country": "Spain",
-      "country_code": "ES",
-      "city": "Barcelona",
-      "website": "",
-      "description": "ProjectWorkLabSL is a privately owned Spanish SME founded in 2021 that specialises in research and analytics for project‑management risk, cost, and schedule performance. We develop data‑driven methodologies, AI/ML tools, and decision‑support dashboards. Our team has experience in contract‑change analysis, earned‑value management, and multimodal AI. ProjectWorkLab provides R‑D services, bespoke software prototypes, and training to public agencies and prime contractors.",
-      "entity_type": "Company",
-      "entity_size": "TBD",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/138739",
-      "domains": [
-        "Artificial Intelligence",
-        "Software"
-      ],
-      "matched_keywords": [
-        "artificial intelligence",
-        "software"
-      ],
-      "content_hash": "14f3fa64bbbd983c",
-      "fit_score": 78,
-      "evaluation": {
-        "fit_score": 78,
-        "rationale": "Your multimodal AI pipeline work and Python/ML skills align directly with their development of AI/ML decision-support dashboards and multimodal tools for project analytics. As a small Barcelona SME focused on bespoke prototypes, they are a plausible target for a speculative summer placement despite the project-management domain being a partial rather than perfect match.",
-        "suggested_role": "AI/ML dashboard intern",
-        "focus_areas": [
-          "Multimodal AI",
-          "Python data pipelines",
-          "Dashboard prototyping"
-        ],
-        "outreach_tips": [
-          "Reference your ESA-Scout repository and Synapse multimodal pipeline when proposing contributions to their earned-value or risk-analysis tools",
-          "Mention your Barcelona roots and availability for on-site work at their 2021-founded SME",
-          "Highlight the MIT mentoring experience as evidence you can deliver quick prototypes for their public-agency clients"
-        ],
-        "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:43Z",
-        "fingerprint": "7045c52f02c52adf",
+        "evaluated_at": "2026-12-14T22:13:57Z",
+        "fingerprint": "5be8e1a69f91aecc",
         "error": ""
       }
     },
@@ -3958,21 +4336,21 @@
       "fit_score": 78,
       "evaluation": {
         "fit_score": 78,
-        "rationale": "VIDEAM's core work in computer vision and AI directly matches your OpenCV, Python ML pipelines, and Synapse project, while their small start-up structure and Italian location make a speculative approach realistic for summer 2027. The telecom and device side adds a partial hardware angle that aligns with your Arduino and 3D-printing experience but is not the primary focus.",
+        "rationale": "VIDEAM's core focus on computer vision and AI aligns closely with your OpenCV, ML pipeline, and satellite-image projects such as floodfusion and hfarm-satellite-tracking, and your location in Veneto makes a speculative approach geographically realistic for a small Italian start-up. The company's additional emphasis on proprietary electronic devices and telecom introduces a partial mismatch that may limit the number of pure software-internship opportunities.",
         "suggested_role": "Computer Vision & AI pipeline intern",
         "focus_areas": [
           "Computer Vision with OpenCV",
-          "Edge AI for embedded devices",
-          "Multimodal data pipelines"
+          "Satellite / remote-sensing data fusion",
+          "Local ML inference pipelines"
         ],
         "outreach_tips": [
-          "Reference their proprietary electronic devices and propose extending your Synapse pipeline to process on-device video streams",
-          "Mention your ESA-Scout GitHub repo to highlight interest in space-relevant CV applications",
-          "Note proximity from Venice and suggest a short in-person visit to discuss ongoing consulting projects"
+          "Reference your gated cross-attention fusion work on Sentinel-1/2 imagery and ask whether it could support any of their current vision-based products",
+          "Mention your ESA-Scout repository and ask if they have any ESA-related computer-vision tasks that a summer student could contribute to",
+          "Note that you are based at H-Farm Venice and available for hybrid or on-site work in Marostica during July-August 2027"
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:59Z",
-        "fingerprint": "67385691acc4bc4b",
+        "evaluated_at": "2026-12-14T22:14:48Z",
+        "fingerprint": "05c50708dacbb3a6",
         "error": ""
       }
     },
@@ -4061,6 +4439,48 @@
         "model": "grok-4",
         "evaluated_at": "2026-11-23T15:49:49Z",
         "fingerprint": "a07f7df338b72677",
+        "error": ""
+      }
+    },
+    {
+      "id": "anostra-srl-140344",
+      "entity_id": "140344",
+      "name": "Anostra srl",
+      "country": "Italy",
+      "country_code": "IT",
+      "city": "L'Aquila",
+      "website": "https://www.anostra.it",
+      "description": "Anostra is developing a proprietary autonomy platform for agricultural machinery. The company designs and integrates embedded control hardware, sensor fusion algorithms, computer vision, and LiDAR-based perception systems to enable remote and autonomous operation in low-connectivity and low-GNSS environments.The company primarily targets agricultural machinery manufacturers (OEMs), while also offering retrofit solutions for existing fleets. The company’s mission is to make resilient autonomy accessible beyond connectivity-rich regions, allowing manufacturers to accelerate time-to-market, enhance machine value, and unlock new automation-driven revenue streams. The company is currently in the industrial validation phase, working on pilot integrations and strategic partnerships within the Italian agricultural machinery ecosystem.",
+      "entity_type": "Company",
+      "entity_size": "TBD",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/140344",
+      "domains": [
+        "Remote Sensing",
+        "Computer Vision"
+      ],
+      "matched_keywords": [
+        "remote sensing",
+        "computer vision"
+      ],
+      "content_hash": "b1469d909e2d97fa",
+      "fit_score": 72,
+      "evaluation": {
+        "fit_score": 72,
+        "rationale": "Your computer-vision and multi-modal fusion projects (OpenCV, Whisper pipelines, Sentinel-1/2 gated fusion) map directly onto Anostra’s sensor-fusion and LiDAR perception work for agricultural autonomy, and the Italian location plus ESA-supplier status make a cold approach realistic for a small validation-stage team. The agricultural-machinery focus is narrower than your satellite and remote-sensing portfolio, so the match is solid but not perfect.",
+        "suggested_role": "Perception & Sensor-Fusion Intern",
+        "focus_areas": [
+          "Computer Vision",
+          "Sensor Fusion",
+          "Embedded Perception"
+        ],
+        "outreach_tips": [
+          "Reference their current pilot integrations with Italian OEMs and note how your floodfusion cross-attention work could extend their low-GNSS resilience",
+          "Mention the ESA-Scout repository and ask whether any autonomy algorithms are being validated against ESA datasets",
+          "Propose testing a lightweight OpenCV/LiDAR fusion module on their retrofit hardware during the 2027 validation phase"
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-14T22:13:48Z",
+        "fingerprint": "817802ea47d8b7d7",
         "error": ""
       }
     },
@@ -4200,86 +4620,86 @@
       }
     },
     {
-      "id": "progressive-systems-srl-52010",
-      "entity_id": "52010",
-      "name": "PROGRESSIVE SYSTEMS SRL",
-      "country": "Italy",
-      "country_code": "IT",
-      "city": "Roma",
-      "website": "http://www.progressivesystems.it",
-      "description": "Service Firm - IT services - Outsourcing - Big Data Analytics - EO Data exploitation and Research support - Development and Validation support - Environmental monitoring services - Training - Infrastructure Design and Management - Cloud Computing, virtualisation, hosting - Business Process Re-engineering - Management Consulting",
+      "id": "nuavis-technology-139910",
+      "entity_id": "139910",
+      "name": "NUAVIS Technology",
+      "country": "Spain",
+      "country_code": "ES",
+      "city": "San Sebastián",
+      "website": "",
+      "description": "NUAVIS is a technological company with a multidisciplinary team coming from worldwide recognized applied research entities. The team has more than 15 years of experience developing computer vision and machine learning solutions. The team has lead the design, development and deployment of several projects providing high added-value solutions to industrial environments with strong technical requirements. NUAVIS bets on the potential of emerging computer vision and machine learning for industrial and professional environments. Therefore, NUAVIS provides advanced visualization products that improve the productivity and efficiency of industrial processes. The commitment and quality of NUAVIS technical team guaranties that each deployment of a NUAVIS solution fulfills the highest expectations.",
       "entity_type": "Company",
       "entity_size": "TBD",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/52010",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/139910",
       "domains": [
-        "Earth Observation",
-        "Data Processing"
+        "Machine Learning",
+        "Computer Vision"
       ],
       "matched_keywords": [
-        "earth observation",
-        "data processing"
+        "machine learning",
+        "computer vision"
       ],
-      "content_hash": "83808900febf7acc",
+      "content_hash": "8fca6ce8ca549dd1",
       "fit_score": 72,
       "evaluation": {
         "fit_score": 72,
-        "rationale": "Your AI/ML and Python skills map directly onto Progressive Systems' EO data exploitation and big-data analytics work, and the ESA-Scout repository shows genuine interest in their domain. The company’s Italian service-oriented profile and training offerings make a speculative summer placement plausible even without an advertised opening.",
-        "suggested_role": "EO data pipeline intern",
+        "rationale": "Your Python, OpenCV and satellite-image ML work (floodfusion, hfarm-satellite-tracking) overlaps directly with NUAVIS’s computer-vision and machine-learning offerings for industrial clients, and the company’s Spanish base plus your Barcelona roots make a cold email culturally natural. The industrial-deployment focus is only a partial match for your remote-sensing and research-oriented projects, so the approach is worth trying but not a guaranteed high-response target.",
+        "suggested_role": "Computer Vision pipeline intern",
         "focus_areas": [
-          "Earth Observation data processing",
-          "Big Data Analytics",
-          "Cloud Computing"
+          "Computer Vision",
+          "Machine Learning",
+          "Industrial process optimization"
         ],
         "outreach_tips": [
-          "Reference their environmental monitoring services and EO exploitation activities",
-          "Mention the ESA-Scout repository and Synapse multi-modal pipeline as relevant prior work",
-          "Note your Venice base and availability for hybrid collaboration during summer 2027"
+          "Reference their 15-year track record deploying CV solutions in demanding industrial settings",
+          "Point to your floodfusion gated cross-attention fusion of Sentinel-1/2 data as directly transferable to their visualization products",
+          "Note your native Spanish and proximity to San Sebastián as reasons for targeting their team specifically"
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:54Z",
-        "fingerprint": "55d342baabc5e16e",
+        "evaluated_at": "2026-12-14T22:13:53Z",
+        "fingerprint": "3ee030df2c32f668",
         "error": ""
       }
     },
     {
-      "id": "stratobotic-s-r-l-72766",
-      "entity_id": "72766",
-      "name": "Stratobotic s.r.l.",
+      "id": "one-team-srl-131871",
+      "entity_id": "131871",
+      "name": "One Team Srl",
       "country": "Italy",
       "country_code": "IT",
-      "city": "TORINO",
-      "website": "http://stratobotic.com/",
-      "description": "Innovative startup founded in Torino Italy for the development of a small and light stratospheric platform (HAPS) patent pending. The company is negotiating a license for a second patent. The small platform has been tested in Torino where some light balloons launches have been already performed in collaboration with the university and other local companies. The team is today composed by the two founders: a young aerospace engineer expert on flight dynamics and integration/tests of drones and railway devices, a informatic phd student former CNR-ISTC research staff working on artificial intelligence, deep learning and automatic planning software.",
+      "city": "Milano",
+      "website": "https://www.oneteam.it",
+      "description": "One Team Srl is an Italian high-technology SME with more than 25 years of experience as consultant for Architecture, Engineering & Construction, Manufacturing, Owner/Operator (AECO) and GIS firms. One Team holds top qualifications with industry leading software manufacturers (Autodesk Platinum Partner, ESRI Silver Partner, Unity Platinum Partner etc.) and has a technical team composed of more than 40 certified professionals (BIM, GIS, IT and system integrators). One Team investment in BIM development began about 15 years ago with the InnovANCE project for the digitalisation of processes in construction. After that the company started writing the first BIM Italian rule for the UNI commission (UNI 11337) and the first regulation for ICMQ about the BIM Manager, BIM Coordinator and BIM Specialist certifications. At a European level One Team is participating in relevant Horizon 2020 and Horizon Europe projects (BIM4EEB, INFINITE, ECOFACT and BuildON).",
       "entity_type": "Company",
       "entity_size": "TBD",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/72766",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/131871",
       "domains": [
-        "Artificial Intelligence",
-        "Software"
+        "Software",
+        "GIS"
       ],
       "matched_keywords": [
-        "artificial intelligence",
-        "software"
+        "software",
+        "gis"
       ],
-      "content_hash": "11d90f657f542143",
+      "content_hash": "a1b532bd5ad23e09",
       "fit_score": 72,
       "evaluation": {
         "fit_score": 72,
-        "rationale": "Your AI/ML pipeline work and ESA-Scout repository align directly with the informatics founder’s focus on deep learning and automatic planning for the HAPS platform, while your drone piloting and hardware projects add relevance to their balloon-test activities. The two-person team is small enough that a targeted cold approach could succeed if you frame yourself as immediate help on data processing or autonomy tasks rather than a generic intern.",
-        "suggested_role": "AI data-pipeline intern for stratospheric platform sensor data",
+        "rationale": "One Team's ESRI Silver Partner status and GIS/BIM work align well with your Sentinel-1/2 flood-mapping projects and ESA-Scout repository, while your Python/ML skills could support their digitalisation efforts in construction and geospatial domains. As an Italian SME with over 40 technical staff already active in Horizon projects, they are large enough to host a summer student yet small enough that a targeted cold approach may reach the right technical lead.",
+        "suggested_role": "GIS & satellite data intern",
         "focus_areas": [
-          "Machine Learning for autonomous planning",
-          "Python data pipelines",
-          "High-altitude sensor processing"
+          "GIS data processing with ESRI tools",
+          "Satellite imagery fusion for AECO applications",
+          "Python automation for BIM/GIS workflows"
         ],
         "outreach_tips": [
-          "Reference their recent Torino balloon launches and ask how the collected flight data is currently processed",
-          "Mention your ESA-Scout repository and propose extending it to HAPS telemetry or imagery",
-          "Address the informatics PhD founder directly and note your Synapse multi-modal pipeline as a potential starting point for onboard or ground analysis"
+          "Reference their role as ESRI Silver Partner and suggest extending Sentinel-based flood or change-detection tools into their GIS offerings",
+          "Mention the InnovANCE project and propose an AI-assisted data pipeline that ingests Sentinel imagery into BIM environments",
+          "Note their Milano location and your Venice base to propose a hybrid summer placement supporting ongoing Horizon Europe tasks"
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:38Z",
-        "fingerprint": "00e80e45fe15d17d",
+        "evaluated_at": "2026-12-14T22:13:36Z",
+        "fingerprint": "f8a601bfd916892d",
         "error": ""
       }
     },
@@ -4552,48 +4972,6 @@
       }
     },
     {
-      "id": "geophysical-applications-processing-59906",
-      "entity_id": "59906",
-      "name": "GEOPHYSICAL APPLICATIONS PROCESSING",
-      "country": "Italy",
-      "country_code": "IT",
-      "city": "BARI",
-      "website": "http://www.gapsrl.eu",
-      "description": "Geophysical Applications Processing s.r.l. is a spin-off company of Politecnico di Bari, established on February 2006, whose mission is to develop products, processes and services with technological and scientific value in the fields of satellite remote sensing, stereo vision and biomedical research, and related software/hardware technologies",
-      "entity_type": "Company",
-      "entity_size": "TBD",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/59906",
-      "domains": [
-        "Remote Sensing",
-        "Software"
-      ],
-      "matched_keywords": [
-        "remote sensing",
-        "software"
-      ],
-      "content_hash": "3f83d3a8d1183109",
-      "fit_score": 68,
-      "evaluation": {
-        "fit_score": 68,
-        "rationale": "Your Python, OpenCV and ML pipeline experience align with their satellite remote sensing and stereo-vision software work, and the Politecnico di Bari spin-off is small enough that a targeted cold approach could succeed. The fit is only partial because their published activities also include unrelated biomedical hardware and the company description gives little detail on current projects or team size.",
-        "suggested_role": "remote-sensing data-processing intern",
-        "focus_areas": [
-          "satellite image analysis",
-          "stereo-vision pipelines",
-          "Python/ML for geospatial data"
-        ],
-        "outreach_tips": [
-          "Reference the ESA-Scout repository and note how its Python structure could extend their remote-sensing products",
-          "Mention your Venice location and willingness to work hybrid with Bari during summer 2027",
-          "Highlight the Synapse multi-modal pipeline as an example of processing unstructured imagery into structured outputs similar to their stereo-vision goals"
-        ],
-        "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:53Z",
-        "fingerprint": "4d75af8a60d7f906",
-        "error": ""
-      }
-    },
-    {
       "id": "hsh-informatica-e-cultura-srl-70494",
       "entity_id": "70494",
       "name": "HSH Informatica e Cultura srl",
@@ -4632,6 +5010,132 @@
         "model": "grok-4",
         "evaluated_at": "2026-12-07T16:49:38Z",
         "fingerprint": "f183d6ef676a90c4",
+        "error": ""
+      }
+    },
+    {
+      "id": "infosfera-societa-a-responsabilita-limitata-semplificata-143413",
+      "entity_id": "143413",
+      "name": "Infosfera società a responsabilità limitata semplificata",
+      "country": "Italy",
+      "country_code": "IT",
+      "city": "Potenza",
+      "website": "https://infosfera.biz/",
+      "description": "Infosfera S.r.l.s. is an Italian innovative SME specializing in digital transformation, artificial intelligence, software solutions, and innovation management. The company supports public administrations and private enterprises in designing and implementing innovative digital solutions, improving operational efficiency, automating business processes, and enhancing data management and decision-making capabilities. Its core competencies include AI-based applications, intelligent decision support systems, software development, digital process automation, cybersecurity, and ICT consulting. Infosfera combines technological expertise with structured innovation management methodologies, collaborating with technology partners, universities, and research organizations to develop scalable, secure, and sustainable solutions.",
+      "entity_type": "Company",
+      "entity_size": "Micro",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/143413",
+      "domains": [
+        "Artificial Intelligence",
+        "Software"
+      ],
+      "matched_keywords": [
+        "artificial intelligence",
+        "software"
+      ],
+      "content_hash": "4dfa1558046b554a",
+      "fit_score": 68,
+      "evaluation": {
+        "fit_score": 68,
+        "rationale": "Your AI/ML pipeline work (Sentinel-1/2 fusion, Whisper-based transcription, local SciNet) aligns directly with Infosfera’s focus on AI decision-support systems and data automation for public and private clients, and a micro Italian SME is small enough that a targeted speculative placement could be feasible. The partial mismatch comes from the company’s location in Potenza and lack of any published EO or space-specific projects, so the connection is real but not automatic.",
+        "suggested_role": "AI data-pipeline intern",
+        "focus_areas": [
+          "AI-based decision support systems",
+          "Python data pipelines and automation",
+          "intelligent data management"
+        ],
+        "outreach_tips": [
+          "Reference your floodfusion Sentinel-1/2 gated cross-attention work and note how it could extend their intelligent decision-support offerings",
+          "Mention your current Venice base and willingness to relocate to Potenza for the summer",
+          "Highlight the ESA-Scout and hfarm-satellite-tracking repositories as evidence of prior ESA-relevant tooling experience"
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-14T22:13:50Z",
+        "fingerprint": "7253200ad6728598",
+        "error": ""
+      }
+    },
+    {
+      "id": "klepsydra-technologies-gmbh-espana-140861",
+      "entity_id": "140861",
+      "name": "Klepsydra Technologies GmbH Espana",
+      "country": "Spain",
+      "country_code": "ES",
+      "city": "Madrid",
+      "website": "https://www.klepsydra.com",
+      "description": "Klepsydra Technologies Spain specializes in developing high-performance edge data processing software for autonomous embedded systems, serving industries such as space, aerospace, smart mobility, and IoT. Since its inception, Klepsydra has garnered multiple awards, secured over 2 million CHF in investments, and has already entered the revenue phase.",
+      "entity_type": "Company",
+      "entity_size": "Micro",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/140861",
+      "domains": [
+        "Data Processing",
+        "Software"
+      ],
+      "matched_keywords": [
+        "data processing",
+        "software"
+      ],
+      "content_hash": "e58f5ba91348f4fc",
+      "fit_score": 68,
+      "evaluation": {
+        "fit_score": 68,
+        "rationale": "Your Sentinel-1 flood-mapping project and ESA-Scout repository show direct relevance to their space-sector edge data processing work, and a micro-company in Madrid is small enough that a motivated student could be considered. However, their emphasis on high-performance embedded C++ optimisation sits only partially alongside your stronger AI/ML and Python pipeline focus.",
+        "suggested_role": "edge data processing intern for space applications",
+        "focus_areas": [
+          "high-performance Python data pipelines",
+          "embedded edge processing",
+          "Sentinel/EO data handling"
+        ],
+        "outreach_tips": [
+          "Reference their existing space and aerospace customers when describing your floodfusion Sentinel-1 work",
+          "Propose extending one of their open-source edge examples with a lightweight ML inference stage using your Whisper/OpenCV experience",
+          "Note that you are already building local zero-cloud pipelines (SciNet) which aligns with their on-board processing philosophy"
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-14T22:14:39Z",
+        "fingerprint": "785785742578eb33",
+        "error": ""
+      }
+    },
+    {
+      "id": "projectworklab-sl-138739",
+      "entity_id": "138739",
+      "name": "ProjectWorkLab SL",
+      "country": "Spain",
+      "country_code": "ES",
+      "city": "Barcelona",
+      "website": "",
+      "description": "ProjectWorkLabSL is a privately owned Spanish SME founded in 2021 that specialises in research and analytics for project‑management risk, cost, and schedule performance. We develop data‑driven methodologies, AI/ML tools, and decision‑support dashboards. Our team has experience in contract‑change analysis, earned‑value management, and multimodal AI. ProjectWorkLab provides R‑D services, bespoke software prototypes, and training to public agencies and prime contractors.",
+      "entity_type": "Company",
+      "entity_size": "TBD",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/138739",
+      "domains": [
+        "Artificial Intelligence",
+        "Software"
+      ],
+      "matched_keywords": [
+        "artificial intelligence",
+        "software"
+      ],
+      "content_hash": "14f3fa64bbbd983c",
+      "fit_score": 68,
+      "evaluation": {
+        "fit_score": 68,
+        "rationale": "Your multimodal AI pipeline experience and Sentinel data fusion projects align directly with their stated work on multimodal AI and data-driven decision dashboards, and the Barcelona location plus ESA supplier status make a speculative approach realistic for a small SME. The narrow focus on project-management risk analytics creates only a partial overlap, however, so success will depend on framing your skills as immediately applicable to their bespoke software prototypes.",
+        "suggested_role": "multimodal AI pipeline intern",
+        "focus_areas": [
+          "Multimodal AI",
+          "Python data pipelines",
+          "Decision-support dashboards"
+        ],
+        "outreach_tips": [
+          "Reference their multimodal AI work and contrast it with your Synapse project that processes video into structured data",
+          "Mention your floodfusion Sentinel-1/2 fusion repository as an example of handling the kind of sensor data that could feed their risk models",
+          "Note that you are based in the Barcelona area and available for on-site work during summer 2027"
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-14T22:14:26Z",
+        "fingerprint": "b4b78a326049352f",
         "error": ""
       }
     },
@@ -4724,90 +5228,6 @@
       }
     },
     {
-      "id": "zenialabs-automation-intelligence-83596",
-      "entity_id": "83596",
-      "name": "ZENIALABS AUTOMATION INTELLIGENCE",
-      "country": "Spain",
-      "country_code": "ES",
-      "city": "DERIO",
-      "website": "https://zenialabs.com",
-      "description": "ZeniaLabs Automation Intelligence, S.L. is a Spanish SME producing solutions based on Artificial Intelligence, deployment of complex algorithms into proprietary and off-the-shelf hardware-accelerated (FPGA/DSP) platforms, and integration of sensing/communication capabilities into robotics and automation platforms. Its integrants provide extensive industrial and research experience in robust electronics, production of complex embedded software algorithms and integrating those into mobile robotic activities. The previous experience is backed up in projects for vehicle automation, platooning, automated Personal Rapid Transit activities and robotics for railway related projects. ZeniaLabs deploys its solutions using AI specific hardware from NVIDIA like Jetson AGX Xavier, Jetson AGX Nano, Xilinx’ SoC-based Zynq platforms, or through custom-tailored developments.",
-      "entity_type": "Company",
-      "entity_size": "TBD",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/83596",
-      "domains": [
-        "Artificial Intelligence",
-        "Software"
-      ],
-      "matched_keywords": [
-        "artificial intelligence",
-        "software"
-      ],
-      "content_hash": "22281b7bd8632b10",
-      "fit_score": 68,
-      "evaluation": {
-        "fit_score": 68,
-        "rationale": "Your Python, ML and OpenCV experience align with ZeniaLabs' AI deployment on Jetson platforms for robotics and automation, and the company's small size plus Spanish location make a speculative approach realistic. However the heavy emphasis on FPGA/DSP embedded systems and industrial railway/vehicle projects exceeds your current hardware depth, so the fit is only partial.",
-        "suggested_role": "AI robotics software intern",
-        "focus_areas": [
-          "Machine Learning on NVIDIA Jetson",
-          "Computer Vision with OpenCV",
-          "Robotics automation pipelines"
-        ],
-        "outreach_tips": [
-          "Reference their railway robotics or platooning projects in the first paragraph",
-          "Mention your ESA-Scout Python repository and any Jetson or embedded Linux experiments",
-          "Propose contributing to algorithm porting from Python to their Zynq or Jetson targets"
-        ],
-        "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:19Z",
-        "fingerprint": "8d658de607ddd425",
-        "error": ""
-      }
-    },
-    {
-      "id": "agrodevices-1985-sl-142254",
-      "entity_id": "142254",
-      "name": "AGRODEVICES 1985 SL",
-      "country": "Spain",
-      "country_code": "ES",
-      "city": "Peñafiel",
-      "website": "https://www.agrodevices.es",
-      "description": "Agrodevices develops technology to shift irrigation from intuition-based to data-based decision-making. We have built a proprietary, vertically integrated platform combining our own soil-moisture FDR sensors, irrigation automation, IoT communications (proprietary LoRa mesh network) and cloud analytics software, helping farmers and agricultural companies reduce water and energy consumption without compromising yield. Our proprietary technology is already deployed and generating revenue across several countries. We are now developing the integration of Copernicus satellite Earth observation data (Sentinel-1/2) with our in-situ sensor network to detect water losses and optimise water-use efficiency in irrigation systems at scale.",
-      "entity_type": "Company",
-      "entity_size": "Micro",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/142254",
-      "domains": [
-        "Earth Observation",
-        "Software"
-      ],
-      "matched_keywords": [
-        "earth observation",
-        "software"
-      ],
-      "content_hash": "143d61cb71e7e0a9",
-      "fit_score": 67,
-      "evaluation": {
-        "fit_score": 67,
-        "rationale": "Your Python AI pipelines, ESA-Scout repository and interest in Earth Observation create a credible match for their Sentinel-1/2 integration work, yet the micro-company’s primary focus on proprietary FDR sensors and LoRa hardware leaves only a narrow window for a pure data-science intern. A cold approach is therefore worth one targeted email but carries moderate risk of no reply.",
-        "suggested_role": "EO-satellite and sensor-data fusion intern",
-        "focus_areas": [
-          "Copernicus Sentinel-1/2 processing",
-          "Python cloud analytics for IoT time-series",
-          "water-use optimisation models"
-        ],
-        "outreach_tips": [
-          "Cite their published plan to fuse Sentinel data with FDR sensors in the first paragraph",
-          "Reference the ESA-Scout GitHub repo and ask about their current Sentinel ingestion pipeline",
-          "Offer to prototype a small open-data water-loss detection script using their described architecture"
-        ],
-        "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:32Z",
-        "fingerprint": "87051a4b0a591da0",
-        "error": ""
-      }
-    },
-    {
       "id": "emt-aerospace-technologies-s-r-l-143344",
       "entity_id": "143344",
       "name": "EMT AEROSPACE TECHNOLOGIES S.R.L.",
@@ -4850,17 +5270,17 @@
       }
     },
     {
-      "id": "ekogo-computing-srl-140427",
-      "entity_id": "140427",
-      "name": "Ekogo computing SRL",
+      "id": "nexa-data-s-r-l-140154",
+      "entity_id": "140154",
+      "name": "Nexa Data S.r.l.",
       "country": "Italy",
       "country_code": "IT",
-      "city": "Bari",
-      "website": "",
-      "description": "Our company develops and produces software and IT solutions, providing technical support and consultancy in software and information technologies. We offer specialized services in artificial intelligence, robotics, systems integration, server development, electronic circuits and microprocessors, smart energy-management networks, cloud infrastructure and web hosting, cryptography, secure storage and backup, data recovery, cybersecurity and digital protection, as well as data management and processing. We also trade and distribute, and provide rental and leasing (including financial leasing) of computer hardware, software and office equipment, including installation, maintenance and technical assistance services in Italy and internationally.",
+      "city": "Rome",
+      "website": "https://www.nexadata.it/",
+      "description": "Nexa Data S.r.l. is a technology company focused on immersive training, data-driven applications, and cloud-native software. The team combines expertise in VR/AR (Unity, Quest), AI/analytics, and data engineering to design, build, and operate high-impact digital solutions for public and private customers.",
       "entity_type": "Company",
-      "entity_size": "Micro",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/140427",
+      "entity_size": "TBD",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/140154",
       "domains": [
         "Artificial Intelligence",
         "Software"
@@ -4869,25 +5289,25 @@
         "artificial intelligence",
         "software"
       ],
-      "content_hash": "2ba850249af49a93",
-      "fit_score": 62,
+      "content_hash": "68665e4ce834e49e",
+      "fit_score": 65,
       "evaluation": {
-        "fit_score": 62,
-        "rationale": "Ekogo's listed AI, data-processing and software-integration work aligns with your Python/ML pipeline experience, and a micro Italian firm could plausibly host one summer student. The published description remains generic with no verifiable projects or space-related activity, limiting the strength of a cold approach.",
-        "suggested_role": "AI software development intern",
+        "fit_score": 65,
+        "rationale": "Your Python ML, data analysis and Sentinel satellite projects overlap directly with their AI/analytics and data-engineering focus, making a cold approach plausible for a small Italian team. The strong VR/AR and Unity emphasis in their description, however, creates only partial alignment since you lack matching immersive or 3D-engine experience.",
+        "suggested_role": "AI data analytics intern",
         "focus_areas": [
-          "Artificial Intelligence",
-          "Data Processing",
-          "Systems Integration"
+          "Machine Learning",
+          "Data Engineering",
+          "Python analytics pipelines"
         ],
         "outreach_tips": [
-          "Reference their smart-energy or robotics services and link your Synapse pipeline as a concrete example of local multi-modal processing you could extend for them",
-          "Mention your ESA-Scout repository and Italian base in Venice as practical reasons for a Bari-based placement",
-          "Propose a short remote pilot on one of their listed cryptography or cloud tasks before the summer"
+          "Mention how your floodfusion Sentinel-1/2 fusion work could support their data-driven public-sector solutions",
+          "Reference their cloud-native software expertise and propose extending it with local-model pipelines like SciNet",
+          "Note their Rome location and your Venice studies to suggest hybrid summer collaboration"
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:29Z",
-        "fingerprint": "285cc857b07a67f5",
+        "evaluated_at": "2026-12-14T22:14:51Z",
+        "fingerprint": "19f4999cf10471cc",
         "error": ""
       }
     },
@@ -4974,90 +5394,6 @@
         "model": "grok-4",
         "evaluated_at": "2026-11-30T16:47:52Z",
         "fingerprint": "b9dd7bccd555b75b",
-        "error": ""
-      }
-    },
-    {
-      "id": "klepsydra-technologies-gmbh-espana-140861",
-      "entity_id": "140861",
-      "name": "Klepsydra Technologies GmbH Espana",
-      "country": "Spain",
-      "country_code": "ES",
-      "city": "Madrid",
-      "website": "https://www.klepsydra.com",
-      "description": "Klepsydra Technologies Spain specializes in developing high-performance edge data processing software for autonomous embedded systems, serving industries such as space, aerospace, smart mobility, and IoT. Since its inception, Klepsydra has garnered multiple awards, secured over 2 million CHF in investments, and has already entered the revenue phase.",
-      "entity_type": "Company",
-      "entity_size": "Micro",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/140861",
-      "domains": [
-        "Data Processing",
-        "Software"
-      ],
-      "matched_keywords": [
-        "data processing",
-        "software"
-      ],
-      "content_hash": "e58f5ba91348f4fc",
-      "fit_score": 62,
-      "evaluation": {
-        "fit_score": 62,
-        "rationale": "Your Python/ML pipeline work and ESA-Scout repository create a plausible overlap with Klepsydra's edge data processing for space systems, and their micro size in Madrid makes room for a speculative student plausible. The match remains partial because your profile shows limited embedded or real-time performance experience compared with their core autonomous-systems focus.",
-        "suggested_role": "edge data processing intern",
-        "focus_areas": [
-          "Python edge pipelines",
-          "space data applications",
-          "embedded ML"
-        ],
-        "outreach_tips": [
-          "Reference your ESA-Scout repository when discussing their space-sector software",
-          "Note their 2 M CHF funding and revenue phase as evidence you have researched their trajectory",
-          "Propose a short project adapting your Synapse pipeline to their high-performance edge constraints"
-        ],
-        "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:49Z",
-        "fingerprint": "51ac05f4612b400e",
-        "error": ""
-      }
-    },
-    {
-      "id": "nexa-data-s-r-l-140154",
-      "entity_id": "140154",
-      "name": "Nexa Data S.r.l.",
-      "country": "Italy",
-      "country_code": "IT",
-      "city": "Rome",
-      "website": "https://www.nexadata.it/",
-      "description": "Nexa Data S.r.l. is a technology company focused on immersive training, data-driven applications, and cloud-native software. The team combines expertise in VR/AR (Unity, Quest), AI/analytics, and data engineering to design, build, and operate high-impact digital solutions for public and private customers.",
-      "entity_type": "Company",
-      "entity_size": "TBD",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/140154",
-      "domains": [
-        "Artificial Intelligence",
-        "Software"
-      ],
-      "matched_keywords": [
-        "artificial intelligence",
-        "software"
-      ],
-      "content_hash": "68665e4ce834e49e",
-      "fit_score": 62,
-      "evaluation": {
-        "fit_score": 62,
-        "rationale": "Your Python ML pipelines, Whisper/OCR experience and data-analysis skills match Nexa Data's AI/analytics and data-engineering work, and a small Rome team could plausibly host a summer student. The company's heavy VR/AR (Unity/Quest) emphasis, however, sits outside your documented profile and reduces the strength of the overlap.",
-        "suggested_role": "AI data-analytics intern supporting immersive-training projects",
-        "focus_areas": [
-          "AI/analytics pipelines",
-          "Data engineering",
-          "Python ML tools"
-        ],
-        "outreach_tips": [
-          "Reference your Synapse multi-modal pipeline and how it could feed structured data into their VR training solutions",
-          "Note your location at H-Farm Venice and willingness to collaborate on-site or hybrid with the Rome team",
-          "Propose a concrete mini-project analysing usage data from their Quest-based applications"
-        ],
-        "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:11:01Z",
-        "fingerprint": "9a3408445ba995ae",
         "error": ""
       }
     },
@@ -5193,59 +5529,17 @@
       }
     },
     {
-      "id": "deep-lab-societa-a-responsabilita-limitata-138606",
-      "entity_id": "138606",
-      "name": "Deep Lab società a responsabilità limitata",
-      "country": "Italy",
-      "country_code": "IT",
-      "city": "Roma",
-      "website": "https://www.deeplab.it",
-      "description": "Deep Lab s.r.l. is a highly specialized company in software development , complex IT architectures , and cybersecurity , with deep expertise in areas such as Incident Detection and Response , Penetration Testing , Cyber Risk Assessment and Cyber Security Awareness . Our experience is built on continuous exploration of emerging technologies, with an approach focused on understanding their real potential for advanced applications, including highly complex scenarios such as those in the space environment. We believe our expertise can significantly contribute to space-related projects—particularly in the protection of digital infrastructure, distributed data processing, and the development of resilient and scalable solutions for critical systems.",
+      "id": "jumping-crawlers-sl-128190",
+      "entity_id": "128190",
+      "name": "Jumping Crawlers, SL",
+      "country": "Spain",
+      "country_code": "ES",
+      "city": "Torrelodones (Madrid)",
+      "website": "https://www.jcrawlers.com",
+      "description": "Jumping Crawlers is a Spanish SME based in Madrid, specialised in software development and digital solutions and led by a team with over 20 years of experience. We design, build and operate web platforms, e-learning systems (LMS), data portals, mobile apps and PWAs, and APIs, increasingly integrating artificial intelligence. Our team works with AI-assisted engineering tools under human review, which shortens delivery times without compromising quality. Our clients include public administrations, universities and international companies such as FEMP, Fiscalía General del Estado, Instituto Social de la Marina, Universidad de Córdoba, Universidad de Valladolid, Stellantis, Grupo Saned and TÜV SÜD. We also provide secure hosting and maintenance, backed by a declaration of conformity with the Spanish National Security Framework (ENS), as well as digital communication, content generation and specialised translation.",
       "entity_type": "Company",
-      "entity_size": "TBD",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/138606",
-      "domains": [
-        "Data Processing",
-        "Software"
-      ],
-      "matched_keywords": [
-        "data processing",
-        "software"
-      ],
-      "content_hash": "1dcdc1c94c71f583",
-      "fit_score": 58,
-      "evaluation": {
-        "fit_score": 58,
-        "rationale": "Your Python, ML and data-processing skills align with their distributed data processing and complex IT work, and the explicit space-environment mention makes the cold email worth sending, yet the company's core focus on penetration testing and incident response leaves only partial overlap with your demonstrated experience. A small specialised team in Rome could plausibly host a student if you frame the proposal around AI-assisted resilience rather than pure cyber operations.",
-        "suggested_role": "resilient data-processing intern for space systems",
-        "focus_areas": [
-          "Python-based data pipelines",
-          "distributed architectures",
-          "space infrastructure protection"
-        ],
-        "outreach_tips": [
-          "Cite their published statement on space-environment applications and link it to your ESA-Scout repository",
-          "Propose an ML component for their incident-detection or cyber-risk tools using your Synapse pipeline experience",
-          "Mention your current location in Venice and willingness to work hybrid or relocate to Rome for the summer"
-        ],
-        "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:31Z",
-        "fingerprint": "e4404bddd247a226",
-        "error": ""
-      }
-    },
-    {
-      "id": "huxelerate-138464",
-      "entity_id": "138464",
-      "name": "Huxelerate",
-      "country": "Italy",
-      "country_code": "IT",
-      "city": "Milan",
-      "website": "https://huxelerate.it/",
-      "description": "Huxelerate is an Italian software company dedicated to revolutionizing software efficiency to address the computing challenges of the future. As industries such as automotive, aerospace & and defense, as well as embedded AI face exponentially increasing software complexity, the need for greater efficiency is replacing the traditional reliance on brute-force computing power. In this landscape, we develop cutting-edge solutions that enable automatic, seamless, and intelligent simulation, testing, and optimization of complex software. Our technology today empowers mobility players such as top-tier automotive manufacturers, Tier 1 suppliers, and semiconductor companies to accelerate development, reduce costs, and achieve the highest levels of computing efficiency",
-      "entity_type": "Company",
-      "entity_size": "TBD",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/138464",
+      "entity_size": "Micro",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/128190",
       "domains": [
         "Artificial Intelligence",
         "Software"
@@ -5254,66 +5548,67 @@
         "artificial intelligence",
         "software"
       ],
-      "content_hash": "80d59c005fc10b5f",
+      "content_hash": "c03e9977ffa5ad5f",
       "fit_score": 58,
       "evaluation": {
         "fit_score": 58,
-        "rationale": "Huxelerate's focus on intelligent simulation, testing and optimisation for embedded AI and aerospace software creates a partial but usable overlap with your Python, ML and pipeline-building experience, yet the company's core emphasis on low-level efficiency tools sits outside your demonstrated strengths in data pipelines and multimodal AI. With company size unknown and no public evidence of student programmes, a cold approach carries moderate risk of being overlooked.",
-        "suggested_role": "embedded AI testing & optimisation intern",
+        "rationale": "Jumping Crawlers' focus on AI-integrated web platforms, data portals and LMS systems aligns partially with your Python, ML and data-analysis skills, yet their core work remains general-purpose software rather than the satellite or EO projects shown in your GitHub. As a micro-SME the team may have capacity for a student, but the published description offers little concrete AI or data-science detail to anchor a strong cold pitch.",
+        "suggested_role": "AI data-pipeline intern",
         "focus_areas": [
-          "Python-based ML pipelines",
-          "software performance analysis",
-          "aerospace/embedded AI applications"
+          "Python ML pipelines for data portals",
+          "AI-assisted web platform features",
+          "Secure data handling under ENS"
         ],
         "outreach_tips": [
-          "Reference your ESA-Scout repository and how it aligns with their aerospace & defence work",
-          "Mention the Synapse multi-modal pipeline as an example of building efficient local AI tooling they could extend to simulation tasks",
-          "Note your Milan proximity and availability for Summer 2027 while highlighting any prior exposure to automotive or mobility topics from the Audi programme"
+          "Reference their existing university clients (Universidad de Córdoba, Universidad de Valladolid) and propose extending those data-portal projects with your Sentinel-fusion or SciNet experience",
+          "Mention the ENS conformity in your email and suggest how your local-model work could support their secure-hosting offering",
+          "Point to the ESA-Scout and floodfusion repositories as evidence you can deliver production-grade Python code for their public-administration projects"
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:24Z",
-        "fingerprint": "c1bad24ceb3ea4d8",
+        "evaluated_at": "2026-12-14T22:13:37Z",
+        "fingerprint": "70c818df37be5955",
         "error": ""
       }
     },
     {
-      "id": "live-now-technology-slu-138472",
-      "entity_id": "138472",
-      "name": "Live Now Technology SLU",
-      "country": "Spain",
-      "country_code": "ES",
-      "city": "Las Palmas de Gran Canaria",
-      "website": "https://livenowtech.com/",
-      "description": "At Live Now Technology, we deliver high-performance data processing, system engineering, and software solutions designed for mission-critical environments. With deep expertise in the European space industry and high-integrity systems, we help businesses achieve scalability, reliability, and digital transformation success. As a SME we are agile to provide answer to ITTs and projects while we keep very competitive pricing.",
+      "id": "mensys-s-r-l-143244",
+      "entity_id": "143244",
+      "name": "MENSYS S.R.L.",
+      "country": "Italy",
+      "country_code": "IT",
+      "city": "Ceriano Laghetto",
+      "website": "https://mensys.it",
+      "description": "Mensys S.r.l. is an Italian software engineering company specialised in mission-critical software for space and avionics applications. We design and develop Automated Test Equipment (ATE), Electrical Ground Support Equipment (EGSE) and Special Check-Out Equipment (SCOE) software, and support AIT/AIV campaigns at system and subsystem level. Our team has hands-on experience with ground segment and test environments based on SCOS-2000 (MIB), EDEN and CCSDS/ECSS PUS standards, and with avionics data buses including SpaceWire, MIL-STD-1553, ARINC-429/664 and CAN. We develop instrument control and test automation solutions using SCPI/VISA and NI LabVIEW, with National Instruments Certified LabVIEW Developer (CLD) expertise in-house. Alongside space and avionics, Mensys delivers embedded software, cloud-native platforms and AI-based solutions. Our quality and information security management systems are certified to ISO 9001:2015 and ISO/IEC 27001:2022.",
       "entity_type": "Company",
       "entity_size": "TBD",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/138472",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/143244",
       "domains": [
-        "Data Processing",
+        "Artificial Intelligence",
         "Software"
       ],
       "matched_keywords": [
-        "data processing",
+        "artificial intelligence",
         "software"
       ],
-      "content_hash": "ff8095595344eb76",
+      "content_hash": "59d933d5bcd506a9",
       "fit_score": 58,
       "evaluation": {
         "fit_score": 58,
-        "rationale": "Your Python data-pipeline and AI experience aligns with their core offering of high-performance data processing for the space sector, yet the company description remains too generic to confirm a strong technical match or clear summer-student capacity. A cold approach is therefore only marginally worthwhile.",
-        "suggested_role": "data processing pipeline intern",
+        "rationale": "Mensys's core focus on SCOS-2000-based EGSE/ATE software and avionics buses aligns only partially with your satellite-data and local-AI pipeline projects, while their secondary AI-based solutions offer a plausible entry point for a data-science student. The company's narrow specialisation and lack of visible team-size indicators make a cold summer-internship approach low-yield unless you can directly map your Sentinel fusion or ESA-Scout work to their test-automation stack.",
+        "suggested_role": "AI-enhanced test-data pipeline intern",
         "focus_areas": [
-          "Python data pipelines",
-          "high-integrity software for space"
+          "Python-based instrument control",
+          "Satellite data fusion for AIT",
+          "Local AI models for telemetry analysis"
         ],
         "outreach_tips": [
-          "Mention your ESA-Scout repository when referencing their space-industry work",
-          "Link your Synapse multi-modal pipeline to their mission-critical data-processing needs",
-          "Note their Las Palmas location and ask about remote or hybrid summer options"
+          "Reference their SCOS-2000/MIB experience and your floodfusion Sentinel-1/2 gated cross-attention work in the first paragraph",
+          "Propose extending their NI LabVIEW or EDEN environments with a lightweight Whisper/OCR pipeline similar to your Synapse project",
+          "Mention your hfarm-satellite-tracking repository as a concrete example of ESA-ground-segment data handling you could adapt to their CCSDS/ECSS PUS flows"
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:44Z",
-        "fingerprint": "82bf66aa182f1917",
+        "evaluated_at": "2026-12-14T22:13:39Z",
+        "fingerprint": "665e3d2789939c4a",
         "error": ""
       }
     },
@@ -5356,48 +5651,6 @@
         "model": "grok-4",
         "evaluated_at": "2026-12-07T16:49:25Z",
         "fingerprint": "773ee2259d7780ea",
-        "error": ""
-      }
-    },
-    {
-      "id": "philmark-informatica-s-p-a-107486",
-      "entity_id": "107486",
-      "name": "Philmark Informatica S.p.A.",
-      "country": "Italy",
-      "country_code": "IT",
-      "city": "Rome",
-      "website": "https://www.philmark.it/",
-      "description": "We are a dynamic, young and innovative company. We have been operating on the ICT market for over 11 years and we propose ourselves as a partner to support our customers in the continuous challenge to change and technological renewal. We have a lean and flexible organizational model, made up of independent and specialized vertical companies, but with a unique approach and centralized governance. We are experts in Big Data, Machine Learning, Data Analytics, Digital Marketing, Application development, web and Mobile, Gamification, Process Analysis, ERP, management of technological assets.",
-      "entity_type": "Company",
-      "entity_size": "TBD",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/107486",
-      "domains": [
-        "Machine Learning",
-        "Data Processing"
-      ],
-      "matched_keywords": [
-        "machine learning",
-        "data processing"
-      ],
-      "content_hash": "a24cd347237b3e3d",
-      "fit_score": 58,
-      "evaluation": {
-        "fit_score": 58,
-        "rationale": "Your ML, Python and data pipeline experience overlaps with Philmark's stated Big Data and Machine Learning activities, and your Italian base makes a Rome placement logistically realistic. The company's published description remains very general ICT with no visible space or ESA-specific work, so a cold approach is only moderately promising.",
-        "suggested_role": "Machine Learning & Data Analytics intern",
-        "focus_areas": [
-          "Machine Learning",
-          "Big Data Processing",
-          "Data Analytics"
-        ],
-        "outreach_tips": [
-          "Reference their lean vertical-company model when proposing a short project on local ML pipelines",
-          "Point to your Synapse multi-modal pipeline and ESA-Scout repo as direct matches to their data-processing offerings",
-          "Note their 11+ years in ICT renewal and suggest a summer contribution to an ongoing analytics vertical"
-        ],
-        "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:39Z",
-        "fingerprint": "c7b81dd2f268b6ff",
         "error": ""
       }
     },
@@ -5642,21 +5895,21 @@
       "fit_score": 58,
       "evaluation": {
         "fit_score": 58,
-        "rationale": "VERSE EUROPA lists artificial intelligence and machine learning among its Big Science capabilities, creating a partial match with your Python, ML and data-pipeline experience, yet the firm’s core work centres on mechanical, control and superconductivity systems for large facilities rather than pure AI projects. A small or TBD-sized Madrid team focused on mission-critical engineering makes a speculative summer placement unlikely without a very targeted cold email.",
-        "suggested_role": "AI/ML support intern for scientific data pipelines",
+        "rationale": "VERSE EUROPA lists AI and machine learning among many engineering domains for Big Science projects, creating a partial match with your Python ML work and Sentinel-based floodfusion project, but the company's core emphasis on mechanical, control and superconductivity systems makes the fit thin for a data-science intern. Their Madrid base and ESA supplier status are positives, yet the vague description and lack of advertised software roles lower the chance a small team would respond to a cold email.",
+        "suggested_role": "AI/ML intern supporting scientific data pipelines",
         "focus_areas": [
-          "Machine Learning",
+          "Machine Learning for Big Science",
           "Python data pipelines",
-          "Applied AI for control systems"
+          "Scientific computing"
         ],
         "outreach_tips": [
-          "Reference their ISO 9001/14001-certified work on European Big Science facilities and note your ESA-Scout repository as evidence of interest in ESA-related projects",
-          "Propose contributing to any existing ML components in thermohydraulic or mission-critical systems using your Synapse pipeline experience",
-          "Mention your Spanish background and Barcelona education to highlight local availability for a Madrid summer placement"
+          "Highlight your floodfusion Sentinel-1/2 fusion work when referencing their ESA supplier activities",
+          "Propose applying your local Whisper/OCR pipeline experience to their mission-critical or thermohydraulic data tasks",
+          "Note their ISO 9001/14001 certification and suggest how reliable ML models could complement their Quality Management System"
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:25Z",
-        "fingerprint": "161ca9d7a588e87c",
+        "evaluated_at": "2026-12-14T22:13:58Z",
+        "fingerprint": "94e28f987e614212",
         "error": ""
       }
     },
@@ -5703,43 +5956,44 @@
       }
     },
     {
-      "id": "gmspazio-srl-64124",
-      "entity_id": "64124",
-      "name": "GMSPAZIO SRL",
+      "id": "huxelerate-138464",
+      "entity_id": "138464",
+      "name": "Huxelerate",
       "country": "Italy",
       "country_code": "IT",
-      "city": "ROMA",
-      "website": "http://www.gmspazio.com",
-      "description": "GMSPAZIO started in 2005 to answer the strong demand, coming from the ICT and Aerospace Markets, for solutions dedicated to 4Ds synthetic scenarios management. GMSPAZIO is the distributor for AGI, Analytical Graphics Inc., STK products suite. STK is the leader of 4Ds synthetic scenarios, with more than 40.000 installations worldwide for the major players in the Aerospace, Defence and Intelligence markets. GMSPAZIO is also the distributor of Orbit Logic Inc, software manufacturer of Mission Planning Tools, REMCOM Inc, software producer of E.M. simulation tools, and of ImageSat International NV, owner of EROS A and EROS B1 remote sensing satellites",
+      "city": "Milan",
+      "website": "https://huxelerate.it/",
+      "description": "Huxelerate is an Italian software company dedicated to revolutionizing software efficiency to address the computing challenges of the future. As industries such as automotive, aerospace & and defense, as well as embedded AI face exponentially increasing software complexity, the need for greater efficiency is replacing the traditional reliance on brute-force computing power. In this landscape, we develop cutting-edge solutions that enable automatic, seamless, and intelligent simulation, testing, and optimization of complex software. Our technology today empowers mobility players such as top-tier automotive manufacturers, Tier 1 suppliers, and semiconductor companies to accelerate development, reduce costs, and achieve the highest levels of computing efficiency",
       "entity_type": "Company",
       "entity_size": "TBD",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/64124",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/138464",
       "domains": [
-        "Remote Sensing",
+        "Artificial Intelligence",
         "Software"
       ],
       "matched_keywords": [
-        "remote sensing",
+        "artificial intelligence",
         "software"
       ],
-      "content_hash": "717539b7462bb31e",
+      "content_hash": "80d59c005fc10b5f",
       "fit_score": 52,
       "evaluation": {
         "fit_score": 52,
-        "rationale": "GMSPAZIO's focus on distributing STK and remote-sensing satellite tools creates a plausible but narrow overlap with your Python/ML skills and ESA-Scout repository, yet the company's distributor role and lack of visible in-house AI development make a strong summer placement unlikely. A cold email would therefore be a low-probability effort unless you can convincingly tie your data-pipeline work to their 4D scenario or EROS imagery workflows.",
-        "suggested_role": "remote-sensing data pipeline intern",
+        "rationale": "Huxelerate's focus on automated simulation, testing and optimization for embedded AI and aerospace software has only partial overlap with your ML pipelines and satellite-data projects, while the company's narrow specialization in software-efficiency tooling makes a general AI student a secondary fit. A small Milan team is unlikely to host an unadvertised summer intern unless the cold email demonstrates immediate value on their core optimization stack.",
+        "suggested_role": "embedded AI simulation intern",
         "focus_areas": [
-          "Python satellite-data processing",
-          "Machine Learning for imagery analysis"
+          "Python software optimization",
+          "Embedded AI testing automation",
+          "Aerospace simulation tools"
         ],
         "outreach_tips": [
-          "Reference their role as Italian distributor for AGI STK and Orbit Logic mission-planning tools",
-          "Mention your ESA-Scout GitHub repository and how it could extend their 4D synthetic scenario capabilities",
-          "Propose a short project applying OpenCV or Whisper-style pipelines to EROS satellite imagery"
+          "Reference your floodfusion Sentinel-1/2 fusion work when discussing aerospace software workloads",
+          "Note your ESA-Scout and hfarm-satellite-tracking repositories as evidence of domain familiarity",
+          "Propose applying your Whisper/OCR pipeline experience to their automatic testing of complex embedded codebases"
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:35Z",
-        "fingerprint": "18ef041abd647a04",
+        "evaluated_at": "2026-12-14T22:13:51Z",
+        "fingerprint": "8b7e8c653ddee9c7",
         "error": ""
       }
     },
@@ -5830,44 +6084,43 @@
       }
     },
     {
-      "id": "geonumerics-s-l-59006",
-      "entity_id": "59006",
-      "name": "GEONUMERICS S.L.",
+      "id": "zenialabs-automation-intelligence-83596",
+      "entity_id": "83596",
+      "name": "ZENIALABS AUTOMATION INTELLIGENCE",
       "country": "Spain",
       "country_code": "ES",
-      "city": "Castelldefels",
-      "website": "http://www.geonumerics.com",
-      "description": "GeoNumerics (Castelldefels, Spain, since 2002) is a small team with a long experience dedicated to geomatics. Its mission is to develop state-of-the-art geomatic technology. GN provides consultancy services, markets software components and conducts research-and-development (R&D) projects. GN is an intensive R&D company. GN focuses on the needs and technology of high precision navigation and kinematic surveying; sensor orientation and calibration, trajectory determination and their integration. Its knowledge base includes: years of experience in SW development for geomatic applications; fundamental geomatics technology; numerical algorithm design; network modelling and adjustment; precise geodetic positioning with GNSS and INS/GNSS for airborne photogrammetry and remote sensing applications; and single- and multi-sensor navigation/orientation/calibration: frame/line cameras and airborne/mobile LiDAR.",
+      "city": "DERIO",
+      "website": "https://zenialabs.com",
+      "description": "ZeniaLabs Automation Intelligence, S.L. is a Spanish SME producing solutions based on Artificial Intelligence, deployment of complex algorithms into proprietary and off-the-shelf hardware-accelerated (FPGA/DSP) platforms, and integration of sensing/communication capabilities into robotics and automation platforms. Its integrants provide extensive industrial and research experience in robust electronics, production of complex embedded software algorithms and integrating those into mobile robotic activities. The previous experience is backed up in projects for vehicle automation, platooning, automated Personal Rapid Transit activities and robotics for railway related projects. ZeniaLabs deploys its solutions using AI specific hardware from NVIDIA like Jetson AGX Xavier, Jetson AGX Nano, Xilinx’ SoC-based Zynq platforms, or through custom-tailored developments.",
       "entity_type": "Company",
       "entity_size": "TBD",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/59006",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/83596",
       "domains": [
-        "Remote Sensing",
+        "Artificial Intelligence",
         "Software"
       ],
       "matched_keywords": [
-        "remote sensing",
+        "artificial intelligence",
         "software"
       ],
-      "content_hash": "75a5be4086eb6fd8",
-      "fit_score": 48,
+      "content_hash": "22281b7bd8632b10",
+      "fit_score": 52,
       "evaluation": {
-        "fit_score": 48,
-        "rationale": "GeoNumerics' narrow focus on high-precision GNSS/INS navigation, sensor calibration and kinematic surveying offers only a thin overlap with your AI/data-science profile, and the small specialised team is unlikely to host a generalist summer student. Your Python, OpenCV and remote-sensing-adjacent projects (ESA-Scout, Synapse) are the only credible hooks, but they do not substitute for geomatics domain knowledge.",
-        "suggested_role": "remote-sensing data-processing intern",
+        "fit_score": 52,
+        "rationale": "Your ML and Python experience aligns with their AI algorithm work, but the company's core emphasis on FPGA/DSP embedded deployment and mobile robotics platforms has little overlap with your demonstrated projects or skills. The Spanish location and ESA supplier status are minor positives, yet the hardware-centric focus makes a strong summer fit unlikely.",
+        "suggested_role": "AI model deployment intern",
         "focus_areas": [
-          "Python-based GNSS/INS trajectory processing",
-          "OpenCV for airborne imagery calibration",
-          "ML-assisted sensor orientation"
+          "Machine Learning",
+          "Embedded AI on Jetson/Zynq"
         ],
         "outreach_tips": [
-          "Reference their 2002–present work on frame/line-camera orientation in the first paragraph",
-          "Mention the ESA-Scout repository and ask if any current R&D project needs Python scripting support",
-          "Note that you are based in Spain and available for on-site work in Castelldefels during summer 2027"
+          "Reference their railway robotics or platooning projects in the first paragraph",
+          "Highlight any prior use of NVIDIA Jetson or similar edge hardware in your floodfusion or ESA-Scout repositories",
+          "Propose testing a lightweight OpenCV pipeline on one of their listed platforms"
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:18Z",
-        "fingerprint": "3e67fdcb946a11d3",
+        "evaluated_at": "2026-12-14T22:13:43Z",
+        "fingerprint": "db1eec1d4d2ef9dc",
         "error": ""
       }
     },
@@ -5997,6 +6250,89 @@
       }
     },
     {
+      "id": "philmark-informatica-s-p-a-107486",
+      "entity_id": "107486",
+      "name": "Philmark Informatica S.p.A.",
+      "country": "Italy",
+      "country_code": "IT",
+      "city": "Rome",
+      "website": "https://www.philmark.it/",
+      "description": "We are a dynamic, young and innovative company. We have been operating on the ICT market for over 11 years and we propose ourselves as a partner to support our customers in the continuous challenge to change and technological renewal. We have a lean and flexible organizational model, made up of independent and specialized vertical companies, but with a unique approach and centralized governance. We are experts in Big Data, Machine Learning, Data Analytics, Digital Marketing, Application development, web and Mobile, Gamification, Process Analysis, ERP, management of technological assets.",
+      "entity_type": "Company",
+      "entity_size": "TBD",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/107486",
+      "domains": [
+        "Machine Learning",
+        "Data Processing"
+      ],
+      "matched_keywords": [
+        "machine learning",
+        "data processing"
+      ],
+      "content_hash": "a24cd347237b3e3d",
+      "fit_score": 48,
+      "evaluation": {
+        "fit_score": 48,
+        "rationale": "Your ML and Python experience aligns with their stated Big Data and Data Analytics work, but the company description shows no space, EO or ESA-specific activity and remains too generic to confirm a good student fit. A cold email is unlikely to stand out in a broad ICT services firm without a clear technical niche you can immediately fill.",
+        "suggested_role": "Big Data analytics intern",
+        "focus_areas": [
+          "Machine Learning",
+          "Data Analytics",
+          "Big Data Processing"
+        ],
+        "outreach_tips": [
+          "Mention your Sentinel-1 floodfusion project when referencing their Big Data expertise",
+          "Note their lean vertical-company model and propose contributing to the Machine Learning or Data Analytics vertical",
+          "Reference their 11-year ICT track record and link it to your ESA-Scout repository"
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-14T22:14:17Z",
+        "fingerprint": "eff9aa1757a14110",
+        "error": ""
+      }
+    },
+    {
+      "id": "stratobotic-s-r-l-72766",
+      "entity_id": "72766",
+      "name": "Stratobotic s.r.l.",
+      "country": "Italy",
+      "country_code": "IT",
+      "city": "TORINO",
+      "website": "http://stratobotic.com/",
+      "description": "Innovative startup founded in Torino Italy for the development of a small and light stratospheric platform (HAPS) patent pending. The company is negotiating a license for a second patent. The small platform has been tested in Torino where some light balloons launches have been already performed in collaboration with the university and other local companies. The team is today composed by the two founders: a young aerospace engineer expert on flight dynamics and integration/tests of drones and railway devices, a informatic phd student former CNR-ISTC research staff working on artificial intelligence, deep learning and automatic planning software.",
+      "entity_type": "Company",
+      "entity_size": "TBD",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/72766",
+      "domains": [
+        "Artificial Intelligence",
+        "Software"
+      ],
+      "matched_keywords": [
+        "artificial intelligence",
+        "software"
+      ],
+      "content_hash": "11d90f657f542143",
+      "fit_score": 48,
+      "evaluation": {
+        "fit_score": 48,
+        "rationale": "The two-founder team’s AI/deep-learning founder and ongoing balloon-test work create a narrow but real opening for a student already building Sentinel-based flood-mapping pipelines and satellite-tracking tools. However the company’s primary focus remains hardware platform development with almost no public detail on current software tasks, making a cold approach low-yield for a data-science intern.",
+        "suggested_role": "AI pipeline intern for stratospheric sensor data",
+        "focus_areas": [
+          "Python ML pipelines",
+          "satellite / high-altitude data fusion"
+        ],
+        "outreach_tips": [
+          "Reference the patent-pending HAPS platform and your floodfusion Sentinel-1/2 fusion repo in the first paragraph",
+          "Mention the Torino university balloon tests and propose extending their existing flight data with local Whisper/OCR processing",
+          "Address the informatics PhD founder directly and note your ESA-Scout and hfarm-satellite-tracking repositories"
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-14T22:14:14Z",
+        "fingerprint": "23a80d799408eb66",
+        "error": ""
+      }
+    },
+    {
       "id": "vis-s-r-l-140237",
       "entity_id": "140237",
       "name": "VIS S.R.L.",
@@ -6079,6 +6415,48 @@
         "model": "grok-4",
         "evaluated_at": "2026-11-23T15:50:45Z",
         "fingerprint": "7c3bbbadb86535a5",
+        "error": ""
+      }
+    },
+    {
+      "id": "deep-lab-societa-a-responsabilita-limitata-138606",
+      "entity_id": "138606",
+      "name": "Deep Lab società a responsabilità limitata",
+      "country": "Italy",
+      "country_code": "IT",
+      "city": "Roma",
+      "website": "https://www.deeplab.it",
+      "description": "Deep Lab s.r.l. is a highly specialized company in software development , complex IT architectures , and cybersecurity , with deep expertise in areas such as Incident Detection and Response , Penetration Testing , Cyber Risk Assessment and Cyber Security Awareness . Our experience is built on continuous exploration of emerging technologies, with an approach focused on understanding their real potential for advanced applications, including highly complex scenarios such as those in the space environment. We believe our expertise can significantly contribute to space-related projects—particularly in the protection of digital infrastructure, distributed data processing, and the development of resilient and scalable solutions for critical systems.",
+      "entity_type": "Company",
+      "entity_size": "TBD",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/138606",
+      "domains": [
+        "Data Processing",
+        "Software"
+      ],
+      "matched_keywords": [
+        "data processing",
+        "software"
+      ],
+      "content_hash": "1dcdc1c94c71f583",
+      "fit_score": 47,
+      "evaluation": {
+        "fit_score": 47,
+        "rationale": "Deep Lab's emphasis on distributed data processing and resilient systems for space environments creates a narrow overlap with your Sentinel-1/2 fusion and satellite-tracking projects, yet the company's primary focus on penetration testing and incident response lies far outside your demonstrated AI and data-science work. A cold email is therefore unlikely to succeed unless you can credibly position yourself as someone who can apply machine-learning techniques to their cyber-protection offerings.",
+        "suggested_role": "ML pipeline intern for space data protection",
+        "focus_areas": [
+          "Anomaly detection on satellite telemetry",
+          "Secure distributed data processing",
+          "Python-based incident-detection prototypes"
+        ],
+        "outreach_tips": [
+          "Reference the exact sentence on their site about 'highly complex scenarios such as those in the space environment'",
+          "Mention your floodfusion repository that already ingests ESA Sentinel data",
+          "Propose a concrete 10-week project that applies your Whisper/OCR pipeline experience to log analysis for their Incident Detection work"
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-14T22:13:59Z",
+        "fingerprint": "4c0ab8da8f91e5c8",
         "error": ""
       }
     },
@@ -6167,6 +6545,47 @@
       }
     },
     {
+      "id": "ekogo-computing-srl-140427",
+      "entity_id": "140427",
+      "name": "Ekogo computing SRL",
+      "country": "Italy",
+      "country_code": "IT",
+      "city": "Bari",
+      "website": "",
+      "description": "Our company develops and produces software and IT solutions, providing technical support and consultancy in software and information technologies. We offer specialized services in artificial intelligence, robotics, systems integration, server development, electronic circuits and microprocessors, smart energy-management networks, cloud infrastructure and web hosting, cryptography, secure storage and backup, data recovery, cybersecurity and digital protection, as well as data management and processing. We also trade and distribute, and provide rental and leasing (including financial leasing) of computer hardware, software and office equipment, including installation, maintenance and technical assistance services in Italy and internationally.",
+      "entity_type": "Company",
+      "entity_size": "Micro",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/140427",
+      "domains": [
+        "Artificial Intelligence",
+        "Software"
+      ],
+      "matched_keywords": [
+        "artificial intelligence",
+        "software"
+      ],
+      "content_hash": "2ba850249af49a93",
+      "fit_score": 38,
+      "evaluation": {
+        "fit_score": 38,
+        "rationale": "Ekogo's published description lists generic AI and software services with no verifiable space, Earth-observation or satellite-related projects, making the overlap with your Sentinel-1 flood-mapping and ESA-Scout work too thin for a micro-company cold approach. A summer student would likely receive no reply given the absence of any demonstrated technical focus that matches your portfolio.",
+        "suggested_role": "AI data-pipeline development intern",
+        "focus_areas": [
+          "Python-based machine learning",
+          "Data management and processing"
+        ],
+        "outreach_tips": [
+          "Reference their listed smart-energy networks and ask whether they have applied similar sensor-fusion techniques to any non-space datasets",
+          "Mention your floodfusion Sentinel-1 calibration code and ask if they have any radar or time-series data projects in Bari",
+          "Note their robotics and microprocessors services and inquire whether they need help integrating OpenCV pipelines on embedded hardware"
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-14T22:14:04Z",
+        "fingerprint": "b53cdf193e3fd0a6",
+        "error": ""
+      }
+    },
+    {
       "id": "actualtic-sl-142664",
       "entity_id": "142664",
       "name": "Actualtic SL",
@@ -6207,43 +6626,86 @@
       }
     },
     {
-      "id": "one-team-srl-131871",
-      "entity_id": "131871",
-      "name": "One Team Srl",
+      "id": "aqueveque-jabbaz-maria-pia-142009",
+      "entity_id": "142009",
+      "name": "AQUEVEQUE JABBAZ MARIA PIA",
       "country": "Italy",
       "country_code": "IT",
-      "city": "Milano",
-      "website": "https://www.oneteam.it",
-      "description": "One Team Srl is an Italian high-technology SME with more than 25 years of experience as consultant for Architecture, Engineering & Construction, Manufacturing, Owner/Operator (AECO) and GIS firms. One Team holds top qualifications with industry leading software manufacturers (Autodesk Platinum Partner, ESRI Silver Partner, Unity Platinum Partner etc.) and has a technical team composed of more than 40 certified professionals (BIM, GIS, IT and system integrators). One Team investment in BIM development began about 15 years ago with the InnovANCE project for the digitalisation of processes in construction. After that the company started writing the first BIM Italian rule for the UNI commission (UNI 11337) and the first regulation for ICMQ about the BIM Manager, BIM Coordinator and BIM Specialist certifications. At a European level One Team is participating in relevant Horizon 2020 and Horizon Europe projects (BIM4EEB, INFINITE, ECOFACT and BuildON).",
+      "city": "ROMA",
+      "website": "",
+      "description": "AQUEVEQUE JABBAZ MARIA PIA is an Italian sole proprietorship specialized in AI governance, digital trust, emerging technologies, digital transformation, and strategic advisory. The entity provides research and development (R&D) and consulting services in AI governance, risk management, digital products, AI agents, data analytics and visualization, digital assets, space-enabled applications, financial infrastructure, cybersecurity, and innovation strategy for public and private organizations, supporting the development of trusted and data-driven digital solutions.",
       "entity_type": "Company",
       "entity_size": "TBD",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/131871",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/142009",
       "domains": [
-        "Software",
-        "GIS"
+        "Artificial Intelligence",
+        "Data Processing"
       ],
       "matched_keywords": [
-        "software",
-        "gis"
+        "artificial intelligence",
+        "data processing"
       ],
-      "content_hash": "a1b532bd5ad23e09",
+      "content_hash": "eecc8dc0686a07d8",
       "fit_score": 35,
       "evaluation": {
         "fit_score": 35,
-        "rationale": "One Team's core work in BIM, GIS and construction digitalisation has only a thin overlap with your AI/ML and data-analysis profile, and nothing in the published description indicates space-sector activity or student placements. A cold email is unlikely to succeed given the company's specialised AECO focus and established team of certified professionals.",
-        "suggested_role": "GIS data pipeline intern",
+        "rationale": "Your satellite-data projects (floodfusion, hfarm-satellite-tracking) and AI pipeline work align with the company's stated space-enabled applications and data-analytics services, yet the sole-proprietorship structure in Rome makes it unlikely to host or supervise a summer student. A cold email would therefore have very low odds of success.",
+        "suggested_role": "AI data-analytics intern supporting space-enabled applications",
         "focus_areas": [
-          "Python scripting for spatial data",
-          "Power BI integration with ESRI tools"
+          "Satellite data fusion",
+          "AI governance",
+          "Data visualization with Power BI"
         ],
         "outreach_tips": [
-          "Reference their ESRI Silver Partner status and the InnovANCE BIM project in the first paragraph",
-          "Mention your Synapse multi-modal pipeline as an example of structuring unstructured spatial or video data",
-          "Note that you are based in Venice and available for hybrid work in Milano during summer 2027"
+          "Reference their R&D work on space-enabled applications and attach the floodfusion GitHub repo as an example of relevant Sentinel-1/2 fusion code you have already written",
+          "Mention that you are based in Venice and available for hybrid or short on-site periods in Rome during summer 2027",
+          "Propose a concrete mini-project that applies your Whisper/OCR pipeline experience to one of their listed digital-trust or data-analytics deliverables"
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:15Z",
-        "fingerprint": "e8a1781db17c3377",
+        "evaluated_at": "2026-12-14T22:14:20Z",
+        "fingerprint": "467d5a6e654aa612",
+        "error": ""
+      }
+    },
+    {
+      "id": "iurban-digital-tourism-s-l-143847",
+      "entity_id": "143847",
+      "name": "IURBAN DIGITAL TOURISM, S.L.",
+      "country": "Spain",
+      "country_code": "ES",
+      "city": "Málaga",
+      "website": "https://iurban.es/",
+      "description": "iUrban Digital Tourism S.L. is a Spanish technology SME founded in 2016 and specialising in smart tourism, digital visitor engagement and data-driven destination management. Its proprietary Cicerone solution combines multilingual AI-assisted visitor information, personalised travel planning, content management and tourism intelligence. iUrban develops and integrates software, cloud services, application programming interfaces and user-centred solutions, and has experience deploying technology in Spanish tourism destinations and participating in collaborative innovation projects. Its innovation model focuses on practical applications of artificial intelligence, interoperability, accessibility and scalable digital services.",
+      "entity_type": "Company",
+      "entity_size": "Small",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/143847",
+      "domains": [
+        "Artificial Intelligence",
+        "Software"
+      ],
+      "matched_keywords": [
+        "artificial intelligence",
+        "software"
+      ],
+      "content_hash": "33c030424050b48e",
+      "fit_score": 35,
+      "evaluation": {
+        "fit_score": 35,
+        "rationale": "Your AI/ML and Python skills align with their Cicerone platform's use of multilingual AI and data-driven tourism tools, yet the company's work is confined to smart tourism with no visible Earth-observation, satellite, or space-data component that matches your Sentinel, flood-mapping, or ESA-Scout projects. A small Málaga tourism SME is therefore unlikely to see a compelling fit for a speculative space-oriented summer placement.",
+        "suggested_role": "AI pipeline intern for multilingual visitor-data processing",
+        "focus_areas": [
+          "Machine Learning",
+          "Data Analysis",
+          "Python-based NLP pipelines"
+        ],
+        "outreach_tips": [
+          "Reference the Cicerone solution and propose extending its transcription/OCR pipeline with local Whisper-style models",
+          "Mention your floodfusion gated cross-attention work as an example of fusing heterogeneous data sources they could apply to tourism datasets",
+          "Note their Málaga location and ask whether any current collaborative innovation projects need short-term Python or data-integration support"
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-14T22:14:07Z",
+        "fingerprint": "b0aa6da490c855d9",
         "error": ""
       }
     },
@@ -6331,6 +6793,47 @@
       }
     },
     {
+      "id": "differential-power-97463",
+      "entity_id": "97463",
+      "name": "DIFFERENTIAL POWER",
+      "country": "Spain",
+      "country_code": "ES",
+      "city": "Madrid",
+      "website": "http://differentialpower.com",
+      "description": "Power converters with minimal power processing, for: - Artificial Intelligence and Big data chips, with focus on high current (up to 400A) and low voltage (even <1V) - Energy buffered converters, as super-chargers AC-DC or DC-AC - Multi-port converters In general, Energy Efficiency in power conversion and power processing.",
+      "entity_type": "Company",
+      "entity_size": "Micro",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/97463",
+      "domains": [
+        "Artificial Intelligence",
+        "Data Processing"
+      ],
+      "matched_keywords": [
+        "artificial intelligence",
+        "data processing"
+      ],
+      "content_hash": "d76f7b96aad7f8aa",
+      "fit_score": 28,
+      "evaluation": {
+        "fit_score": 28,
+        "rationale": "Differential Power designs specialized hardware power converters for AI chips, an area with almost no overlap to your software ML, Python pipelines, and satellite-data projects. A micro-team focused on power electronics is unlikely to host a data-science intern without demonstrated hardware or power-system experience.",
+        "suggested_role": "data-driven efficiency analysis intern",
+        "focus_areas": [
+          "Python-based modeling of converter efficiency",
+          "Data analysis of high-current power systems"
+        ],
+        "outreach_tips": [
+          "Reference their <1 V / 400 A converter work and propose using your floodfusion-style fusion techniques on converter telemetry",
+          "Mention your ESA-Scout and Sentinel-1 repositories to tie into their ESA supplier status",
+          "Highlight the xenon plasma toroid project as evidence of hands-on high-voltage hardware familiarity"
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-14T22:14:46Z",
+        "fingerprint": "30e3a07007f8bef7",
+        "error": ""
+      }
+    },
+    {
       "id": "nageru-s-l-86708",
       "entity_id": "86708",
       "name": "Nageru S.L.",
@@ -6368,47 +6871,6 @@
         "model": "grok-4",
         "evaluated_at": "2026-12-07T16:48:53Z",
         "fingerprint": "98d7f7a4a42a0b59",
-        "error": ""
-      }
-    },
-    {
-      "id": "differential-power-97463",
-      "entity_id": "97463",
-      "name": "DIFFERENTIAL POWER",
-      "country": "Spain",
-      "country_code": "ES",
-      "city": "Madrid",
-      "website": "http://differentialpower.com",
-      "description": "Power converters with minimal power processing, for: - Artificial Intelligence and Big data chips, with focus on high current (up to 400A) and low voltage (even <1V) - Energy buffered converters, as super-chargers AC-DC or DC-AC - Multi-port converters In general, Energy Efficiency in power conversion and power processing.",
-      "entity_type": "Company",
-      "entity_size": "Micro",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/97463",
-      "domains": [
-        "Artificial Intelligence",
-        "Data Processing"
-      ],
-      "matched_keywords": [
-        "artificial intelligence",
-        "data processing"
-      ],
-      "content_hash": "d76f7b96aad7f8aa",
-      "fit_score": 25,
-      "evaluation": {
-        "fit_score": 25,
-        "rationale": "Differential Power's narrow specialization in high-current low-voltage power converters offers almost no overlap with your AI, machine-learning and data-pipeline skills, and a micro-team is unlikely to host an unrelated summer student. The published description contains no verifiable software or data-processing projects that would justify a cold approach.",
-        "suggested_role": "power-efficiency data-analysis intern",
-        "focus_areas": [
-          "Python-based converter simulation",
-          "energy-efficiency metrics"
-        ],
-        "outreach_tips": [
-          "Cite their specific claim of converters for <1 V / 400 A AI chips and propose Python scripts to model losses",
-          "Reference the multi-port converter line and suggest data-driven optimisation of buffering stages",
-          "Note the Madrid location and ask whether any internal efficiency datasets could be analysed during a short placement"
-        ],
-        "model": "grok-4",
-        "evaluated_at": "2026-08-23T12:10:57Z",
-        "fingerprint": "27d68346ab232753",
         "error": ""
       }
     },
@@ -6519,30 +6981,6 @@
         "computer vision"
       ],
       "content_hash": "0817a8831026efd0",
-      "fit_score": 0,
-      "evaluation": null
-    },
-    {
-      "id": "acheron-dynamics-140934",
-      "entity_id": "140934",
-      "name": "Acheron Dynamics",
-      "country": "Italy",
-      "country_code": "IT",
-      "city": "Sommariva Perno",
-      "website": "https://qlabs.it/",
-      "description": "Acheron Dynamics (operating as QLabs) is a deep-tech startup in the pre-incorporation phase, dedicated to building the 'digital immune system' for the New Space economy. We specialize in SENTINEL-AIT, an AI-driven framework for predictive anomaly detection and cybersecurity in satellite constellations. By leveraging advanced machine learning and the KLJN physics-based protocol, we transform reactive satellite monitoring into a proactive, autonomous diagnostic platform to ensure mission continuity and asset protection.",
-      "entity_type": "Company",
-      "entity_size": "TBD",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/140934",
-      "domains": [
-        "Artificial Intelligence",
-        "Machine Learning"
-      ],
-      "matched_keywords": [
-        "artificial intelligence",
-        "machine learning"
-      ],
-      "content_hash": "216da8bceecda69c",
       "fit_score": 0,
       "evaluation": null
     },
@@ -6679,54 +7117,6 @@
       "evaluation": null
     },
     {
-      "id": "amyra-s-r-l-142087",
-      "entity_id": "142087",
-      "name": "AMYRA s.r.l.",
-      "country": "Italy",
-      "country_code": "IT",
-      "city": "Milano",
-      "website": "https://www.amyra.tech",
-      "description": "AMYRA develops, designs, and commercialises innovative products and services with high technological value in the field of complex systems. Our work sits at the intersection of materials science, AI-driven data analytics, and advanced manufacturing — with a particular focus on mobility, energy, aerospace and defence, and circular economy transitions.",
-      "entity_type": "Company",
-      "entity_size": "TBD",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/142087",
-      "domains": [
-        "Artificial Intelligence",
-        "Data Processing"
-      ],
-      "matched_keywords": [
-        "artificial intelligence",
-        "data processing"
-      ],
-      "content_hash": "9ae55ad54317413a",
-      "fit_score": 0,
-      "evaluation": null
-    },
-    {
-      "id": "anostra-srl-140344",
-      "entity_id": "140344",
-      "name": "Anostra srl",
-      "country": "Italy",
-      "country_code": "IT",
-      "city": "L'Aquila",
-      "website": "https://www.anostra.it",
-      "description": "Anostra is developing a proprietary autonomy platform for agricultural machinery. The company designs and integrates embedded control hardware, sensor fusion algorithms, computer vision, and LiDAR-based perception systems to enable remote and autonomous operation in low-connectivity and low-GNSS environments.The company primarily targets agricultural machinery manufacturers (OEMs), while also offering retrofit solutions for existing fleets. The company’s mission is to make resilient autonomy accessible beyond connectivity-rich regions, allowing manufacturers to accelerate time-to-market, enhance machine value, and unlock new automation-driven revenue streams. The company is currently in the industrial validation phase, working on pilot integrations and strategic partnerships within the Italian agricultural machinery ecosystem.",
-      "entity_type": "Company",
-      "entity_size": "TBD",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/140344",
-      "domains": [
-        "Remote Sensing",
-        "Computer Vision"
-      ],
-      "matched_keywords": [
-        "remote sensing",
-        "computer vision"
-      ],
-      "content_hash": "b1469d909e2d97fa",
-      "fit_score": 0,
-      "evaluation": null
-    },
-    {
       "id": "ant-x-85046",
       "entity_id": "85046",
       "name": "ANT-X",
@@ -6745,30 +7135,6 @@
         "software"
       ],
       "content_hash": "f37bfd0e56e90fd6",
-      "fit_score": 0,
-      "evaluation": null
-    },
-    {
-      "id": "aqueveque-jabbaz-maria-pia-142009",
-      "entity_id": "142009",
-      "name": "AQUEVEQUE JABBAZ MARIA PIA",
-      "country": "Italy",
-      "country_code": "IT",
-      "city": "ROMA",
-      "website": "",
-      "description": "AQUEVEQUE JABBAZ MARIA PIA is an Italian sole proprietorship specialized in AI governance, digital trust, emerging technologies, digital transformation, and strategic advisory. The entity provides research and development (R&D) and consulting services in AI governance, risk management, digital products, AI agents, data analytics and visualization, digital assets, space-enabled applications, financial infrastructure, cybersecurity, and innovation strategy for public and private organizations, supporting the development of trusted and data-driven digital solutions.",
-      "entity_type": "Company",
-      "entity_size": "TBD",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/142009",
-      "domains": [
-        "Artificial Intelligence",
-        "Data Processing"
-      ],
-      "matched_keywords": [
-        "artificial intelligence",
-        "data processing"
-      ],
-      "content_hash": "eecc8dc0686a07d8",
       "fit_score": 0,
       "evaluation": null
     },
@@ -6967,6 +7333,28 @@
         "software"
       ],
       "content_hash": "eda8451b3c8f0424",
+      "fit_score": 0,
+      "evaluation": null
+    },
+    {
+      "id": "betadynamiq-s-r-l-131645",
+      "entity_id": "131645",
+      "name": "BETADYNAMIQ S.R.L.",
+      "country": "Italy",
+      "country_code": "IT",
+      "city": "Roma",
+      "website": "",
+      "description": "We are an Artificial Intelligence company. We offer consultancy services and custom softwares to make your ideas come true and maximize your results. We are a team of Aerospace engineers. We have skills that come from years of working in the Space and Defense industry. We have conceived and carried out projects for the European Space Agency, Italian Space Agency and Ministry of Defense. On request, our team's consultants offer a variety of services such as: 3D design and manufacturing, Optical design and Full stack developing. Services: 1) Artificial Intelligence: custom algorithms; 2) Remote Control and Automation: real-time applications; 3) HW/SW integration through adaptation and miniaturization.",
+      "entity_type": "Company",
+      "entity_size": "Micro",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/131645",
+      "domains": [
+        "Artificial Intelligence"
+      ],
+      "matched_keywords": [
+        "artificial intelligence"
+      ],
+      "content_hash": "01ad614bb71f76bc",
       "fit_score": 0,
       "evaluation": null
     },
@@ -7631,6 +8019,28 @@
       "evaluation": null
     },
     {
+      "id": "exaltech-s-r-l-84048",
+      "entity_id": "84048",
+      "name": "EXALTECH S.r.l.",
+      "country": "Italy",
+      "country_code": "IT",
+      "city": "Latina",
+      "website": "https://www.exaltech.it/",
+      "description": "EXALTECH S.r.l. is an innovative software house, highly skilled in developing complex distributed systems that are able to scale horizontally based on the required workload. EXALTECH S.r.l. has extensive expertise in designing and developing software applications provided with very usable user interfaces, both on standard desktop computers and mobile or wearable devices. This skill is mainly based on the extensive knowledge acquired by EXALTECH S.r.l. about Human-Computer Interaction. The continuous research in the field of experimental technology, has led us to explore the world of the Industrial Internet of Things (IIoT) and wearable devices (smartwatch, smart glasses, etc.) within the production environment. From a detailed analysis of the inefficiencies linked to the various stages of the production process, and the belief that the use of innovative non-invasive technology should be able to reduce downtime and make the production process less subject to errors, was born SMACTORY, a set of intelligent solutions for the Industry of the Future. The SMACTORY solutions are able to streamline processes and maximize the efficiency of the entire logistics supply chain of SMEs, allowing them to become part of the \"Industry 4.0\" world easily and with moderate investments. EXALTECH S.r.l. designed and developed complex applications to support the processes of multinational companies operating both in pharma and consumer market.",
+      "entity_type": "Company",
+      "entity_size": "Small",
+      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/84048",
+      "domains": [
+        "Software"
+      ],
+      "matched_keywords": [
+        "software"
+      ],
+      "content_hash": "7f2b2c284977160d",
+      "fit_score": 0,
+      "evaluation": null
+    },
+    {
       "id": "eye-studios-srl-140505",
       "entity_id": "140505",
       "name": "EYE STUDIOS SRL",
@@ -8249,30 +8659,6 @@
       "evaluation": null
     },
     {
-      "id": "infosfera-societa-a-responsabilita-limitata-semplificata-143413",
-      "entity_id": "143413",
-      "name": "Infosfera società a responsabilità limitata semplificata",
-      "country": "Italy",
-      "country_code": "IT",
-      "city": "Potenza",
-      "website": "https://infosfera.biz/",
-      "description": "Infosfera S.r.l.s. is an Italian innovative SME specializing in digital transformation, artificial intelligence, software solutions, and innovation management. The company supports public administrations and private enterprises in designing and implementing innovative digital solutions, improving operational efficiency, automating business processes, and enhancing data management and decision-making capabilities. Its core competencies include AI-based applications, intelligent decision support systems, software development, digital process automation, cybersecurity, and ICT consulting. Infosfera combines technological expertise with structured innovation management methodologies, collaborating with technology partners, universities, and research organizations to develop scalable, secure, and sustainable solutions.",
-      "entity_type": "Company",
-      "entity_size": "Micro",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/143413",
-      "domains": [
-        "Artificial Intelligence",
-        "Software"
-      ],
-      "matched_keywords": [
-        "artificial intelligence",
-        "software"
-      ],
-      "content_hash": "4dfa1558046b554a",
-      "fit_score": 0,
-      "evaluation": null
-    },
-    {
       "id": "infoteam-srl-132158",
       "entity_id": "132158",
       "name": "INFOTEAM SRL",
@@ -8489,30 +8875,6 @@
         "software"
       ],
       "content_hash": "88c2be70bb203fa9",
-      "fit_score": 0,
-      "evaluation": null
-    },
-    {
-      "id": "iurban-digital-tourism-s-l-143847",
-      "entity_id": "143847",
-      "name": "IURBAN DIGITAL TOURISM, S.L.",
-      "country": "Spain",
-      "country_code": "ES",
-      "city": "Málaga",
-      "website": "https://iurban.es/",
-      "description": "iUrban Digital Tourism S.L. is a Spanish technology SME founded in 2016 and specialising in smart tourism, digital visitor engagement and data-driven destination management. Its proprietary Cicerone solution combines multilingual AI-assisted visitor information, personalised travel planning, content management and tourism intelligence. iUrban develops and integrates software, cloud services, application programming interfaces and user-centred solutions, and has experience deploying technology in Spanish tourism destinations and participating in collaborative innovation projects. Its innovation model focuses on practical applications of artificial intelligence, interoperability, accessibility and scalable digital services.",
-      "entity_type": "Company",
-      "entity_size": "Small",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/143847",
-      "domains": [
-        "Artificial Intelligence",
-        "Software"
-      ],
-      "matched_keywords": [
-        "artificial intelligence",
-        "software"
-      ],
-      "content_hash": "33c030424050b48e",
       "fit_score": 0,
       "evaluation": null
     },
@@ -8917,30 +9279,6 @@
       "evaluation": null
     },
     {
-      "id": "mensys-s-r-l-143244",
-      "entity_id": "143244",
-      "name": "MENSYS S.R.L.",
-      "country": "Italy",
-      "country_code": "IT",
-      "city": "Ceriano Laghetto",
-      "website": "https://mensys.it",
-      "description": "Mensys S.r.l. is an Italian software engineering company specialised in mission-critical software for space and avionics applications. We design and develop Automated Test Equipment (ATE), Electrical Ground Support Equipment (EGSE) and Special Check-Out Equipment (SCOE) software, and support AIT/AIV campaigns at system and subsystem level. Our team has hands-on experience with ground segment and test environments based on SCOS-2000 (MIB), EDEN and CCSDS/ECSS PUS standards, and with avionics data buses including SpaceWire, MIL-STD-1553, ARINC-429/664 and CAN. We develop instrument control and test automation solutions using SCPI/VISA and NI LabVIEW, with National Instruments Certified LabVIEW Developer (CLD) expertise in-house. Alongside space and avionics, Mensys delivers embedded software, cloud-native platforms and AI-based solutions. Our quality and information security management systems are certified to ISO 9001:2015 and ISO/IEC 27001:2022.",
-      "entity_type": "Company",
-      "entity_size": "TBD",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/143244",
-      "domains": [
-        "Artificial Intelligence",
-        "Software"
-      ],
-      "matched_keywords": [
-        "artificial intelligence",
-        "software"
-      ],
-      "content_hash": "59d933d5bcd506a9",
-      "fit_score": 0,
-      "evaluation": null
-    },
-    {
       "id": "metadev-s-l-96996",
       "entity_id": "96996",
       "name": "Metadev S.L.",
@@ -9069,30 +9407,6 @@
         "artificial intelligence"
       ],
       "content_hash": "d8b692f2a93eca93",
-      "fit_score": 0,
-      "evaluation": null
-    },
-    {
-      "id": "moai-analytics-140718",
-      "entity_id": "140718",
-      "name": "MOAI Analytics",
-      "country": "Spain",
-      "country_code": "ES",
-      "city": "Barcelona",
-      "website": "",
-      "description": "MOAI Analytics is an SME specialised in EO-based analytics, climate-risk intelligence and applied AI for regulated markets. The company has experience in integrating satellite data into operational decision-support tools and in translating research outputs into deployable services.",
-      "entity_type": "Company",
-      "entity_size": "TBD",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/140718",
-      "domains": [
-        "Artificial Intelligence",
-        "Satellite Data"
-      ],
-      "matched_keywords": [
-        "artificial intelligence",
-        "satellite data"
-      ],
-      "content_hash": "4f7c605d87fe6f2e",
       "fit_score": 0,
       "evaluation": null
     },
@@ -9533,30 +9847,6 @@
         "data processing"
       ],
       "content_hash": "2bf48eb03481a165",
-      "fit_score": 0,
-      "evaluation": null
-    },
-    {
-      "id": "oxford-sustainable-development-enterprise-geie-66489",
-      "entity_id": "66489",
-      "name": "oxford sustainable development enterprise GEIE",
-      "country": "Italy",
-      "country_code": "IT",
-      "city": "Samo",
-      "website": "",
-      "description": "Oxford Sustainable Development Enterprise (GEIE) is an interest economic group with HQ in Italy and branch in United Kingdom.The GEIE specialisation is -IT Technology in Bigdata analytics ,machine learning,data satellite analytics -Earth Observation analysis -Economics/Environment/Climatology strategies -Innovative smart strategy specialisation -ERDF/ESF Funds project development",
-      "entity_type": "Research organization",
-      "entity_size": "Micro",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/66489",
-      "domains": [
-        "Earth Observation",
-        "Machine Learning"
-      ],
-      "matched_keywords": [
-        "earth observation",
-        "machine learning"
-      ],
-      "content_hash": "4f78c09c96b6783d",
       "fit_score": 0,
       "evaluation": null
     },
@@ -10639,30 +10929,6 @@
       "evaluation": null
     },
     {
-      "id": "truco-y-trufa-sl-142606",
-      "entity_id": "142606",
-      "name": "TRUCO Y TRUFA SL",
-      "country": "Spain",
-      "country_code": "ES",
-      "city": "MADRID",
-      "website": "https://www.trucoytrufa.es",
-      "description": "Truco y Trufa SL (T&T) is a Spanish SME based in Madrid. Its technology unit, t&tech, applies statistical modelling and machine learning to problems where labelled data is scarce, signals are weak, and decisions must be made under real constraints. Current work spans unsupervised anomaly detection in time-series telemetry, including a detector for spacecraft housekeeping data validated against real in-orbit events; synthetic population modelling built on national statistical microdata for simulating behaviour at population scale; geospatial and remote-sensing analysis; and automated intelligence systems that extract structure from heterogeneous public sources. A recurring focus is making these methods deployable: deterministic, reproducible, auditable, and small enough to run within tight memory and compute budgets rather than only in a research notebook.",
-      "entity_type": "Company",
-      "entity_size": "Small",
-      "detail_url": "https://esastar-emr.sso.esa.int/PublicEntityDir/PublicEntityDirPopupDetailSME/142606",
-      "domains": [
-        "Machine Learning",
-        "GIS"
-      ],
-      "matched_keywords": [
-        "machine learning",
-        "gis"
-      ],
-      "content_hash": "a80c02cb887b1255",
-      "fit_score": 0,
-      "evaluation": null
-    },
-    {
       "id": "tspin-s-r-l-142875",
       "entity_id": "142875",
       "name": "TSPIN S.R.L.",
@@ -10862,6 +11128,6 @@
     }
   ],
   "errors": [
-    "SME evaluation budget reached: 231 company(ies) left unscored"
+    "SME evaluation budget reached: 194 company(ies) left unscored"
   ]
 }
