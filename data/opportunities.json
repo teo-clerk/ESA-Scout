@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T13:48:35Z",
+  "generated_at": "2026-12-22T22:54:30Z",
   "stats": {
     "total": 15,
     "open": 15,
@@ -69,6 +69,15 @@
       "profile_url": "https://github.com/teo-clerk",
       "repos": [
         {
+          "name": "portfolio",
+          "description": "",
+          "language": "JavaScript",
+          "url": "https://github.com/teo-clerk/portfolio",
+          "stars": 1,
+          "topics": [],
+          "pushed_at": "2026-12-22T14:33:20Z"
+        },
+        {
           "name": "floodfusion",
           "description": "Calibrated Sentinel-1 flood maps with optional Sentinel-2: gated cross-attention fusion with a seasonal radar reference, benchmarked on 38 Copernicus EMS flood activations against TerraMind and Copernicus GFM, with a preregistered blind test on floods after the model freeze",
           "language": "Python",
@@ -85,7 +94,7 @@
             "sentinel-2",
             "terramind"
           ],
-          "pushed_at": "2026-12-22T00:56:10Z"
+          "pushed_at": "2026-12-22T14:14:26Z"
         },
         {
           "name": "ESA-Scout",
@@ -94,16 +103,7 @@
           "url": "https://github.com/teo-clerk/ESA-Scout",
           "stars": 0,
           "topics": [],
-          "pushed_at": "2026-12-22T00:19:34Z"
-        },
-        {
-          "name": "portfolio",
-          "description": "",
-          "language": "JavaScript",
-          "url": "https://github.com/teo-clerk/portfolio",
-          "stars": 1,
-          "topics": [],
-          "pushed_at": "2026-11-13T11:42:34Z"
+          "pushed_at": "2026-12-22T13:48:36Z"
         },
         {
           "name": "hfarm-satellite-tracking",
@@ -209,84 +209,17 @@
         }
       ],
       "languages": [
-        "Python",
         "JavaScript",
+        "Python",
         "TypeScript",
         "C"
       ],
       "error": ""
     },
-    "fingerprint": "9672067955aee4e7",
+    "fingerprint": "d212709b7eeada7e",
     "error": ""
   },
   "opportunities": [
-    {
-      "id": "esa-tlp-disruptive-innovation-and-commercialisation-in-earth-observati",
-      "title": "Disruptive Innovation and Commercialisation in Earth Observation",
-      "source": "esa_tlp",
-      "source_label": "ESA Academy TLP",
-      "url": "https://learn.esa.int/explore/disruptive-innovation-and-commercialisation-earth-observation-2026",
-      "status": "Open",
-      "kind": "Training Course",
-      "category": "Earth Observation & AI",
-      "location": "",
-      "summary": "Training Course running 6 – 9 July 2026.",
-      "activity_dates": "6 – 9 July 2026",
-      "activity_start": "2026-07-06",
-      "deadline_text": "19 April",
-      "deadline": "2027-04-19",
-      "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-12-22T13:48:35Z",
-      "content_hash": "eaab3f0b8bade2b9",
-      "match_score": 72,
-      "evaluation": {
-        "match_score": 72,
-        "justification": "Your AI/ML background, Sentinel-1 flood-mapping project, and ESA-Scout repository demonstrate clear technical alignment with Earth Observation applications. The course's focus on commercialisation and disruptive innovation also matches your consulting, mentoring, and brand-ambassador experience. However, you are still an early-stage BSc student with limited published EO results or business-case work, so you would be competitive but not among the strongest applicants.",
-        "why_apply": [
-          "Direct exposure to ESA experts on turning EO technology into commercial ventures",
-          "Networking with peers and professionals in the European EO innovation ecosystem",
-          "Hands-on training that can strengthen future applications to ESA student projects or internships"
-        ],
-        "required_skills": [
-          "Python for EO data processing",
-          "Understanding of satellite missions (Sentinel, etc.)",
-          "Business-model thinking for space data services",
-          "Team-based innovation and pitching"
-        ],
-        "gaps": [
-          "Few peer-reviewed or public EO datasets/results beyond one flood-mapping repo",
-          "Limited documented experience in commercialisation or market analysis",
-          "No prior ESA Academy or similar space-agency training listed"
-        ],
-        "checklist": [
-          {
-            "task": "Add a short case study of the floodfusion Sentinel-1 project to your portfolio with metrics and commercial potential notes",
-            "effort": "4 hours",
-            "done_when": "Case study page is live on GitHub Pages or personal site"
-          },
-          {
-            "task": "Draft a one-page motivation letter linking your AI pipeline work to EO commercialisation",
-            "effort": "2 hours",
-            "done_when": "Letter is reviewed by a mentor or peer"
-          },
-          {
-            "task": "Identify one concrete EO market gap you could address and prepare a 3-slide pitch",
-            "effort": "3 hours",
-            "done_when": "Slides are ready for the application or future selection round"
-          }
-        ],
-        "key_deadlines": [
-          {
-            "label": "Application deadline",
-            "date": "2026-04-19"
-          }
-        ],
-        "model": "grok-4",
-        "evaluated_at": "2026-12-22T00:19:04Z",
-        "fingerprint": "a6528198ab2743bb",
-        "error": ""
-      }
-    },
     {
       "id": "esa-tlp-spaice-ai-in-and-for-space",
       "title": "SPAICE (AI in and for space)",
@@ -303,113 +236,120 @@
       "deadline_text": "31 May 2026",
       "deadline": "2026-05-31",
       "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-12-22T13:48:35Z",
+      "last_seen": "2026-12-22T22:54:30Z",
       "content_hash": "4c0acc36b76074cb",
       "match_score": 68,
       "evaluation": {
         "match_score": 68,
-        "justification": "Your Sentinel-1/2 flood-mapping project, ESA-Scout repository, and hfarm-satellite-tracking work demonstrate direct relevance to AI for Earth Observation, while your mentoring experience aligns with ESA Academy’s student focus. However, you are still in the second year of a bachelor’s programme with no prior space-agency involvement or peer-reviewed output, placing you in the competitive-but-not-strongest tier for a grant-funded conference slot. The May 2026 application deadline has already passed relative to today’s date, further lowering immediate prospects.",
+        "justification": "Your floodfusion Sentinel-1/2 fusion project and hfarm-satellite-tracking repo demonstrate direct relevance to Earth-observation AI, and your mentoring experience aligns with ESA Academy events; however, you are still in year 1 of a BSc with no published space-domain results or prior ESA participation, making you competitive for a student grant but not yet a top-tier applicant.",
         "why_apply": [
-          "Direct exposure to ESA scientists working on AI for EO missions",
-          "Opportunity to present your flood-fusion and satellite-tracking projects to domain experts",
-          "Potential future collaboration or internship leads within ESA programmes"
+          "Present floodfusion or SciNet at an ESA-labelled AI/space venue",
+          "Network with ESA technical officers and potential MSc/PhD supervisors",
+          "Access ESA Academy training sessions on AI for EO and space data"
         ],
         "required_skills": [
-          "Python-based machine learning for satellite imagery",
-          "Earth-observation data handling (Sentinel, radar/optical fusion)",
-          "Ability to articulate project impact for a space-agency audience"
+          "Python-based ML for satellite imagery or time-series",
+          "Ability to submit and present a short technical contribution",
+          "Interest in space applications of AI"
         ],
         "gaps": [
-          "No prior ESA, space-agency or peer-reviewed experience",
-          "Limited depth in formal remote-sensing theory or mission operations",
-          "Application window already closed for 2026 edition"
+          "No demonstrated experience with ESA datasets or space-specific constraints",
+          "Early-stage BSc (only ~8 months completed by deadline)",
+          "No prior conference paper or poster record"
         ],
         "checklist": [
           {
-            "task": "Update floodfusion and ESA-Scout GitHub READMEs with concise EO/AI impact statements and example outputs",
+            "task": "Draft a 300-word abstract on floodfusion using Sentinel data and submit via the grants portal",
+            "effort": "3 days",
+            "done_when": "Abstract uploaded and confirmation email received"
+          },
+          {
+            "task": "Add a one-page project summary of hfarm-satellite-tracking to your portfolio site",
             "effort": "4 hours",
-            "done_when": "READMEs contain clear methodology, results figures and links to Sentinel data used"
+            "done_when": "Page live with images and code link"
           },
           {
-            "task": "Draft a 300-word abstract on your multi-modal satellite pipeline suitable for a future SPAICE call",
-            "effort": "1 day",
-            "done_when": "Abstract is reviewed by one mentor and stored in your portfolio repo"
-          },
-          {
-            "task": "Register interest on the SPAICE 2027 mailing list once announced",
-            "effort": "15 minutes",
-            "done_when": "Confirmation email received and saved"
+            "task": "Email spaice2026@esa.int requesting student-grant eligibility clarification",
+            "effort": "30 minutes",
+            "done_when": "Reply received and saved"
           }
         ],
         "key_deadlines": [
           {
-            "label": "SPAICE 2026 grant application",
+            "label": "Grant/application deadline",
             "date": "2026-05-31"
           }
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-12-22T00:19:14Z",
-        "fingerprint": "666d008deae3ddc3",
+        "evaluated_at": "2026-12-22T22:54:09Z",
+        "fingerprint": "667a034a1ec80f7a",
         "error": ""
       }
     },
     {
-      "id": "esa-tlp-navigation-training-course",
-      "title": "Navigation Training Course",
+      "id": "esa-tlp-disruptive-innovation-and-commercialisation-in-earth-observati",
+      "title": "Disruptive Innovation and Commercialisation in Earth Observation",
       "source": "esa_tlp",
       "source_label": "ESA Academy TLP",
-      "url": "https://learn.esa.int/explore/navigation-training-course",
+      "url": "https://learn.esa.int/explore/disruptive-innovation-and-commercialisation-earth-observation-2026",
       "status": "Open",
       "kind": "Training Course",
-      "category": "Robotics & Software",
+      "category": "Earth Observation & AI",
       "location": "",
-      "summary": "Training Course running 22 – 26 June 2026.",
-      "activity_dates": "22 – 26 June 2026",
-      "activity_start": "2026-06-22",
-      "deadline_text": "5 April 2026",
-      "deadline": "2026-04-05",
+      "summary": "Training Course running 6 – 9 July 2026.",
+      "activity_dates": "6 – 9 July 2026",
+      "activity_start": "2026-07-06",
+      "deadline_text": "19 April",
+      "deadline": "2027-04-19",
       "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-12-22T13:48:35Z",
-      "content_hash": "f89c630e8fe69e1e",
-      "match_score": 62,
+      "last_seen": "2026-12-22T22:54:30Z",
+      "content_hash": "eaab3f0b8bade2b9",
+      "match_score": 68,
       "evaluation": {
-        "match_score": 62,
-        "justification": "Your Sentinel-1 flood mapping project and satellite-tracking repositories show direct engagement with ESA data and Python-based geospatial processing, which aligns with the software side of navigation training. However, as a first-year BSc student with no demonstrated coursework or projects in GNSS, orbital mechanics, or robotics control, you lack the domain depth typically expected for ESA Academy navigation courses. The June 2026 dates have already passed relative to today, making this a missed opportunity rather than a current target.",
+        "match_score": 68,
+        "justification": "Your AI & Data Science studies plus concrete Sentinel-1 flood-mapping and satellite-tracking projects give you a solid technical base for an Earth-observation innovation course, yet you are still in year 1-2 of a three-year BSc and lack documented commercialisation or business-development experience that the programme emphasises.",
         "why_apply": [
-          "Hands-on exposure to ESA navigation systems and tools",
-          "Networking with ESA experts and European student cohort"
+          "Direct exposure to ESA experts on EO commercial pathways",
+          "Networking with peers already working on downstream EO applications",
+          "Opportunity to refine your FloodFusion and ESA-Scout ideas toward market readiness"
         ],
         "required_skills": [
-          "GNSS fundamentals and signal processing",
-          "Python for satellite data analysis",
-          "Robotics or control systems basics"
+          "Earth-observation data handling (Sentinel, etc.)",
+          "Python/ML for EO analytics",
+          "Understanding of innovation and commercialisation processes",
+          "Team-based project pitching"
         ],
         "gaps": [
-          "No explicit GNSS, navigation, or orbital mechanics experience",
-          "Early-stage BSc (first year) versus typical ESA Academy participant profile",
-          "Course dates already elapsed"
+          "No prior business-plan, IP or start-up experience",
+          "Limited formal EO domain knowledge beyond personal projects",
+          "Early-stage undergraduate status may reduce selection priority"
         ],
         "checklist": [
           {
-            "task": "Add detailed description of floodfusion Sentinel-1 fusion pipeline to ESA Academy application form",
-            "effort": "3 hours",
-            "done_when": "Paragraph on cross-attention fusion and seasonal reference completed"
+            "task": "Draft a one-page summary of how FloodFusion could be commercialised, citing at least two downstream markets",
+            "effort": "4 hours",
+            "done_when": "Document saved in your ESA-Scout repo"
           },
           {
-            "task": "Prepare 1-page statement linking hfarm-satellite-tracking repo to navigation use cases",
-            "effort": "4 hours",
-            "done_when": "Statement reviewed by mentor and saved as PDF"
+            "task": "Complete the ESA Academy online EO fundamentals module and save certificate",
+            "effort": "6 hours",
+            "done_when": "Certificate uploaded to application portal"
+          },
+          {
+            "task": "Prepare a 90-second video pitch on disruptive EO innovation using your Audi ambassador experience",
+            "effort": "3 hours",
+            "done_when": "Video link ready for submission form"
           }
         ],
         "key_deadlines": [
           {
             "label": "Application deadline",
-            "date": "2026-04-05"
+            "date": "2026-04-19"
           }
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-12-22T00:19:03Z",
-        "fingerprint": "9bab5e8b8832a97b",
+        "evaluated_at": "2026-12-22T22:53:59Z",
+        "fingerprint": "79b555a19fbe2940",
         "error": ""
       }
     },
@@ -429,120 +369,113 @@
       "deadline_text": "12 January 2027 23:59 CET/CEST",
       "deadline": "2027-01-12",
       "first_seen": "2026-12-15T01:15:39Z",
-      "last_seen": "2026-12-22T13:48:35Z",
+      "last_seen": "2026-12-22T22:54:30Z",
       "content_hash": "ea01ce737f0d56fc",
-      "match_score": 48,
+      "match_score": 52,
       "evaluation": {
-        "match_score": 48,
-        "justification": "Your Sentinel-1 radar fusion project and ESA-Scout repository show relevant remote-sensing and microwave-adjacent work, but the role targets microwave instrument hardware and mission architecture for which you currently lack RF, antenna, or instrument-specific experience. As a second-year BSc student you are also at an early academic stage for an ESTEC microwave internship that typically expects stronger engineering fundamentals.",
+        "match_score": 52,
+        "justification": "Your Sentinel-1 flood-mapping project and ESA-Scout repository show direct engagement with microwave radar data, which aligns with the Microwave Instruments Section's work on future missions. However, you are still in the second year of a BSc with no demonstrated RF, microwave hardware, or instrument calibration experience, making this a stretch application. The January 2027 deadline gives time to strengthen the data-analysis angle but not to close the core engineering gap.",
         "why_apply": [
-          "Direct exposure to ESA microwave instrument development for future missions",
-          "Networking at ESTEC with microwave and Earth-observation teams",
-          "Opportunity to apply your Sentinel-1 and AI pipeline skills to real mission data"
+          "Direct exposure to ESA Earth-observation instrument development at ESTEC",
+          "Opportunity to apply your Sentinel-1 fusion work to real mission data",
+          "Networking with microwave engineers and potential future PhD or Young Graduate Trainee pathways"
         ],
         "required_skills": [
-          "Microwave/radar instrument concepts or RF engineering",
-          "Satellite data processing (SAR, radiometry)",
-          "Python for scientific instrument simulation or calibration",
-          "Mission architecture or systems engineering basics"
+          "Microwave/radar instrument concepts or SAR processing",
+          "Python for satellite data analysis (NumPy, xarray, rasterio)",
+          "Understanding of ESA Earth-observation mission architecture"
         ],
         "gaps": [
-          "No demonstrated RF, antenna, or microwave hardware experience",
-          "Early in BSc programme (only ~1.5 years completed by deadline)",
-          "Limited space-mission or instrument calibration background",
-          "No evidence of systems-engineering or payload architecture coursework"
+          "No coursework or projects in microwave engineering, RF, or antenna design",
+          "Limited formal signal-processing or calibration experience beyond one flood-mapping script",
+          "Early-stage BSc (expected graduation 2028) versus typical ESA interns who are near Master's level"
         ],
         "checklist": [
           {
-            "task": "Write a targeted motivation letter linking your floodfusion Sentinel-1 cross-attention work to microwave instrument calibration needs",
+            "task": "Write a 1-page motivation letter linking your floodfusion Sentinel-1 cross-attention work to the Microwave Instruments Section's future radiometer or SAR activities",
             "effort": "4 hours",
-            "done_when": "Letter saved in final PDF form"
+            "done_when": "Letter saved in PDF and reviewed by a mentor"
           },
           {
-            "task": "Add a one-page technical summary of the floodfusion and hfarm-satellite-tracking repositories to your application file",
-            "effort": "3 hours",
-            "done_when": "PDF uploaded with ESA application"
-          },
-          {
-            "task": "Review ESA microwave instrument pages (e.g., Sentinel-1, MetOp-SG) and note two specific open questions for the motivation letter",
+            "task": "Add a short section to your GitHub floodfusion README explaining the microwave (C-band) characteristics of Sentinel-1 and any calibration steps performed",
             "effort": "2 hours",
-            "done_when": "Two concrete questions written down"
+            "done_when": "README updated and committed"
+          },
+          {
+            "task": "Complete the free ESA MOOC module 'Introduction to Microwave Remote Sensing' and note key instrument concepts",
+            "effort": "6 hours",
+            "done_when": "Certificate downloaded and one-page summary written"
           }
         ],
         "key_deadlines": [
           {
-            "label": "ESA internship application closes",
+            "label": "ESA internship application",
             "date": "2027-01-12"
           }
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-12-22T00:19:32Z",
-        "fingerprint": "bc03495a2aeb578b",
+        "evaluated_at": "2026-12-22T22:54:28Z",
+        "fingerprint": "db53710a03eeabb2",
         "error": ""
       }
     },
     {
-      "id": "esa-tlp-spacecraft-testing-workshop",
-      "title": "Spacecraft Testing Workshop",
+      "id": "esa-tlp-navigation-training-course",
+      "title": "Navigation Training Course",
       "source": "esa_tlp",
       "source_label": "ESA Academy TLP",
-      "url": "https://learn.esa.int/explore/spacecraft-testing-workshop",
+      "url": "https://learn.esa.int/explore/navigation-training-course",
       "status": "Open",
-      "kind": "Workshop",
-      "category": "Space Systems",
+      "kind": "Training Course",
+      "category": "Robotics & Software",
       "location": "",
-      "summary": "Workshop running 31 August 2026 – 1 September 2026.",
-      "activity_dates": "31 August 2026 – 1 September 2026",
-      "activity_start": "2026-08-31",
-      "deadline_text": "5 July 2026",
-      "deadline": "2026-07-05",
+      "summary": "Training Course running 22 – 26 June 2026.",
+      "activity_dates": "22 – 26 June 2026",
+      "activity_start": "2026-06-22",
+      "deadline_text": "5 April 2026",
+      "deadline": "2026-04-05",
       "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-12-22T13:48:35Z",
-      "content_hash": "2e3a0efd9bd2842b",
-      "match_score": 42,
+      "last_seen": "2026-12-22T22:54:30Z",
+      "content_hash": "f89c630e8fe69e1e",
+      "match_score": 48,
       "evaluation": {
-        "match_score": 42,
-        "justification": "Your AI & Data Science background and Sentinel-1 flood-mapping project give you a relevant data angle, but the workshop targets spacecraft systems engineering and testing procedures that lie outside your current curriculum and experience. At second-year BSc level with no aerospace or hardware-testing track record, this is a stretch application whose main value would be exposure rather than strong competitiveness.",
+        "match_score": 48,
+        "justification": "Your AI/Data Science background and Sentinel-1 satellite projects give you a partial technical overlap with navigation topics, but you are still in year 1 of a BSc and lack demonstrated coursework in orbital mechanics, GNSS or signal processing. The April 2026 deadline has already passed, making an application impossible.",
         "why_apply": [
-          "Direct contact with ESA engineers and testing facilities",
-          "Opportunity to pivot from satellite data projects toward systems engineering"
+          "Hands-on exposure to ESA navigation systems and tools",
+          "Networking with European space navigation experts"
         ],
         "required_skills": [
-          "Spacecraft subsystems and verification methods",
-          "Systems engineering fundamentals",
-          "Hardware/software integration testing"
+          "Fundamentals of satellite navigation and GNSS",
+          "Python or C++ for positioning algorithms",
+          "Basic orbital mechanics or signal processing"
         ],
         "gaps": [
-          "No formal aerospace or mechanical engineering coursework",
-          "Limited experience with spacecraft test campaigns or standards (ECSS, etc.)",
-          "Early-stage BSc (only ~1 year completed by workshop date)"
+          "No formal training in navigation or aerospace engineering",
+          "Early-stage BSc (only ~1 year completed by June 2026)",
+          "Deadline (5 April 2026) already passed"
         ],
         "checklist": [
           {
-            "task": "Read the full workshop description and note any prerequisites on the ESA Academy page",
-            "effort": "1 hour",
-            "done_when": "You have listed the exact technical topics covered"
+            "task": "Review the ESA Navigation Training Course syllabus and note any prerequisite topics missing from your current modules",
+            "effort": "3 hours",
+            "done_when": "One-page gap analysis written"
           },
           {
-            "task": "Prepare a one-page motivation letter linking your Sentinel-1 and ESA-Scout work to spacecraft data handling during testing",
-            "effort": "4 hours",
-            "done_when": "Letter is reviewed by a mentor and ready to submit"
-          },
-          {
-            "task": "Identify one concrete testing-related skill (e.g., model-based testing or sensor calibration) you could study before July",
-            "effort": "1 week",
-            "done_when": "You have completed a short online module or tutorial and can reference it"
+            "task": "Add a navigation-related module or project (e.g., GPS/INS fusion) to your 2026-27 study plan",
+            "effort": "1 semester",
+            "done_when": "Module enrolled or project repo created"
           }
         ],
         "key_deadlines": [
           {
             "label": "Application deadline",
-            "date": "2026-07-05"
+            "date": "2026-04-05"
           }
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-12-22T00:19:20Z",
-        "fingerprint": "1080445bb87316f3",
+        "evaluated_at": "2026-12-22T22:53:58Z",
+        "fingerprint": "904088a82c59e22c",
         "error": ""
       }
     },
@@ -562,302 +495,117 @@
       "deadline_text": "12 January 2027 23:59 CET/CEST",
       "deadline": "2027-01-12",
       "first_seen": "2026-12-17T21:56:33Z",
-      "last_seen": "2026-12-22T13:48:35Z",
+      "last_seen": "2026-12-22T22:54:30Z",
       "content_hash": "870ff6f5561a64d2",
-      "match_score": 42,
+      "match_score": 48,
       "evaluation": {
-        "match_score": 42,
-        "justification": "Your AI/Data Science background and satellite-related projects (Sentinel fusion, hfarm-satellite-tracking, ESA-Scout repo) show genuine interest and relevant technical skills, but the role targets mission operations and ground-segment engineering experience that your current early-stage BSc and mentoring/consulting profile do not yet match closely.",
+        "match_score": 48,
+        "justification": "Your Sentinel-1 flood mapping, satellite-tracking scripts and ESA-Scout repository show relevant Python and Earth-observation data skills, yet the role targets deep-space mission operations experience that your first-year BSc and mentoring background do not yet demonstrate. The January 2027 deadline gives time to close gaps, but the position is a stretch for an early undergraduate.",
         "why_apply": [
-          "Direct exposure to ESA deep-space mission operations in Darmstadt",
-          "Opportunity to apply Python/ML skills to real satellite data pipelines"
+          "Direct exposure to ESA deep-space ground-segment operations in Darmstadt",
+          "Opportunity to apply satellite-data projects to real mission telemetry"
         ],
         "required_skills": [
-          "Spacecraft operations or ground-segment knowledge",
-          "Strong systems engineering or aerospace background",
-          "Python for mission data processing"
+          "Spacecraft operations and ground-segment procedures",
+          "Python or similar for mission data processing",
+          "Understanding of deep-space communication and tracking"
         ],
         "gaps": [
-          "No demonstrated operations, telemetry, or mission-control experience",
-          "Early in BSc (grad 2028) with limited domain-specific coursework",
-          "Curriculum focused on AI/entrepreneurship rather than aerospace engineering"
+          "No demonstrated mission-operations or spacecraft-control experience",
+          "Currently first-year BSc student; most ESA ops interns hold MSc-level preparation",
+          "Limited knowledge of deep-space protocols versus Earth-observation data"
         ],
         "checklist": [
           {
-            "task": "Review the full job description and note any required operations tools or standards mentioned",
-            "effort": "2 hours",
-            "done_when": "List of 3-5 specific technical requirements extracted"
-          },
-          {
-            "task": "Prepare a motivation letter linking floodfusion/Sentinel work and ESA-Scout repo to deep-space data handling",
+            "task": "Study ESOC public documents on Deep Space Network and Estrack stations",
             "effort": "1 week",
-            "done_when": "Draft reviewed by mentor and under 2 pages"
+            "done_when": "One-page summary of key stations and data flows written"
           },
           {
-            "task": "Contact H-Farm faculty for any ESA operations contacts or reference letters",
-            "effort": "3 days",
-            "done_when": "At least one faculty member agrees to support application"
+            "task": "Extend hfarm-satellite-tracking repo with TLE propagation for a deep-space probe",
+            "effort": "2 weeks",
+            "done_when": "Code committed and README updated with results"
+          },
+          {
+            "task": "Complete ESA MOOC 'Introduction to Mission Operations'",
+            "effort": "3 weeks",
+            "done_when": "Certificate obtained and linked in application"
           }
         ],
         "key_deadlines": [
           {
-            "label": "Application deadline",
+            "label": "Application submission",
             "date": "2027-01-12"
           }
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-12-22T00:19:30Z",
-        "fingerprint": "979404d613c6b2a6",
+        "evaluated_at": "2026-12-22T22:54:26Z",
+        "fingerprint": "d3bb5cc975bc2205",
         "error": ""
       }
     },
     {
-      "id": "esa-tlp-3rd-esa-reliability-availability-maintainability-and-safety-co",
-      "title": "3rd ESA Reliability Availability Maintainability and Safety conference (RAMS 2026)",
+      "id": "esa-tlp-spacecraft-testing-workshop",
+      "title": "Spacecraft Testing Workshop",
       "source": "esa_tlp",
       "source_label": "ESA Academy TLP",
-      "url": "https://atpi.eventsair.com/3rd-esa-rams-conference/esa-education-sponsorship",
+      "url": "https://learn.esa.int/explore/spacecraft-testing-workshop",
       "status": "Open",
-      "kind": "Conference",
+      "kind": "Workshop",
       "category": "Space Systems",
       "location": "",
-      "summary": "Conference running 23 – 25 June 2026.",
-      "activity_dates": "23 – 25 June 2026",
-      "activity_start": "2026-06-23",
-      "deadline_text": "15 April 2026",
-      "deadline": "2026-04-15",
+      "summary": "Workshop running 31 August 2026 – 1 September 2026.",
+      "activity_dates": "31 August 2026 – 1 September 2026",
+      "activity_start": "2026-08-31",
+      "deadline_text": "5 July 2026",
+      "deadline": "2026-07-05",
       "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-12-22T13:48:35Z",
-      "content_hash": "5ffe78318b7213c9",
-      "match_score": 32,
+      "last_seen": "2026-12-22T22:54:30Z",
+      "content_hash": "2e3a0efd9bd2842b",
+      "match_score": 38,
       "evaluation": {
-        "match_score": 32,
-        "justification": "Your AI & data science profile and satellite-related projects (Sentinel-1 fusion, ESA-Scout repo, hfarm-satellite-tracking) show genuine interest in ESA activities, but the RAMS conference targets systems engineering specialists focused on reliability, availability, maintainability and safety methodologies for space hardware. As a first-year BSc student without coursework or experience in RAMS, fault trees, FMEA or space standards, you are not yet competitive.",
+        "match_score": 38,
+        "justification": "Your AI & Data Science background and Sentinel-1 flood-mapping project show interest in ESA data, but the workshop focuses on spacecraft testing procedures and systems engineering, which lies outside your current curriculum and experience. At the end of your second BSc year you would be competing against students with aerospace or mechanical engineering profiles. The short two-day format also limits the depth of preparation you could realistically complete before the July deadline.",
         "why_apply": [
-          "Direct exposure to ESA engineers and potential future internship contacts",
-          "Opportunity to learn RAMS terminology that could inform later AI-for-reliability projects"
+          "Direct exposure to ESA testing facilities and engineers",
+          "Networking with students already in space-systems tracks"
         ],
         "required_skills": [
-          "Space systems engineering fundamentals",
-          "RAMS analysis methods (FMEA, FTA, reliability modelling)",
-          "Knowledge of ECSS or NASA safety standards"
+          "Spacecraft systems engineering",
+          "Test planning and verification procedures",
+          "Hardware integration and environmental testing"
         ],
         "gaps": [
-          "No demonstrated RAMS or space systems engineering experience",
-          "Early-stage BSc (only ~1 year completed by deadline) versus typical attendees",
-          "Application deadline already passed (15 Apr 2026)"
+          "No aerospace or mechanical engineering coursework",
+          "No documented experience in spacecraft or hardware testing",
+          "Limited systems-engineering documentation skills"
         ],
         "checklist": [
           {
-            "task": "Read the three most recent ESA RAMS conference proceedings and note two RAMS techniques relevant to satellite data pipelines",
-            "effort": "8 hours",
-            "done_when": "Two-page summary written with references"
-          },
-          {
-            "task": "Identify one ESA RAMS expert on LinkedIn whose work overlaps with flood-mapping AI and draft a short connection message",
+            "task": "Read the full workshop description and note the exact technical prerequisites listed on the ESA Academy page",
             "effort": "1 hour",
-            "done_when": "Message sent and profile saved"
-          }
-        ],
-        "key_deadlines": [
-          {
-            "label": "Application deadline",
-            "date": "2026-04-15"
-          }
-        ],
-        "model": "grok-4",
-        "evaluated_at": "2026-12-22T00:19:03Z",
-        "fingerprint": "dcd934791ff2d0cf",
-        "error": ""
-      }
-    },
-    {
-      "id": "esa-tlp-radiation-and-its-effects-on-components-and-systems-conference",
-      "title": "RADiation and its Effects on Components and Systems Conference (RADECS 2026)",
-      "source": "esa_tlp",
-      "source_label": "ESA Academy TLP",
-      "url": "https://radecs2026.org/grants/esa-academy-student-sponsorship/",
-      "status": "Open",
-      "kind": "Conference",
-      "category": "Space Systems",
-      "location": "",
-      "summary": "Conference running 28 September 2026 – 2 October 2026.",
-      "activity_dates": "28 September 2026 – 2 October 2026",
-      "activity_start": "2026-09-28",
-      "deadline_text": "15 May 2026",
-      "deadline": "2026-05-15",
-      "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-12-22T13:48:35Z",
-      "content_hash": "449645db0dd84c80",
-      "match_score": 32,
-      "evaluation": {
-        "match_score": 32,
-        "justification": "Your AI & Data Science BSc and satellite-data projects (Sentinel-1 fusion, ESA-Scout repo) show interest in space applications, but RADECS focuses on radiation effects on electronics and systems, a domain outside your curriculum and experience. The May 2026 deadline has already passed relative to today, further reducing immediate fit.",
-        "why_apply": [
-          "Direct exposure to ESA Academy and European space-radiation community",
-          "Potential to pivot existing satellite-data work toward radiation-hardened applications"
-        ],
-        "required_skills": [
-          "Radiation effects on semiconductors and systems",
-          "Space environment and electronics reliability",
-          "Conference abstract or poster preparation"
-        ],
-        "gaps": [
-          "No coursework or projects in radiation physics or component testing",
-          "Limited electronics/hardware background beyond Arduino and 3D printing",
-          "No prior publications or presentations in space-systems reliability"
-        ],
-        "checklist": [
-          {
-            "task": "Read the last three RADECS proceedings and identify one overlap with your Sentinel-1 or satellite-tracking work",
-            "effort": "8 hours",
-            "done_when": "One-page note written linking your Python fusion pipeline to radiation-induced data artefacts"
+            "done_when": "You have a one-page summary of required background knowledge"
           },
           {
-            "task": "Draft a 300-word motivation letter explaining how your AI skills could support radiation-effects data analysis",
-            "effort": "4 hours",
-            "done_when": "Letter reviewed by a mentor and saved as PDF"
-          },
-          {
-            "task": "Contact the ESA Academy TLP office to confirm whether late or 2027-cycle applications are possible",
-            "effort": "1 hour",
-            "done_when": "Email reply received and logged"
-          }
-        ],
-        "key_deadlines": [
-          {
-            "label": "ESA Academy student sponsorship application",
-            "date": "2026-05-15"
-          }
-        ],
-        "model": "grok-4",
-        "evaluated_at": "2026-12-22T00:19:12Z",
-        "fingerprint": "ddfee62e48ee9619",
-        "error": ""
-      }
-    },
-    {
-      "id": "esa-jobs-intern-in-the-quality-department-resilience-navigation-commun",
-      "title": "Intern in the Quality Department - Resilience, Navigation & Communication Product Assurance Section",
-      "source": "esa_jobs",
-      "source_label": "ESA Careers",
-      "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Quality-Department-Resilience%2C-Navigation-&-Communication-Product-Assurance-Section/1452883633/",
-      "status": "Open",
-      "kind": "Intern",
-      "category": "Space Systems",
-      "location": "Noordwijk, NL",
-      "summary": "Intern · Noordwijk, NL",
-      "activity_dates": "",
-      "activity_start": "",
-      "deadline_text": "12 January 2027 23:59 CET/CEST",
-      "deadline": "2027-01-12",
-      "first_seen": "2026-12-15T01:15:39Z",
-      "last_seen": "2026-12-22T13:48:35Z",
-      "content_hash": "4788d9a20113fbc7",
-      "match_score": 32,
-      "evaluation": {
-        "match_score": 32,
-        "justification": "Your AI & Data Science studies and Sentinel-related projects show genuine ESA interest, but the role centers on product assurance processes for navigation and communication systems, an area with no overlap in your background or experience. At second-year level with only mentoring and consulting roles, you lack the engineering or quality-assurance foundation typically required. The three-week window to deadline makes a competitive application unrealistic.",
-        "why_apply": [
-          "Direct exposure to ESA Product Assurance standards used on navigation payloads",
-          "Networking with the Resilience, Navigation & Communication section in ESTEC"
-        ],
-        "required_skills": [
-          "Knowledge of space product assurance and quality standards (ECSS)",
-          "Understanding of navigation or communication systems reliability",
-          "Engineering background in electronics, aerospace or telecom"
-        ],
-        "gaps": [
-          "No coursework or projects in quality assurance or product assurance",
-          "No demonstrated experience with ECSS standards or space-system verification",
-          "Current studies focus on AI/data rather than navigation/comms hardware"
-        ],
-        "checklist": [
-          {
-            "task": "Read the full vacancy text and note every ECSS or PA keyword mentioned",
-            "effort": "2 hours",
-            "done_when": "List of 8-10 specific keywords extracted"
-          },
-          {
-            "task": "Map your Sentinel-1 floodfusion project to any navigation or comms reliability aspects",
-            "effort": "4 hours",
-            "done_when": "One-page note linking your code to PA-relevant metrics"
-          },
-          {
-            "task": "Draft a motivation paragraph explaining interest in Product Assurance despite AI background",
+            "task": "Map your floodfusion Sentinel-1 work to any testing or calibration steps mentioned in the workshop outline",
             "effort": "3 hours",
-            "done_when": "300-word paragraph ready for review"
-          }
-        ],
-        "key_deadlines": [
-          {
-            "label": "Application deadline",
-            "date": "2027-01-12"
-          }
-        ],
-        "model": "grok-4",
-        "evaluated_at": "2026-12-22T00:19:33Z",
-        "fingerprint": "72f0d733541d4e4d",
-        "error": ""
-      }
-    },
-    {
-      "id": "esa-tlp-11th-esa-esoa-course-on-antennas-for-satellite-applications",
-      "title": "11th ESA ESoA Course on Antennas for Satellite Applications",
-      "source": "esa_tlp",
-      "source_label": "ESA Academy TLP",
-      "url": "https://atpi.eventsair.com/11th-esoa-antennas-for-satellite-applications/esa-education-scholarshipMYJQiiBUhEs%3D&reserved=0",
-      "status": "Open",
-      "kind": "Conference",
-      "category": "Space Systems",
-      "location": "",
-      "summary": "Conference running 18 – 22 May 2026.",
-      "activity_dates": "18 – 22 May 2026",
-      "activity_start": "2026-05-18",
-      "deadline_text": "6 April 2026",
-      "deadline": "2026-04-06",
-      "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-12-22T13:48:35Z",
-      "content_hash": "0afa5793793d319f",
-      "match_score": 28,
-      "evaluation": {
-        "match_score": 28,
-        "justification": "Your AI & Data Science background and satellite-data projects (Sentinel-1 fusion, hfarm-satellite-tracking, ESA-Scout repo) show genuine interest in ESA topics, but the course focuses on antenna design, RF engineering and satellite communications—areas absent from your curriculum and experience. At BSc level with no electromagnetics or hardware RF exposure, you would be a weak applicant for a specialised ESoA antennas course.",
-        "why_apply": [
-          "Direct exposure to ESA experts and potential future opportunities in space systems",
-          "Networking with European students and professionals in satellite technology"
-        ],
-        "required_skills": [
-          "Antenna theory and electromagnetic simulation",
-          "RF engineering and satellite communications fundamentals",
-          "Hands-on experience with antenna design or testing tools"
-        ],
-        "gaps": [
-          "No coursework or projects in antennas, RF or electromagnetics",
-          "Undergraduate AI/Data Science degree does not match the expected engineering profile",
-          "Deadline (6 April 2026) has already passed relative to today"
-        ],
-        "checklist": [
-          {
-            "task": "Review the full ESoA antennas syllabus and identify any overlap with your Sentinel-1 or satellite-tracking projects",
-            "effort": "3 hours",
-            "done_when": "One-page note listing concrete technical overlaps or gaps"
+            "done_when": "You can cite two concrete links between your project and workshop topics"
           },
           {
-            "task": "Contact the course organisers to ask whether AI/ML applications to antenna data are within scope",
-            "effort": "1 hour",
-            "done_when": "Email sent and reply received"
+            "task": "Draft a 300-word motivation paragraph that explicitly connects your satellite-data projects to spacecraft testing concepts",
+            "effort": "4 hours",
+            "done_when": "Paragraph is ready for the application form"
           }
         ],
         "key_deadlines": [
           {
             "label": "Application deadline",
-            "date": "2026-04-06"
+            "date": "2026-07-05"
           }
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-12-22T00:19:02Z",
-        "fingerprint": "6b1f39f1e05d0229",
+        "evaluated_at": "2026-12-22T22:54:15Z",
+        "fingerprint": "5f20fbab98ab45ad",
         "error": ""
       }
     },
@@ -877,34 +625,36 @@
       "deadline_text": "31 May 2026",
       "deadline": "2026-05-31",
       "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-12-22T13:48:35Z",
+      "last_seen": "2026-12-22T22:54:30Z",
       "content_hash": "512ec4649ad785f2",
-      "match_score": 28,
+      "match_score": 32,
       "evaluation": {
-        "match_score": 28,
-        "justification": "Your AI & Data Science profile and satellite-data projects (Sentinel fusion, hfarm-satellite-tracking, ESA-Scout) show general ESA interest, but the ESPC focuses narrowly on space power systems where you have no demonstrated coursework or projects. As a first-year BSc student you are also below the typical profile for sponsored attendance at this specialist conference.",
+        "match_score": 32,
+        "justification": "Your AI/data science background and satellite-related projects (Sentinel flood mapping, ESA-Scout repo, satellite tracking) show tangential interest in space applications, but the ESPC focuses on space power systems engineering where you lack relevant coursework, hardware experience, or publications. At the early stage of your BSc you are not yet competitive for a sponsored spot at this specialist conference.",
         "why_apply": [
-          "Direct exposure to ESA and European space-power industry contacts",
-          "Potential student sponsorship covering travel and registration"
+          "Exposure to ESA and European space power community",
+          "Potential to present your Sentinel or ESA-Scout work as an application case"
         ],
         "required_skills": [
-          "Knowledge of space power systems (solar arrays, batteries, power electronics)",
-          "Background in electrical or aerospace engineering"
+          "Space power systems (solar arrays, batteries, power electronics)",
+          "Electrical or aerospace engineering fundamentals",
+          "Conference paper or poster preparation"
         ],
         "gaps": [
-          "No academic or project experience in space power or electrical systems",
-          "Early stage of BSc (only ~1 year completed by deadline)"
+          "No demonstrated work in power systems or space hardware",
+          "Limited formal aerospace/electrical engineering training",
+          "No prior conference presentations or abstracts in space power"
         ],
         "checklist": [
           {
-            "task": "Draft a 300-word motivation letter linking your Sentinel-1/2 fusion work to power-system data needs",
-            "effort": "4 hours",
-            "done_when": "Letter saved in final PDF form"
+            "task": "Draft a 300-word abstract linking your floodfusion or hfarm-satellite-tracking work to power subsystem data handling",
+            "effort": "1 week",
+            "done_when": "Abstract ready for submission review"
           },
           {
-            "task": "Email ESPC student-sponsorship contact to confirm first-year BSc eligibility",
-            "effort": "30 minutes",
-            "done_when": "Reply received and saved"
+            "task": "Identify two ESPC 2026 session topics most relevant to your satellite projects and note specific questions for each",
+            "effort": "3 hours",
+            "done_when": "One-page notes document completed"
           }
         ],
         "key_deadlines": [
@@ -914,129 +664,254 @@
           }
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-12-22T00:19:11Z",
-        "fingerprint": "2f7e9a968fb2a88c",
+        "evaluated_at": "2026-12-22T22:54:07Z",
+        "fingerprint": "83530b71c54300fd",
         "error": ""
       }
     },
     {
-      "id": "esa-jobs-czech-national-graduate-trainee-in-fdir-system-engineering-no",
-      "title": "Czech National Graduate Trainee in FDIR System Engineering",
+      "id": "esa-jobs-intern-in-the-quality-department-resilience-navigation-commun",
+      "title": "Intern in the Quality Department - Resilience, Navigation & Communication Product Assurance Section",
       "source": "esa_jobs",
       "source_label": "ESA Careers",
-      "url": "https://jobs.esa.int/job/Noordwijk-Czech-National-Graduate-Trainee-in-FDIR-System-Engineering/1465922233/",
+      "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Quality-Department-Resilience%2C-Navigation-&-Communication-Product-Assurance-Section/1452883633/",
       "status": "Open",
-      "kind": "National Graduate Trainee",
+      "kind": "Intern",
       "category": "Space Systems",
       "location": "Noordwijk, NL",
-      "summary": "National Graduate Trainee · Noordwijk, NL",
+      "summary": "Intern · Noordwijk, NL",
       "activity_dates": "",
       "activity_start": "",
-      "deadline_text": "18 January 2027 23:59 CET/CEST",
-      "deadline": "2027-01-18",
+      "deadline_text": "12 January 2027 23:59 CET/CEST",
+      "deadline": "2027-01-12",
       "first_seen": "2026-12-15T01:15:39Z",
-      "last_seen": "2026-12-22T13:48:35Z",
-      "content_hash": "f0e221b8dce8fd04",
-      "match_score": 25,
+      "last_seen": "2026-12-22T22:54:30Z",
+      "content_hash": "4788d9a20113fbc7",
+      "match_score": 32,
       "evaluation": {
-        "match_score": 25,
-        "justification": "You are not eligible for this Czech-national-only graduate trainee post, and your BSc (due 2028) is still two years from completion while the role targets recent engineering graduates. Your AI/data projects using Sentinel data and satellite-tracking scripts show some ESA-relevant technical interest, but FDIR system engineering requires aerospace control-systems knowledge you have not demonstrated.",
+        "match_score": 32,
+        "justification": "Your AI/Data Science studies and satellite-related projects (Sentinel-1 flood mapping, ESA-Scout repo) demonstrate genuine interest in ESA activities, but the internship targets product assurance and quality processes for navigation/communication systems rather than AI or data pipelines. The three-year timeline to graduation also places you early in your degree for a specialized QA role.",
         "why_apply": [
-          "Gain direct exposure to ESA/ESTEC spacecraft avionics teams",
-          "Build contacts in the European space systems engineering community"
+          "Direct exposure to ESA product assurance practices in Noordwijk",
+          "Opportunity to explore space systems engineering beyond AI applications",
+          "Networking with the Resilience, Navigation & Communication section"
         ],
         "required_skills": [
-          "FDIR / fault-tolerant spacecraft systems engineering",
-          "Aerospace or control-systems engineering degree",
-          "Czech nationality"
+          "Product assurance and quality management principles",
+          "Knowledge of space navigation or communication systems",
+          "Familiarity with ECSS or reliability standards",
+          "Engineering documentation and review processes"
         ],
         "gaps": [
-          "Czech nationality requirement not met",
-          "No aerospace, control or FDIR coursework or experience",
-          "BSc not yet completed; programme expects recent graduates",
-          "No demonstrated spacecraft or avionics project work"
+          "No demonstrated experience in quality assurance or product assurance",
+          "Curriculum focused on ML/AI rather than systems engineering or reliability",
+          "Limited background in navigation/communication hardware or standards",
+          "Early-stage BSc with only basic hardware projects"
         ],
         "checklist": [
           {
-            "task": "Confirm Czech nationality eligibility on the ESA jobs page and with the Czech delegation",
-            "effort": "30 minutes",
-            "done_when": "Eligibility status recorded in writing"
+            "task": "Read the full vacancy text and note required ECSS or PA competencies",
+            "effort": "2 hours",
+            "done_when": "One-page summary of key requirements prepared"
           },
           {
-            "task": "Email the listed ESA technical contact to ask whether non-Czech applicants are ever considered",
-            "effort": "1 hour",
-            "done_when": "Reply received and saved"
+            "task": "Review ESA product assurance handbook sections relevant to navigation payloads",
+            "effort": "1 week",
+            "done_when": "Annotated excerpts highlighting 3-5 core processes"
+          },
+          {
+            "task": "Map your Sentinel-1 and hfarm-satellite-tracking projects to potential quality metrics",
+            "effort": "3 hours",
+            "done_when": "Short paragraph linking each project to reliability or data-quality aspects"
           }
         ],
         "key_deadlines": [
           {
             "label": "Application deadline",
-            "date": "2027-01-18"
+            "date": "2027-01-12"
           }
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-12-22T00:19:24Z",
-        "fingerprint": "c426232409f8a5db",
+        "evaluated_at": "2026-12-22T22:54:30Z",
+        "fingerprint": "0e10fc4fec465b89",
         "error": ""
       }
     },
     {
-      "id": "esa-jobs-czech-national-graduate-trainee-in-ai-assisted-flight-softwar",
-      "title": "Czech National Graduate Trainee in AI-Assisted Flight Software Development",
-      "source": "esa_jobs",
-      "source_label": "ESA Careers",
-      "url": "https://jobs.esa.int/job/Noordwijk-Czech-National-Graduate-Trainee-in-AI-Assisted-Flight-Software-Development/1465922033/",
+      "id": "esa-tlp-11th-esa-esoa-course-on-antennas-for-satellite-applications",
+      "title": "11th ESA ESoA Course on Antennas for Satellite Applications",
+      "source": "esa_tlp",
+      "source_label": "ESA Academy TLP",
+      "url": "https://atpi.eventsair.com/11th-esoa-antennas-for-satellite-applications/esa-education-scholarshipMYJQiiBUhEs%3D&reserved=0",
       "status": "Open",
-      "kind": "National Graduate Trainee",
-      "category": "Robotics & Software",
-      "location": "Noordwijk, NL",
-      "summary": "National Graduate Trainee · Noordwijk, NL",
-      "activity_dates": "",
-      "activity_start": "",
-      "deadline_text": "18 January 2027 23:59 CET/CEST",
-      "deadline": "2027-01-18",
-      "first_seen": "2026-12-15T01:15:39Z",
-      "last_seen": "2026-12-22T13:48:35Z",
-      "content_hash": "80a087c7aa54f9a5",
-      "match_score": 22,
+      "kind": "Conference",
+      "category": "Space Systems",
+      "location": "",
+      "summary": "Conference running 18 – 22 May 2026.",
+      "activity_dates": "18 – 22 May 2026",
+      "activity_start": "2026-05-18",
+      "deadline_text": "6 April 2026",
+      "deadline": "2026-04-06",
+      "first_seen": "2026-11-10T23:08:17Z",
+      "last_seen": "2026-12-22T22:54:30Z",
+      "content_hash": "0afa5793793d319f",
+      "match_score": 28,
       "evaluation": {
-        "match_score": 22,
-        "justification": "You have relevant AI/ML and satellite-data project experience (Sentinel-1 fusion, ESA-Scout repo) that aligns with the technical theme, but the position is reserved exclusively for Czech nationals and targets recent graduates; you are a first-year BSc student expected to finish only in 2028 and show no Czech nationality or eligibility pathway.",
+        "match_score": 28,
+        "justification": "Your AI & Data Science background and satellite-data projects (Sentinel-1 flood mapping, hfarm-satellite-tracking) show genuine space interest, but the course focuses on antenna theory, RF design and satellite communications engineering—topics absent from your curriculum and experience. As a first-year BSc student without electromagnetics or hardware RF exposure, you fall well below the typical participant profile for this ESoA course.",
         "why_apply": [
-          "Gain insight into ESA flight-software processes even if ineligible this cycle",
-          "Network with ESTEC robotics teams for future opportunities"
+          "Direct exposure to ESA experts in satellite systems",
+          "Opportunity to explore hardware side of space technology beyond data applications"
         ],
         "required_skills": [
-          "AI/ML for onboard flight software",
-          "Embedded/real-time systems development",
-          "Czech nationality and recent graduate status"
+          "Electromagnetics and antenna theory",
+          "RF engineering and satellite communications",
+          "Undergraduate-level electrical/aerospace engineering"
         ],
         "gaps": [
-          "Not a Czech national",
-          "Not yet a graduate (BSc expected May 2028)",
-          "No demonstrated flight-software or embedded-systems experience"
+          "No coursework or projects in antennas, microwaves or RF",
+          "Current degree is AI/Data Science, not engineering",
+          "Application deadline (6 Apr 2026) has already passed"
         ],
         "checklist": [
           {
-            "task": "Confirm Czech nationality or dual-citizenship eligibility with ESA HR",
+            "task": "Email ESA Academy to inquire about 2027 edition and eligibility for AI students with satellite-data projects",
             "effort": "1 hour",
-            "done_when": "Written confirmation received or ruled out"
+            "done_when": "Reply received confirming next course dates and requirements"
           },
           {
-            "task": "Email the Czech delegation to ESA to ask about future National Trainee calls",
-            "effort": "2 hours",
-            "done_when": "Reply logged with next possible deadline"
+            "task": "Complete the free ESA MOOC 'Introduction to Satellite Communications' and note antenna-related modules",
+            "effort": "8 hours",
+            "done_when": "Certificate downloaded and one-page summary of antenna concepts written"
           }
         ],
         "key_deadlines": [
           {
             "label": "Application deadline",
-            "date": "2027-01-18"
+            "date": "2026-04-06"
           }
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-12-22T00:19:24Z",
-        "fingerprint": "7159c2c911ca98ec",
+        "evaluated_at": "2026-12-22T22:54:01Z",
+        "fingerprint": "dd8f613724c327a2",
+        "error": ""
+      }
+    },
+    {
+      "id": "esa-tlp-3rd-esa-reliability-availability-maintainability-and-safety-co",
+      "title": "3rd ESA Reliability Availability Maintainability and Safety conference (RAMS 2026)",
+      "source": "esa_tlp",
+      "source_label": "ESA Academy TLP",
+      "url": "https://atpi.eventsair.com/3rd-esa-rams-conference/esa-education-sponsorship",
+      "status": "Open",
+      "kind": "Conference",
+      "category": "Space Systems",
+      "location": "",
+      "summary": "Conference running 23 – 25 June 2026.",
+      "activity_dates": "23 – 25 June 2026",
+      "activity_start": "2026-06-23",
+      "deadline_text": "15 April 2026",
+      "deadline": "2026-04-15",
+      "first_seen": "2026-11-10T23:08:17Z",
+      "last_seen": "2026-12-22T22:54:30Z",
+      "content_hash": "5ffe78318b7213c9",
+      "match_score": 28,
+      "evaluation": {
+        "match_score": 28,
+        "justification": "Your AI & Data Science background and satellite-related projects (Sentinel fusion, hfarm-satellite-tracking, ESA-Scout repo) show emerging space interest, but the RAMS conference focuses on reliability engineering, safety analysis and systems assurance—topics outside your current curriculum and experience. At the end of your first year you lack the domain depth expected for meaningful participation or sponsorship selection.",
+        "why_apply": [
+          "Direct exposure to ESA engineers working on RAMS standards and failure-analysis methods",
+          "Potential student sponsorship covering travel and accommodation for the Venice event"
+        ],
+        "required_skills": [
+          "RAMS engineering fundamentals (FMEA, FTA, reliability modelling)",
+          "Space systems engineering or aerospace safety knowledge"
+        ],
+        "gaps": [
+          "No coursework or projects in reliability, maintainability or safety engineering",
+          "Limited systems-engineering experience beyond individual AI prototypes"
+        ],
+        "checklist": [
+          {
+            "task": "Draft a 300-word motivation letter linking your Sentinel flood-mapping work to RAMS data-quality and availability requirements",
+            "effort": "4 hours",
+            "done_when": "Letter reviewed by a mentor and saved as PDF"
+          },
+          {
+            "task": "Read ESA RAMS handbook sections 4–6 and note three concrete examples relevant to satellite data pipelines",
+            "effort": "6 hours",
+            "done_when": "One-page summary uploaded to your notes"
+          }
+        ],
+        "key_deadlines": [
+          {
+            "label": "ESA Education sponsorship application",
+            "date": "2026-04-15"
+          }
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-22T22:53:57Z",
+        "fingerprint": "ea632b0d7780a2d4",
+        "error": ""
+      }
+    },
+    {
+      "id": "esa-tlp-radiation-and-its-effects-on-components-and-systems-conference",
+      "title": "RADiation and its Effects on Components and Systems Conference (RADECS 2026)",
+      "source": "esa_tlp",
+      "source_label": "ESA Academy TLP",
+      "url": "https://radecs2026.org/grants/esa-academy-student-sponsorship/",
+      "status": "Open",
+      "kind": "Conference",
+      "category": "Space Systems",
+      "location": "",
+      "summary": "Conference running 28 September 2026 – 2 October 2026.",
+      "activity_dates": "28 September 2026 – 2 October 2026",
+      "activity_start": "2026-09-28",
+      "deadline_text": "15 May 2026",
+      "deadline": "2026-05-15",
+      "first_seen": "2026-11-10T23:08:17Z",
+      "last_seen": "2026-12-22T22:54:30Z",
+      "content_hash": "449645db0dd84c80",
+      "match_score": 28,
+      "evaluation": {
+        "match_score": 28,
+        "justification": "Your AI & Data Science background and satellite-related side projects show general space interest, but RADECS focuses on radiation effects on electronics and systems, a domain with no overlap in your coursework or experience. The May 2026 application deadline has already passed relative to today, further reducing any practical value in pursuing this specific event.",
+        "why_apply": [
+          "Exposure to ESA Academy networks in space systems",
+          "Opportunity to learn radiation-hardening topics relevant to future satellite projects"
+        ],
+        "required_skills": [
+          "Radiation physics and effects on semiconductors",
+          "Space environment and component reliability",
+          "Electronics testing and systems engineering"
+        ],
+        "gaps": [
+          "No academic or project experience in radiation, electronics, or hardware reliability",
+          "Curriculum limited to AI/ML and data analysis without space-systems physics",
+          "Application deadline (15 May 2026) already passed"
+        ],
+        "checklist": [
+          {
+            "task": "Review RADECS 2026 proceedings for any AI/ML applications in radiation data analysis",
+            "effort": "4 hours",
+            "done_when": "Notes on 3-5 relevant papers saved"
+          },
+          {
+            "task": "Map your Sentinel-1 floodfusion project to potential radiation-data use cases",
+            "effort": "3 hours",
+            "done_when": "One-page summary written"
+          }
+        ],
+        "key_deadlines": [
+          {
+            "label": "ESA Academy student sponsorship application",
+            "date": "2026-05-15"
+          }
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-22T22:54:10Z",
+        "fingerprint": "fb51b101d1fdb8be",
         "error": ""
       }
     },
@@ -1056,31 +931,31 @@
       "deadline_text": "18 May 2026",
       "deadline": "2026-05-18",
       "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-12-22T13:48:35Z",
+      "last_seen": "2026-12-22T22:54:30Z",
       "content_hash": "acf44677c437a67b",
       "match_score": 18,
       "evaluation": {
         "match_score": 18,
-        "justification": "Your AI & Data Science background with satellite-data projects (Sentinel-1, ESA-Scout repo) shows peripheral interest in space, but the SPCD conference focuses on passive electronic components, their qualification and reliability for space systems – a domain outside your current studies and experience. The May 2026 application deadline has already passed relative to today’s date, further reducing relevance.",
+        "justification": "Your AI & Data Science profile shows satellite-related projects (Sentinel flood mapping, ESA-Scout repo) but no background in passive electronic components, space qualification testing or hardware reliability engineering required for SPCD. The conference is highly specialized and the May 2026 application deadline has already passed relative to today’s date.",
         "why_apply": [
-          "Exposure to ESA and European space-industry engineers",
-          "Potential networking for future hardware-AI hybrid projects"
+          "Exposure to ESA and European space supply-chain actors",
+          "Potential to identify future hardware-focused thesis or internship topics"
         ],
         "required_skills": [
-          "Knowledge of passive components (resistors, capacitors, inductors) in space environments",
-          "Understanding of space qualification standards (ESCC, MIL)",
-          "Experience with electronics testing or reliability engineering"
+          "Knowledge of passive components (resistors, capacitors, inductors) in space",
+          "Space environmental testing and qualification standards",
+          "Electronics or aerospace engineering fundamentals"
         ],
         "gaps": [
-          "No demonstrated coursework or projects in passive-component technology or space hardware",
-          "Undergraduate AI/Data Science profile does not align with the conference’s electronics focus",
-          "Deadline (18 May 2026) already passed"
+          "No coursework or projects in electronics or passive components",
+          "Undergraduate level in AI rather than space hardware engineering",
+          "Deadline already passed"
         ],
         "checklist": [
           {
-            "task": "Review the SPCD 2026 technical programme and identify any AI-related sessions on component data analytics",
+            "task": "Review the full SPCD 2026 technical programme and identify any AI/data-analysis sessions on component reliability",
             "effort": "3 hours",
-            "done_when": "One-page summary of relevant sessions written"
+            "done_when": "Notes written on 2–3 relevant papers or talks"
           }
         ],
         "key_deadlines": [
@@ -1090,8 +965,75 @@
           }
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-12-22T00:19:14Z",
-        "fingerprint": "7b11d794aaaed6b1",
+        "evaluated_at": "2026-12-22T22:54:07Z",
+        "fingerprint": "884b23e3bda66a98",
+        "error": ""
+      }
+    },
+    {
+      "id": "esa-jobs-czech-national-graduate-trainee-in-ai-assisted-flight-softwar",
+      "title": "Czech National Graduate Trainee in AI-Assisted Flight Software Development",
+      "source": "esa_jobs",
+      "source_label": "ESA Careers",
+      "url": "https://jobs.esa.int/job/Noordwijk-Czech-National-Graduate-Trainee-in-AI-Assisted-Flight-Software-Development/1465922033/",
+      "status": "Open",
+      "kind": "National Graduate Trainee",
+      "category": "Robotics & Software",
+      "location": "Noordwijk, NL",
+      "summary": "National Graduate Trainee · Noordwijk, NL",
+      "activity_dates": "",
+      "activity_start": "",
+      "deadline_text": "18 January 2027 23:59 CET/CEST",
+      "deadline": "2027-01-18",
+      "first_seen": "2026-12-15T01:15:39Z",
+      "last_seen": "2026-12-22T22:54:30Z",
+      "content_hash": "80a087c7aa54f9a5",
+      "match_score": 18,
+      "evaluation": {
+        "match_score": 18,
+        "justification": "You are not eligible for this Czech-national-only graduate trainee post and will not have completed your BSc until May 2028, two years after the January 2027 deadline. While your Sentinel-1 flood-mapping project and ESA-Scout repository show relevant AI/space interest, the position targets recent Czech graduates with flight-software experience you do not yet possess.",
+        "why_apply": [
+          "Exposure to ESA flight-software teams and AI methods for spacecraft",
+          "Networking with European space-industry mentors in Noordwijk"
+        ],
+        "required_skills": [
+          "Czech nationality",
+          "Recent MSc/BSc graduation in relevant field",
+          "AI/ML applied to flight or embedded software",
+          "Software engineering for space systems"
+        ],
+        "gaps": [
+          "Not a Czech national",
+          "Undergraduate status until May 2028",
+          "No demonstrated flight-software or real-time/embedded experience",
+          "Deadline precedes graduation by 16 months"
+        ],
+        "checklist": [
+          {
+            "task": "Verify whether any dual-nationality or residency exception exists for this Czech quota post",
+            "effort": "1 hour",
+            "done_when": "Written confirmation received from ESA HR or Czech delegation"
+          },
+          {
+            "task": "Contact ESA Czech delegation to ask about future non-quota AI flight-software openings",
+            "effort": "2 hours",
+            "done_when": "Email reply logged with next application window"
+          },
+          {
+            "task": "Complete and document a small open-source flight-dynamics or on-board AI module using your existing Sentinel pipeline code",
+            "effort": "3 weeks",
+            "done_when": "Public GitHub repo with tests and ESA-style documentation"
+          }
+        ],
+        "key_deadlines": [
+          {
+            "label": "Application deadline",
+            "date": "2027-01-18"
+          }
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-22T22:54:23Z",
+        "fingerprint": "62b393cbdd0cc07c",
         "error": ""
       }
     },
@@ -1111,37 +1053,37 @@
       "deadline_text": "18 January 2027 23:59 CET/CEST",
       "deadline": "2027-01-18",
       "first_seen": "2026-12-15T01:15:39Z",
-      "last_seen": "2026-12-22T13:48:35Z",
+      "last_seen": "2026-12-22T22:54:30Z",
       "content_hash": "3aca716be1b7299d",
       "match_score": 15,
       "evaluation": {
         "match_score": 15,
-        "justification": "You are ineligible for this Czech National Graduate Trainee post because you are not a Czech national and you will not hold a completed degree by the 2027 deadline. Your AI/Data Science background and satellite-data projects show space interest but have almost no overlap with advanced materials and process engineering.",
+        "justification": "You are not eligible for this Czech National Graduate Trainee position because you lack Czech nationality and have not yet completed your bachelor's degree. Your AI & Data Science background also shows almost no overlap with advanced materials and process engineering. The January 2027 deadline leaves insufficient time to address these fundamental mismatches.",
         "why_apply": [
-          "Exposure to ESA ESTEC environment and materials labs",
-          "Networking with European space materials teams"
+          "Gain direct exposure to ESA's materials testing facilities in Noordwijk",
+          "Build a network inside ESA's technical directorates even if not selected"
         ],
         "required_skills": [
           "Materials science or process engineering degree",
           "Czech nationality",
-          "Completed MSc or equivalent by start date"
+          "Completed bachelor's or master's by start date"
         ],
         "gaps": [
-          "Not Czech national",
-          "BSc still in progress (graduation 2028)",
-          "No coursework or projects in materials engineering",
-          "No demonstrated process-engineering laboratory experience"
+          "Not a Czech national",
+          "Still enrolled in BSc (expected graduation 2028)",
+          "No coursework or projects in materials engineering or processing",
+          "No demonstrated experience with space-grade materials or vacuum/thermal testing"
         ],
         "checklist": [
           {
-            "task": "Confirm Czech nationality or dual citizenship eligibility on the ESA jobs portal",
+            "task": "Verify Czech nationality requirement on the ESA job page and confirm eligibility",
             "effort": "30 minutes",
-            "done_when": "Eligibility status recorded in your application notes"
+            "done_when": "Eligibility status confirmed in writing or noted as ineligible"
           },
           {
-            "task": "Identify one Czech university MSc programme in materials/process engineering that could be completed before 2028",
-            "effort": "4 hours",
-            "done_when": "Shortlist of 2-3 programmes saved with entry requirements"
+            "task": "Contact ESA National Trainee Programme desk to ask whether non-Czech candidates can ever be considered",
+            "effort": "1 hour",
+            "done_when": "Reply received and logged"
           }
         ],
         "key_deadlines": [
@@ -1151,8 +1093,74 @@
           }
         ],
         "model": "grok-4",
-        "evaluated_at": "2026-12-22T00:19:21Z",
-        "fingerprint": "1d22462d81d50ffa",
+        "evaluated_at": "2026-12-22T22:54:15Z",
+        "fingerprint": "4d869bc7c3d69b5d",
+        "error": ""
+      }
+    },
+    {
+      "id": "esa-jobs-czech-national-graduate-trainee-in-fdir-system-engineering-no",
+      "title": "Czech National Graduate Trainee in FDIR System Engineering",
+      "source": "esa_jobs",
+      "source_label": "ESA Careers",
+      "url": "https://jobs.esa.int/job/Noordwijk-Czech-National-Graduate-Trainee-in-FDIR-System-Engineering/1465922233/",
+      "status": "Open",
+      "kind": "National Graduate Trainee",
+      "category": "Space Systems",
+      "location": "Noordwijk, NL",
+      "summary": "National Graduate Trainee · Noordwijk, NL",
+      "activity_dates": "",
+      "activity_start": "",
+      "deadline_text": "18 January 2027 23:59 CET/CEST",
+      "deadline": "2027-01-18",
+      "first_seen": "2026-12-15T01:15:39Z",
+      "last_seen": "2026-12-22T22:54:30Z",
+      "content_hash": "f0e221b8dce8fd04",
+      "match_score": 15,
+      "evaluation": {
+        "match_score": 15,
+        "justification": "You are ineligible for this Czech-national-only graduate trainee post and your current BSc (started 2025, expected 2028) does not meet the graduate requirement. Your AI/data-science profile and satellite-related side projects show interest in ESA topics but lack any FDIR, spacecraft systems or aerospace engineering background.",
+        "why_apply": [
+          "Gain direct insight into ESA system-engineering recruitment processes",
+          "Network with FDIR specialists at ESTEC during any future open events"
+        ],
+        "required_skills": [
+          "Aerospace or control-systems engineering degree",
+          "Knowledge of spacecraft FDIR architectures and standards",
+          "Czech nationality"
+        ],
+        "gaps": [
+          "Not Czech national",
+          "Not yet a graduate (BSc ongoing until 2028)",
+          "No demonstrated FDIR, avionics or space-systems experience",
+          "Field mismatch (AI/Data Science vs. space systems engineering)"
+        ],
+        "checklist": [
+          {
+            "task": "Confirm Czech nationality requirement on the ESA job page",
+            "effort": "15 minutes",
+            "done_when": "You have read the eligibility paragraph and noted the restriction"
+          },
+          {
+            "task": "Read one introductory paper on spacecraft FDIR concepts",
+            "effort": "3 hours",
+            "done_when": "You can list the main FDIR functions and typical spacecraft standards"
+          },
+          {
+            "task": "Map your Sentinel flood-mapping project to any relevant ESA technology domains",
+            "effort": "2 hours",
+            "done_when": "You have written a one-paragraph alignment note for future applications"
+          }
+        ],
+        "key_deadlines": [
+          {
+            "label": "Application deadline",
+            "date": "2027-01-18"
+          }
+        ],
+        "model": "grok-4",
+        "evaluated_at": "2026-12-22T22:54:17Z",
+        "fingerprint": "5e076f2113cd2b90",
         "error": ""
       }
     }
