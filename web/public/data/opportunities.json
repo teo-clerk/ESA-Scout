@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T13:30:16Z",
+  "generated_at": "2026-12-23T22:45:37Z",
   "stats": {
     "total": 15,
     "open": 15,
@@ -85,7 +85,7 @@
             "sentinel-2",
             "terramind"
           ],
-          "pushed_at": "2026-12-23T06:14:12Z"
+          "pushed_at": "2026-12-23T14:09:42Z"
         },
         {
           "name": "ESA-Scout",
@@ -94,7 +94,7 @@
           "url": "https://github.com/teo-clerk/ESA-Scout",
           "stars": 0,
           "topics": [],
-          "pushed_at": "2026-12-22T22:54:32Z"
+          "pushed_at": "2026-12-23T13:30:18Z"
         },
         {
           "name": "portfolio",
@@ -236,7 +236,7 @@
       "deadline_text": "31 May 2026",
       "deadline": "2026-05-31",
       "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-12-23T13:30:16Z",
+      "last_seen": "2026-12-23T22:45:37Z",
       "content_hash": "4c0acc36b76074cb",
       "match_score": 68,
       "evaluation": {
@@ -302,7 +302,7 @@
       "deadline_text": "5 April 2026",
       "deadline": "2026-04-05",
       "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-12-23T13:30:16Z",
+      "last_seen": "2026-12-23T22:45:37Z",
       "content_hash": "f89c630e8fe69e1e",
       "match_score": 62,
       "evaluation": {
@@ -368,7 +368,7 @@
       "deadline_text": "19 April",
       "deadline": "2027-04-19",
       "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-12-23T13:30:16Z",
+      "last_seen": "2026-12-23T22:45:37Z",
       "content_hash": "eaab3f0b8bade2b9",
       "match_score": 62,
       "evaluation": {
@@ -436,7 +436,7 @@
       "deadline_text": "12 January 2027 23:59 CET/CEST",
       "deadline": "2027-01-12",
       "first_seen": "2026-12-17T21:56:33Z",
-      "last_seen": "2026-12-23T13:30:16Z",
+      "last_seen": "2026-12-23T22:45:37Z",
       "content_hash": "870ff6f5561a64d2",
       "match_score": 58,
       "evaluation": {
@@ -501,7 +501,7 @@
       "deadline_text": "5 July 2026",
       "deadline": "2026-07-05",
       "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-12-23T13:30:16Z",
+      "last_seen": "2026-12-23T22:45:37Z",
       "content_hash": "2e3a0efd9bd2842b",
       "match_score": 42,
       "evaluation": {
@@ -566,7 +566,7 @@
       "deadline_text": "12 January 2027 23:59 CET/CEST",
       "deadline": "2027-01-12",
       "first_seen": "2026-12-15T01:15:39Z",
-      "last_seen": "2026-12-23T13:30:16Z",
+      "last_seen": "2026-12-23T22:45:37Z",
       "content_hash": "ea01ce737f0d56fc",
       "match_score": 38,
       "evaluation": {
@@ -632,7 +632,7 @@
       "deadline_text": "12 January 2027 23:59 CET/CEST",
       "deadline": "2027-01-12",
       "first_seen": "2026-12-15T01:15:39Z",
-      "last_seen": "2026-12-23T13:30:16Z",
+      "last_seen": "2026-12-23T22:45:37Z",
       "content_hash": "4788d9a20113fbc7",
       "match_score": 32,
       "evaluation": {
@@ -698,7 +698,7 @@
       "deadline_text": "6 April 2026",
       "deadline": "2026-04-06",
       "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-12-23T13:30:16Z",
+      "last_seen": "2026-12-23T22:45:37Z",
       "content_hash": "0afa5793793d319f",
       "match_score": 28,
       "evaluation": {
@@ -762,7 +762,7 @@
       "deadline_text": "15 April 2026",
       "deadline": "2026-04-15",
       "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-12-23T13:30:16Z",
+      "last_seen": "2026-12-23T22:45:37Z",
       "content_hash": "5ffe78318b7213c9",
       "match_score": 28,
       "evaluation": {
@@ -817,7 +817,7 @@
       "deadline_text": "18 May 2026",
       "deadline": "2026-05-18",
       "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-12-23T13:30:16Z",
+      "last_seen": "2026-12-23T22:45:37Z",
       "content_hash": "acf44677c437a67b",
       "match_score": 28,
       "evaluation": {
@@ -877,7 +877,7 @@
       "deadline_text": "31 May 2026",
       "deadline": "2026-05-31",
       "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-12-23T13:30:16Z",
+      "last_seen": "2026-12-23T22:45:37Z",
       "content_hash": "512ec4649ad785f2",
       "match_score": 28,
       "evaluation": {
@@ -941,7 +941,7 @@
       "deadline_text": "15 May 2026",
       "deadline": "2026-05-15",
       "first_seen": "2026-11-10T23:08:17Z",
-      "last_seen": "2026-12-23T13:30:16Z",
+      "last_seen": "2026-12-23T22:45:37Z",
       "content_hash": "449645db0dd84c80",
       "match_score": 25,
       "evaluation": {
@@ -1001,7 +1001,7 @@
       "deadline_text": "18 January 2027 23:59 CET/CEST",
       "deadline": "2027-01-18",
       "first_seen": "2026-12-15T01:15:39Z",
-      "last_seen": "2026-12-23T13:30:16Z",
+      "last_seen": "2026-12-23T22:45:37Z",
       "content_hash": "80a087c7aa54f9a5",
       "match_score": 22,
       "evaluation": {
@@ -1067,7 +1067,7 @@
       "deadline_text": "18 January 2027 23:59 CET/CEST",
       "deadline": "2027-01-18",
       "first_seen": "2026-12-15T01:15:39Z",
-      "last_seen": "2026-12-23T13:30:16Z",
+      "last_seen": "2026-12-23T22:45:37Z",
       "content_hash": "f0e221b8dce8fd04",
       "match_score": 22,
       "evaluation": {
@@ -1134,7 +1134,7 @@
       "deadline_text": "18 January 2027 23:59 CET/CEST",
       "deadline": "2027-01-18",
       "first_seen": "2026-12-15T01:15:39Z",
-      "last_seen": "2026-12-23T13:30:16Z",
+      "last_seen": "2026-12-23T22:45:37Z",
       "content_hash": "3aca716be1b7299d",
       "match_score": 12,
       "evaluation": {
